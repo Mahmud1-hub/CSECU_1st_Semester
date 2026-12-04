@@ -7,11 +7,12 @@ This folder holds every paper, submission and grading report.
 ```
 assessments/
   W01/ … W09/            one folder per programme week
-    pset.md              problem set (released at the start of the week)
-    pset-solutions.md    released only after you submit
+    README.md            the week's files, due dates, submission paths
+    pset-<pair>.md       theory problem sets: cse111, c, eee, mat133, mat135 (released at the start of the week)
+    lab-<pair>.md        lab tasks: c (CSE 114), cse116, eee (EEE 122)
     quiz-<pair>.md       weekly quiz papers (written on demand, on the day)
     submissions/         your answers: typed .md, photos (.jpg), or code
-    grading.md           scores, feedback, weak spots
+    grading.md           scores, feedback, worked solutions (written at grading, after you submit)
   diagnostic/            Day 3 pre-test (ungraded)
   CT1/  midterm/  CT2/   theory papers, submissions, grading
   LT1/  LT2/             lab tests

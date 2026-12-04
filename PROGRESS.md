@@ -11,9 +11,9 @@ Grades live in [`GRADEBOOK.md`](GRADEBOOK.md), attendance in [`ATTENDANCE.md`](A
 | Syllabus §3 course content | ✅ | Unit tables for all six pairs |
 | `RESOURCES.md` | ✅ | Primary / Supplement / Reference, by week |
 | `schedule/block-1.md` | ✅ | 21 days, every pomodoro |
-| Week 1 psets + lab tasks | 🟨 | `assessments/W01/` |
-| Course READMEs, error logs | 🟨 | One per course folder |
-| Project specs (`projects/README.md`) | 🟨 | Final choice at the start of Block 2 |
+| Week 1 psets + lab tasks | ✅ | `assessments/W01/` |
+| Course READMEs, error logs | ✅ | One per course folder |
+| Project specs (`projects/README.md`) | ✅ | Final choice at the start of Block 2 |
 
 ## By course
 Unit-level status is filled in once each source map lists the units.
