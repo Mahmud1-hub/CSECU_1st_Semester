@@ -1,0 +1,25 @@
+# Books, papers and other copyrighted/binary library files stay LOCAL only.
+/library/
+*.pdf
+*.epub
+*.djvu
+*.pptx
+*.docx
+
+# Windows / editor noise
+desktop.ini
+Thumbs.db
+*.swp
+*~
+
+# Build output from C programs
+*.exe
+*.o
+*.out
+a.out
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+# Library rename log: lists original download filenames of local-only books
+tools/library-rename-log.tsv
