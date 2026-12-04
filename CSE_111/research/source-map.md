@@ -220,8 +220,8 @@ exam practice = past papers (§4), Fz practice sets, W exercises.
 - Base-$r$ complement subtraction (e.g. $166_7-201_7$, "additive method") is only covered indirectly (Fz P3-28–P3-34
   nine's/ten's complement). Needs a note from the material generator, cross-checked against HO Lesson 3.
 - EBCDIC zoned/packed decimal and Gray code: no text-layer book covers them. HO (scanned) probably does (Lesson 4
-  title) but its inner pages could not be extracted; M.P. Singh is also unreadable with `tools/pdf_images.py`.
-  A better image extractor, or the student photographing the relevant pages, would close this.
+  title). *Update 2026-12-04 (Head Agent):* `tools/pdf_images.py` was fixed and now extracts all 136 pages of HO
+  and all 294 of M.P. Singh, so map their EBCDIC/BCD/Gray-code pages before Day 11.
 - Storage/I-O device catalogue (OCR/OMR, LED vs LCD, printers, disk geometry) is heavily examined but only thinly
   covered in Fz §5.4; Norton chapters not yet page-mapped (verify before Block 2).
 - 2025 final page 2 and the CT collection were not sampled.

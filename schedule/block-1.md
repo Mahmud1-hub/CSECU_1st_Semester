@@ -146,7 +146,7 @@ C code → `CSE_113/code/Wnn/` · shell transcripts → `CSE_116/code/Wnn/` · l
 ### Day 12 · Wed 2026-12-16 · class day · 5
 | # | Course | Unit | Task | Source | Output |
 |---|---|---|---|---|---|
-| 1 | MAT 135 | M-1.7 | Successive differentiation, $n$th derivatives, Leibniz's theorem ($y_n$ relations) | Thomas §3.3 PDF 150–159; Ch 3 Add. & Adv. Ex 26, PDF 233–236; `MAT_135/notes/` Leibniz note | `MAT_135/practice/W02-M1.7.md` |
+| 1 | MAT 135 | M-1.7 | Successive differentiation, $n$th derivatives, Leibniz's theorem ($y_n$ relations) | Thomas §3.3 PDF 150–159; Ch 3 Add. & Adv. Ex 26, PDF 233–236; Leibniz material (ask for it in your format before this day) | `MAT_135/practice/W02-M1.7.md` |
 | 2 | MAT 135 | M-1.1 | Real numbers: bounds, sup/inf, completeness | Thomas App. A.1 PDF 1059–1064, A.6 PDF 1081–1083; Trench §1.1 (online) | `MAT_135/notes/02-real-numbers.md` |
 | 3 | EEE 121 | E-1.5 → E-1.6 | Bridge and loaded divider (2026 final style); then practical sources and source conversion | Floyd §7-6 PDF 280–284; Boyl §7.7 PDF 281; Floyd Ch 8 §8-1–8-3 PDF 308–315 | `EEE_121/practice/W02-E1.5.md` |
 | 4 | EEE 122 | L-1.2 | **Lab:** series, parallel and divider rules in Falstad; % error table | `assessments/W02/lab-eee.md` | `EEE_122/labs/L-1.2-report.md` |
@@ -218,7 +218,7 @@ C code → `CSE_113/code/Wnn/` · shell transcripts → `CSE_116/code/Wnn/` · l
 | 1 | EEE 122 | L-1.3 | **Lab:** mesh and nodal by hand vs LTspice `.op` vs Falstad (three-way agreement). Read "Get up and running with LTspice" first | `assessments/W03/lab-eee.md` | `EEE_122/labs/L-1.3-report.md` |
 | 2 | CSE 116 | T-1.7 | Redirection and pipes; K&P Ex 1-4 to 1-7; most-used-commands pipeline | K&P §1.4 PDF 38–50; Ex PDF 41–44 | `CSE_116/code/W03/transcript.md` |
 | 3 | C | C-1.9 | Recursion: factorial, Fibonacci, GCD, fast power; recursive vs iterative; trace the call stack. King Ex 16; PP 7 | King §9.6 PDF 233–240; Ex PDF 244–246 | `CSE_113/code/W03/` |
-| 4 | C | C-1.9 | Tower of Hanoi move printer; add recursive `power` to the calculator | `CSE_113/notes/` Hanoi note | `CSE_113/code/W03/hanoi.c` |
+| 4 | C | C-1.9 | Tower of Hanoi move printer; add recursive `power` to the calculator | Hanoi material (ask for it before this day); CS50 Week 3 recursion segment | `CSE_113/code/W03/hanoi.c` |
 | 5 | all | review | CT 1 prep: from each error log, redo the 5 worst items cold; check the CT format (SYLLABUS §4.5) | error logs | error logs |
 
 ### Day 20 · Thu 2026-12-24 · class day · 5 · *CT 1 (part A)*

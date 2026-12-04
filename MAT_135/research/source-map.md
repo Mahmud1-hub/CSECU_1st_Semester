@@ -13,7 +13,7 @@ Budget: ~50 learning pomodoros (B1 17, B2 17, B3 16). Project pomodoros are list
 | `Differential_Equations/Edwards, Penney, Calvis - ... (5th ed).pdf` | PDF = p. + 13 (checked at p. 17, 87, 377) | "Answers to Selected Problems" p. 715 ff |
 | `Analytic_Geometry/Eisenhart - Coordinate Geometry.pdf` (OCR text layer; printed numbers not in OCR) | PDF ≈ p. + 18 (section starts: §14 PDF 89, §28 PDF 167, §40 PDF 226, §44 PDF 257) | Some answers in exercises only |
 
-Not usable or limited: Swokowski (.djvu, skipped); `Differential Calculus (19th ed, scanned)` (images in a format the stdlib extractor cannot decode, so not checked); Chatterjee, McCrea, Goyal (scanned, no text layer; not page-checked);
+Not usable or limited: Swokowski (.djvu, skipped); `Differential Calculus (19th ed, scanned)` (an encrypted PDF of fax-compressed scans: `tools/pdf_images.py` cannot extract it, so read its Leibniz chapter in a PDF viewer; not checked); Chatterjee, McCrea, Goyal (scanned, no text layer; not page-checked);
 `Calculus/Stewart, Clegg - Calculus Student Solutions Manual (9th ed)` belongs to Stewart *Calculus* 9e, **not** to the Concepts and Contexts 5e in the library, so its exercise numbers do not match; use it only as a bank of worked solutions. The two Edwards–Penney–Calvis files differ in bytes (copy A not compared further); use the "(5th ed)" file.
 
 ## 1. Study units (teaching order, by block)
@@ -138,7 +138,7 @@ Gap: no strong free English source was found for **Leibniz's theorem / $y_n$ ide
 |---|---|---|
 | `MAT_135/MAT 135 - Semester Final 2026 (new OBE syllabus).pdf` | 2026 final, 60 marks, 3 h; 6 questions × 10 m, all compulsory, internal OR choice on Q2, Q4, Q6 | phone photos |
 | `MAT_135/MAT 135 - Semester Final.pdf` | **Same 2026 paper** (clean scan, both pages). Not an older semester; the file name is misleading (clerk may rename if the student agrees) | scan |
-| `MAT_135/MAT 135 - Semester Final 2025.pdf` | 2025 final, **page 1 only** (Section A, Q1–Q3); 54 marks, 4 h, answer 6 of 8 (3 per section), marks and CLO per part | scan |
+| `MAT_135/MAT 135 - Semester Final 2025.pdf` | 2025 final, page 1 read (Section A, Q1–Q3; page 2 = Q4–Q8 also extracts since the 2026-12-04 tool fix); 54 marks, 4 h, answer 6 of 8 (3 per section), marks and CLO per part | scan |
 | _Mixed: 1st Semester Finals 2025 (image 4 of 13) | page 2 of the same 2025 MAT-135 paper (Q4–Q8) | scan |
 | `MAT_135/MAT 135 - CT 1.pdf` | "Tutorial-01", 30 min, 10 marks, CLO1 | scan |
 | `MAT_135/MAT 131 (old curriculum ...) - Previous Year Questions.pdf` | 25 pp.; sampled pp. 1–4 and 13–16: MAT-131 2024 final, MAT 131 2023 final, an older MAT-131 paper, MAT-231 2019 (2nd sem.) | scan |
@@ -227,4 +227,4 @@ Default suggestion: **A** in Block 3 (it covers the newest OBE content and the O
 - Block 1 has verified PDF page ranges (Thomas 13e PDF = p. + 14; OpenStax Vol 1 PDF = p. + 8) and exercise numbers. Blocks 2–3 are at section level, with Thomas/EPC/Eisenhart offsets verified.
 - 2026 OBE paper weighting: real-analysis definitions (sup/inf, neighbourhoods), piecewise continuity/differentiability, MVT/extrema, integration with reduction formulas, arc length/parametric/polar, pair of lines/conics, 3D lines, exact ODE and growth IVP. Leibniz was in every earlier paper but not in 2026, so it is kept at Standard, 1 pomodoro.
 - Gaps: no local source for neighbourhoods/open sets/countability (use Trench §1.3, Lebl §0.3/§2.3); Leibniz and pair-of-lines need generated notes; scanned books (Differential Calculus 19e, Chatterjee, McCrea, Goyal, Gamma–Beta notes) were not page-checked; the Stewart SSM does not match the Stewart text in the library.
-- File issues: `MAT 135 - Semester Final.pdf` is a duplicate of the 2026 paper. `MAT 135 - Semester Final 2025.pdf` holds only page 1; page 2 is in the _Mixed 2025 finals file.
+- File issues: `MAT 135 - Semester Final.pdf` is a duplicate of the 2026 paper. `MAT 135 - Semester Final 2025.pdf` has both pages (page 2 only appeared to be missing because of an extractor bug, fixed 2026-12-04).

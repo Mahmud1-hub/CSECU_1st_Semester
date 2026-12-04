@@ -89,9 +89,19 @@ Root-level: `PROGRESS.md` (overall tracker, clerk-owned).
 - Scanned PDFs (no text layer): `python -I tools/pdf_images.py "<pdf>" <out_prefix> count|all|0,3,5`
   extracts the embedded page images (stdlib only); then view the .jpg/.png with the Read tool.
   `pdftoppm` is NOT installed, so Read cannot render PDF pages directly.
+  It decodes JPEG, Flate and CCITT-fax scans; on an encrypted PDF (King, Floyd, Boylestad, the scanned
+  Differential Calculus) it stops with a warning: use `pdftotext` for their text instead.
 - C toolchain (Windows, already installed): LLVM-MinGW `gcc` (clang), `lldb`, `mingw32-make`.
   Git Bash provides vim, vimtutor, grep, awk, sed, find, diff, tar, gzip, less, ssh. It lacks `man`/`info`
   (use `--help` or man7.org), `make` (use `mingw32-make`), `zip` (use Windows `tar.exe -a`), `tree`, `top`, `wget`;
   `chmod` has no visible effect. No WSL/Ubuntu for now (student's choice).
 - Shell: PowerShell primary; Git Bash available.
-- Write material in Markdown with LaTeX maths (`$...$`) unless asked otherwise.
+- Output tools: Node.js, `ffmpeg`, Python (numpy, Pillow). PDF = HTML printed by the approved Edge in
+  headless mode (`--print-to-pdf`). No LaTeX, pandoc or matplotlib.
+- Working files (psets, logs, the student's own notes) are Markdown with LaTeX maths (`$...$`).
+
+## Study materials (student's standing instruction, 2026-12-04)
+When the student asks for materials on a topic, make them by **combining** the book contents (with
+book/section/page), standard videos (title, URL, timestamps) and other standard sources, in the
+**style and format the student names**: a PDF, an interactive HTML+CSS+JS file, or a video. Make
+materials only on request; if the format or style is not stated, ask.

@@ -135,7 +135,7 @@ Other local files: `Hoover - System Programming with C and Unix (2010).pdf` is E
 | `CSE_113_114/CSE 114 - Lab Final 2022 - Set A.pdf`, `... Set B.pdf` | Text | All read (50 marks, 5 questions each) |
 | `CSE_113_114/CSE 114 - Lab Tests (Batch 22).pdf` | Scanned, 5 pp. | Only one page image can be extracted (Q4-Q5) |
 | `_Mixed/1st Semester - CT Questions Collection (mixed courses).pdf` | Scanned, 60 pp. | 2 of 33 images sampled: a CSE 111 CT and a MAT-131 CT. **No CSE 113 CT found yet.** |
-| `_Mixed/1st Semester Finals 2025` | Scanned, 13 pp. | The tool extracts only page 1 (CSE 111). **The CSE 113 2025 paper could not be extracted.** |
+| `_Mixed/1st Semester Finals 2025` | Scanned, 13 pp. | The tool extracted only page 1 (CSE 111). *Fixed 2026-12-04: all 13 pages now extract; analyse the CSE 113 2025 paper before Block 2.* |
 
 ### 2026 final: marks by unit (60 marks, main questions, not the OR alternatives)
 | Unit | Question (marks) | Style |

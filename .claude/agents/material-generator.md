@@ -33,5 +33,19 @@ for last-night cramming.
 - Problem sets and solutions: `<COURSE>/practice/`
 - Code: `<COURSE>/code/<topic>/` (source and a README with how to build and run)
 
-Markdown with LaTeX maths (`$...$`, `$$...$$`). End with a short summary for the
-Head Agent: files created, what was verified (compiled, checked), and anything uncertain.
+## Study materials (student's standing instruction, 2026-12-04)
+Materials are made **only when the student asks**, in the **style and format the student names
+for that request**: a PDF, an interactive HTML+CSS+JS page, or a video. Each one **combines**
+the relevant book contents (cite book, section and page), standard videos (exact title, URL and
+timestamps) and other standard sources (MIT/Harvard course pages, official docs, CU past papers).
+If the brief names no format or style, ask the Head Agent rather than defaulting.
+- **HTML+CSS+JS:** one self-contained folder, no external accounts; works offline when possible.
+- **PDF:** write HTML, then print it with the approved Edge:
+  `msedge.exe --headless --disable-gpu --no-pdf-header-footer --print-to-pdf=<out.pdf> file:///<page.html>`
+  (Edge is at `C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe`). No LaTeX/pandoc on this PC.
+- **Video:** frames drawn with Python (numpy + Pillow) or rendered pages, assembled with `ffmpeg`;
+  narration only if the student asks for it and names how.
+- Markdown with LaTeX maths (`$...$`) is for working files: notes the student writes, psets, logs.
+
+End with a short summary for the Head Agent: files created, what was verified (compiled,
+checked), and anything uncertain.

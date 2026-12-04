@@ -33,5 +33,5 @@ Unit-level status is filled in once each source map lists the units.
 
 ## Next actions
 - [x] Source maps → syllabus §3, `RESOURCES.md`, `schedule/block-1.md`
-- [ ] Notes the maps flagged as missing from local books (write before they are needed): base-r complement subtraction (Day 9), EBCDIC/BCD/Gray code (Day 11; scanned CSE 111 handout now readable), Leibniz's theorem (Day 12), Tower of Hanoi (Day 19)
+- [ ] Topics with thin local coverage. Ask for materials (your format: PDF / HTML+CSS+JS / video) before the day: base-r complement subtraction (Day 9), EBCDIC/BCD/Gray code (Day 11; the scanned CSE 111 handout is now readable), Leibniz's theorem (Day 12), Tower of Hanoi (Day 19)
 - [ ] Day 1 (Sat 2026-12-05): follow `schedule/block-1.md`

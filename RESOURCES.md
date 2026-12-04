@@ -177,7 +177,7 @@ Books live locally in `library/` (git-ignored, never pushed). "PDF = printed + N
 - Nilsson solutions manual is an earlier edition (2015): its problem numbers do not match the 12e text.
 - Stewart, Clegg Student Solutions Manual is for Stewart *Calculus* 9e, not the Concepts and Contexts 5e in the library.
 - CSE 116 "Quiz 2 (2025)" is a shuffled copy of Quiz 1 (2023 session, held 2024-12-19); only one distinct CSE 116 assessment exists.
-- MAT 135 "Semester Final.pdf" is a second copy of the 2026 paper; "Semester Final 2025.pdf" holds page 1 only (page 2 is in _Mixed: 1st Semester Finals 2025).
+- MAT 135 "Semester Final.pdf" is a second copy of the 2026 paper; "Semester Final 2025.pdf" has both pages (Q1–Q8).
 - _Mixed: 1st Semester Finals 2025 (13 pages) and the scanned CSE 111 books (lesson handout, M.P. Singh) extract fully with `tools/pdf_images.py` since its 2026-12-04 fix; earlier runs saw only page 1.
 - Hahn (printed pp. 1–151) and the Unix Tutorial are excerpts.
 - Forouzan is 5e and Rosen 8e; the syllabus names 4e and 7e.
