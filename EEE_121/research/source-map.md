@@ -199,7 +199,7 @@ finished in a second short sitting if needed.
 **Every lab report contains:** (1) Aim; (2) theory with the key formula; (3) circuit diagram (simulator
 screenshot plus component values); (4) data table; (5) calculation vs measurement, with
 $\%\,\text{error} = \dfrac{|\text{measured} - \text{calculated}|}{|\text{calculated}|}\times 100$; (6) graph where relevant;
-(7) discussion of error sources (meter loading, rounding, tolerance) and conclusion. Template: `EEE_121/labs/` (to be created).
+(7) discussion of error sources (meter loading, rounding, tolerance) and conclusion. Template: `EEE_122/lab-report-template.md`.
 
 | Lab | Simulator | Circuit to build | Measure | Report focus |
 |-----|-----------|------------------|---------|--------------|
