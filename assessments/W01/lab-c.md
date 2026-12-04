@@ -38,7 +38,7 @@ Executables (`.exe`) are ignored by `.gitignore`; commit only `.c` and `.md` fil
 ---
 
 ## Task 1 (C-1.1, C-1.2): the compile cycle and the sizes of types
-**Files:** `hello.c`, `errors.md`, `sizes.c` `[King 2e Ch 2 Ex 1 and PP 1; CSE 114 paired task "print `sizeof` for every type"]`
+**Files:** `hello.c`, `errors.md`, `sizes.c` `[King 2e Ch 2 Ex 1 and PP 1; CSE 114 paired task "print sizeof for every type"]`
 
 1. `hello.c`: the K&R "hello, world" program with `int main(void)` and `return 0;`.
 2. `errors.md`: break `hello.c` on purpose in **five** separate ways, one at a time: (a) delete a `;`, (b) delete the

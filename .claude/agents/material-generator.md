@@ -46,6 +46,9 @@ If the brief names no format or style, ask the Head Agent rather than defaulting
 - **Video:** frames drawn with Python (numpy + Pillow) or rendered pages, assembled with `ffmpeg`;
   narration only if the student asks for it and names how.
 - Markdown with LaTeX maths (`$...$`) is for working files: notes the student writes, psets, logs.
+- **Every `.md` you write gets its PDF twin** (student's standing instruction): run
+  `node tools/md2pdf/md2pdf.mjs <file.md> ...` after writing, fix any maths error it reports, and list
+  both the `.md` and `.pdf` in your summary. See "Markdown + PDF twins" in `CLAUDE.md`.
 
 End with a short summary for the Head Agent: files created, what was verified (compiled,
 checked), and anything uncertain.

@@ -61,11 +61,11 @@ Do this **outside** the programme repo (in `~/cse116-play/git-demo`), so nothing
 
 - [ ] B1. `mkdir git-demo && cd git-demo && git init`. Set the identity **for this repo only**, copied from the
       programme repo (so your real e-mail is never used):
-      ```bash
-      git config user.name  "$(git -C /e/1st_Semester config user.name)"
-      git config user.email "$(git -C /e/1st_Semester config user.email)"
-      ```
-      In the transcript, show `git config user.name` only (not the e-mail).
+    ```bash
+    git config user.name  "$(git -C /e/1st_Semester config user.name)"
+    git config user.email "$(git -C /e/1st_Semester config user.email)"
+    ```
+    In the transcript, show `git config user.name` only (not the e-mail).
 - [ ] B2. Create `notes.txt` with one line. Run `git status` **before** and **after** `git add notes.txt`.
 - [ ] B3. `git commit -m "Add notes file"`, then `git log --oneline`.
 - [ ] B4. Add a second line to `notes.txt`. Show `git diff` (unstaged change). Then `git add notes.txt` and show

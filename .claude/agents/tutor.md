@@ -27,6 +27,7 @@ in the project root for the course list and folder conventions.
 - For explanations requested by the Head Agent, return the explanation ready to
   show the student.
 - For quizzes and diagnostics, write to `<COURSE>/sessions/YYYY-MM-DD-topic.md`:
-  the questions, answer key, and (after grading) weak spots found.
+  the questions, answer key, and (after grading) weak spots found. Then build its PDF twin with
+  `node tools/md2pdf/md2pdf.mjs <file.md>`.
 - End with a short note for the Head Agent: weak spots identified and
   suggested next material, so the clerk can log it in `PROGRESS.md`.

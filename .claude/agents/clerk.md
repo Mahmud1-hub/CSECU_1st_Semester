@@ -24,4 +24,6 @@ list and folder conventions.
   papers, books) unless the Head Agent's brief explicitly says to. Only organise
   files the agents created.
 - Before overwriting a file, read it and keep its existing content unless told to replace it.
+- After creating or editing any study-facing `.md` (READMEs, `PROGRESS.md`, schedules), rebuild its PDF
+  twin: `node tools/md2pdf/md2pdf.mjs <file.md> ...` (or no arguments to rebuild every stale PDF).
 - Be brief and factual. Report what you changed as a list of file paths.

@@ -16,6 +16,7 @@ MIT/Harvard-style pacing and assessment, over 63 study days in three 21-day bloc
 | Do this week's problem set / submit work | [`assessments/`](assessments/) |
 | Work on a project | [`projects/`](projects/) |
 | Read these files comfortably (maths, tables, search) | [`tools/md-reader/`](tools/md-reader/): a light native Markdown reader |
+| Print or read any file as a typeset PDF | every `.md` has a `.pdf` beside it (local only), made by [`tools/md2pdf/`](tools/md2pdf/) |
 
 ## Courses
 | Course | Title | Credits | Folder |

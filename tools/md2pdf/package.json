@@ -1,0 +1,12 @@
+{
+  "name": "md2pdf",
+  "private": true,
+  "description": "Markdown (+LaTeX maths) to academic-style PDF via headless Edge",
+  "type": "module",
+  "dependencies": {
+    "highlight.js": "^11.12.0",
+    "katex": "~0.16.22",
+    "marked": "^18.4.0",
+    "marked-katex-extension": "^5.1.13"
+  }
+}

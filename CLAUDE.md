@@ -103,6 +103,20 @@ Root-level: `PROGRESS.md` (overall tracker, clerk-owned).
   Its maths engine (WpfMath) covers less than KaTeX: after writing maths, check unusual commands with
   `tools/md-reader/bin/MdReader.exe --tex-check <one-formula-per-line.txt> <out.txt>` (0 failures expected).
 
+## Markdown + PDF twins (student's standing instruction, 2026-12-04)
+Every study-facing Markdown file gets an **academic-style PDF beside it** (same name, `.pdf`). The `.md` is for
+editing; the PDF is for reading and checking. "Study-facing" = everything except `CLAUDE.md`, `.claude/`, `tools/`
+and `library/`.
+- Build: `node tools/md2pdf/md2pdf.mjs` (only the stale ones) · `--all` (rebuild all) · `<file.md> ...` (just these).
+  First run on a fresh clone: `npm install` inside `tools/md2pdf/`. It prints any maths error per file: fix the
+  Markdown until there are none.
+- After creating or editing any `.md`, rebuild its PDF in the same step, before reporting the work as done.
+- Style lives in `tools/md2pdf/academic.css` (Computer Modern text and KaTeX maths, A4, booktabs tables, running
+  header, "Page X of Y"). Change the look there, never per file.
+- PDFs stay **local only** (`*.pdf` is git-ignored); they are regenerable from the Markdown.
+- In Markdown tables, write $\lvert x\rvert$, never `|x|`, inside maths (a bare `|` splits the cell). Fenced code
+  inside a list item is indented to the item's text, not deeper (deeper turns it into plain text).
+
 ## Study materials (student's standing instruction, 2026-12-04)
 When the student asks for materials on a topic, make them by **combining** the book contents (with
 book/section/page), standard videos (title, URL, timestamps) and other standard sources, in the
