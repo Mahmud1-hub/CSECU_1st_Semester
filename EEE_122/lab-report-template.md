@@ -2,7 +2,7 @@
 
 Date: YYYY-MM-DD · Simulator: Falstad / LTspice / Tinkercad · Related units: E-x.y
 
-Copy this file to `EEE_122/practice/L-x.y-<slug>.md` and fill every section.
+Copy this file to `EEE_122/labs/L-x.y-report.md` and fill every section.
 
 ## 1. Aim
 <One or two sentences: what the lab verifies.>
