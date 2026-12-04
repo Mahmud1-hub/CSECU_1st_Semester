@@ -15,6 +15,7 @@ MIT/Harvard-style pacing and assessment, over 63 study days in three 21-day bloc
 | See where I stand | [`PROGRESS.md`](PROGRESS.md) · [`GRADEBOOK.md`](GRADEBOOK.md) · [`ATTENDANCE.md`](ATTENDANCE.md) |
 | Do this week's problem set / submit work | [`assessments/`](assessments/) |
 | Work on a project | [`projects/`](projects/) |
+| Read these files comfortably (maths, tables, search) | [`tools/md-reader/`](tools/md-reader/): a light native Markdown reader |
 
 ## Courses
 | Course | Title | Credits | Folder |

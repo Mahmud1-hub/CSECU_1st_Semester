@@ -99,6 +99,9 @@ Root-level: `PROGRESS.md` (overall tracker, clerk-owned).
 - Output tools: Node.js, `ffmpeg`, Python (numpy, Pillow). PDF = HTML printed by the approved Edge in
   headless mode (`--print-to-pdf`). No LaTeX, pandoc or matplotlib.
 - Working files (psets, logs, the student's own notes) are Markdown with LaTeX maths (`$...$`).
+  The student reads them in **MD Reader** (`tools/md-reader/`, native WPF, built with `build.ps1`; `bin/` is git-ignored).
+  Its maths engine (WpfMath) covers less than KaTeX: after writing maths, check unusual commands with
+  `tools/md-reader/bin/MdReader.exe --tex-check <one-formula-per-line.txt> <out.txt>` (0 failures expected).
 
 ## Study materials (student's standing instruction, 2026-12-04)
 When the student asks for materials on a topic, make them by **combining** the book contents (with

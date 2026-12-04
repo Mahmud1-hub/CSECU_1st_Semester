@@ -23,3 +23,7 @@ a.out
 
 # Library rename log: lists original download filenames of local-only books
 tools/library-rename-log.tsv
+
+# MD Reader build output and downloaded NuGet packages (rebuild with tools/md-reader/build.ps1)
+tools/md-reader/bin/
+tools/md-reader/packages/
