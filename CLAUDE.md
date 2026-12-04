@@ -90,6 +90,8 @@ Root-level: `PROGRESS.md` (overall tracker, clerk-owned).
   extracts the embedded page images (stdlib only); then view the .jpg/.png with the Read tool.
   `pdftoppm` is NOT installed, so Read cannot render PDF pages directly.
 - C toolchain (Windows, already installed): LLVM-MinGW `gcc` (clang), `lldb`, `mingw32-make`.
-  Git Bash provides vim, grep, awk, sed, find, diff, tar, gzip, less. No WSL/Ubuntu for now (student's choice).
+  Git Bash provides vim, vimtutor, grep, awk, sed, find, diff, tar, gzip, less, ssh. It lacks `man`/`info`
+  (use `--help` or man7.org), `make` (use `mingw32-make`), `zip` (use Windows `tar.exe -a`), `tree`, `top`, `wget`;
+  `chmod` has no visible effect. No WSL/Ubuntu for now (student's choice).
 - Shell: PowerShell primary; Git Bash available.
 - Write material in Markdown with LaTeX maths (`$...$`) unless asked otherwise.

@@ -12,8 +12,14 @@ imgs=[]
 for m in re.finditer(rb"<<(.{0,800}?)>>\s*stream\r?\n",data,re.S):
     d=m.group(1)
     if b"/Image" not in d: continue
-    lm=re.search(rb"/Length (\d+)(?! \d+ R)",d); s=m.end()
-    e=s+int(lm.group(1)) if lm else data.index(b"endstream",s)
+    s=m.end(); n=None
+    ref=re.search(rb"/Length\s+(\d+)\s+(\d+)\s+R",d)
+    if ref:  # indirect length: resolve "N G obj <int>"
+        lo=re.search(rb"(?<!\d)"+ref.group(1)+rb"\s+"+ref.group(2)+rb"\s+obj\s*(\d+)",data)
+        n=int(lo.group(1)) if lo else None
+    else:
+        lm=re.search(rb"/Length\s+(\d+)(?!\d)",d); n=int(lm.group(1)) if lm else None
+    e=s+n if n else data.index(b"endstream",s)
     if e-s<20000: continue
     imgs.append((d,s,e))
 print(f"pages={pages} images={len(imgs)}")
