@@ -7,11 +7,13 @@ Grades live in [`GRADEBOOK.md`](GRADEBOOK.md), attendance in [`ATTENDANCE.md`](A
 | Item | Status | Note |
 |---|---|---|
 | Syllabus v1.0.1 | ✅ | Calendar moved +2 days; Day 1 = Sat 2026-12-05 |
-| Source maps (6 subject pairs) | 🟨 | `<COURSE>/research/source-map.md` |
-| Syllabus §3 course content | ⬜ | Built from the source maps |
-| `RESOURCES.md` | ⬜ | Built from the source maps |
-| `schedule/block-1.md` | ⬜ | Needed before Day 1 |
-| Project specs (`projects/README.md`) | ⬜ | Final choice at the start of Block 2 |
+| Source maps (6 subject pairs) | ✅ | `<COURSE>/research/source-map.md` |
+| Syllabus §3 course content | ✅ | Unit tables for all six pairs |
+| `RESOURCES.md` | ✅ | Primary / Supplement / Reference, by week |
+| `schedule/block-1.md` | ✅ | 21 days, every pomodoro |
+| Week 1 psets + lab tasks | 🟨 | `assessments/W01/` |
+| Course READMEs, error logs | 🟨 | One per course folder |
+| Project specs (`projects/README.md`) | 🟨 | Final choice at the start of Block 2 |
 
 ## By course
 Unit-level status is filled in once each source map lists the units.
@@ -30,5 +32,6 @@ Unit-level status is filled in once each source map lists the units.
 |---|---|---|---|---|
 
 ## Next actions
-- [ ] Finish source maps → syllabus §3, `RESOURCES.md`, `schedule/block-1.md`
+- [x] Source maps → syllabus §3, `RESOURCES.md`, `schedule/block-1.md`
+- [ ] Notes the maps flagged as missing from local books (write before they are needed): base-r complement subtraction (Day 9), EBCDIC/BCD/Gray code (Day 11; scanned CSE 111 handout now readable), Leibniz's theorem (Day 12), Tower of Hanoi (Day 19)
 - [ ] Day 1 (Sat 2026-12-05): follow `schedule/block-1.md`

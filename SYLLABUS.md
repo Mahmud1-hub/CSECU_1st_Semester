@@ -83,7 +83,203 @@ Tiers are how 20 credits fit into 146 hours honestly: depth goes where it pays o
 > Detailed unit lists (IDs, tiers, pomodoro estimates, exact chapters and pages) for every course are in
 > §3.1–3.6. They are generated from the source maps in each course's `research/` folder.
 
-<!-- COURSE-CONTENT -->
+### 3.1 CSE 111 Introduction to Computer Science
+Source map (chapters, pages, exercises, past-paper analysis): [`CSE_111/research/source-map.md`](CSE_111/research/source-map.md).
+Pomodoros per block: B1 8 · B2 9 · B3 8
+
+| Block | ID | Unit | CLO | Tier | Pom |
+|---|---|---|---|---|---|
+| 1 | I-1.1 | Central ideas: data vs information vs code, abstraction, modularity, algorithms, programming, creativity | 1 | Core | 0.5 |
+| 1 | I-1.2 | Device classes and infrastructure (mobile, IoT, embedded, cloud clusters); generations, 5th gen, ULSI, technological singularity | 2 | Standard (exam: Core for generations) | 0.5 |
+| 1 | I-1.3 | Computational thinking: decomposition, pattern recognition, abstraction, algorithm design; flowchart/pseudocode | 4 | Core | 0.5 |
+| 1 | I-1.4 | Number systems and conversions: any base ↔ decimal, binary ↔ octal/hex, fractions, invalid-numeral check | 1 | Core | 1.5 |
+| 1 | I-1.5 | Signed/unsigned integers, sign-magnitude, 1's and 2's complement, overflow; binary add/sub/mul; **complement ("additive") subtraction in any base** incl. base 7, meaning of the end carry | 1 | Core | 1.5 |
+| 1 | I-1.6 | Floating point: normalisation, excess/bias, IEEE 754 single and double | 1 | Standard | 0.5 |
+| 1 | I-1.7 | Text: ASCII-7/8 and ordering, Unicode code points, **UTF-8 by hand**, EBCDIC, **BCD, zoned and packed decimal**, Gray code | 1, 5 | Core | 1 |
+| 1 | I-1.8 | Images and sound (raster vs vector, pixels, colour/grayscale depth, sampling); logic, shift and arithmetic operations on bit patterns (masks) | 1, 5 | Standard | 0.5 |
+| 1 | I-1.9 | Boolean algebra and gates: laws, De Morgan, minterms/maxterms, SOP/POS, 3–4 variable K-map, **NAND-only and NOR-only circuits**, half/full adder | 1 | Core | 1.5 |
+| 2 | I-2.1 | Machine organisation: anatomy/block diagram, CPU (ALU, CU, registers, `ADD A,B` walk-through), instruction cycle, system bus (address/data/control), multicore and why more processors are not always faster, GPU | 2 | Core | 2 |
+| 2 | I-2.2 | Memory: hierarchy, RAM/ROM types (SRAM/DRAM, PROM/EPROM/EEPROM), cache, interleaving, cost per bit | 2 | Core | 1 |
+| 2 | I-2.3 | Storage and I/O: HDD geometry and capacity, access time vs transfer rate, SSD vs HDD, optical; I/O devices (keyboard path, scanner, OMR, OCR, LED vs LCD, printers); interrupts and DMA | 2 | Core | 2 |
+| 2 | I-2.4 | OS role: kernel, drivers, program/process/thread, user vs kernel mode, memory management (uni-/multiprogramming) | 2 | Core | 1 |
+| 2 | I-2.5 | Virtualisation (hypervisors, VMs) and containers | 2 | Standard | 0.5 |
+| 2 | I-2.6 | Directory structures, file systems, physical vs logical drives, partition tables (MBR/GPT), boot process and boot managers | 2, 5 | Standard | 1 |
+| 2 | I-2.7 | Programming systems: high- vs machine-level, compiler, interpreter, JIT, assembler, linker, loader; errors (syntax/run-time/logic), testing vs debugging; editors, IDEs, LSP, debuggers | 3 | Core | 1.5 |
+| 3 | I-3.1 | Programming paradigms: procedural, OO, functional, declarative; language generations | 3 | Core | 1 |
+| 3 | I-3.2 | ADTs, algorithm correctness and efficiency, Big-O, linear vs binary search; design an algorithm for a scenario | 1, 4 | Core | 1.5 |
+| 3 | I-3.3 | Networks: layering, OSI vs TCP/IP, protocols, addressing (MAC/IP/port), IPv4 vs IPv6, DNS/domains, hub/switch/bridge/router/gateway, point-to-point vs end-to-end, wireless (Bluetooth, IR, satellite), Internet/intranet/extranet | 2, 6 | Core | 2 |
+| 3 | I-3.4 | Security and privacy: malware types, public-key crypto (concept and toy RSA), best practices and tools | 6 | Standard | 1 |
+| 3 | I-3.5 | Text vs binary files, file formats, pipes and power tools (`grep`, `sort`, `uniq`, `wc`, `cut`), archiving and compression (`tar`, `gzip`, lossless vs lossy) | 5 | Standard | 1 |
+| 3 | I-3.6 | Regular expressions (character classes, anchors, quantifiers, groups) | 5 | Standard | 0.5 |
+| 3 | I-3.7 | Mock final under 2026 rules (answer all 6, with ORs) and review | all | Core | 1 |
+
+### 3.2 CSE 113 + CSE 114 Structured Programming (C)
+Source map (chapters, pages, exercises, past-paper analysis): [`CSE_113/research/source-map.md`](CSE_113/research/source-map.md).
+Pomodoros per block: B1 22 · B2 22 · B3 21
+
+| Block | ID | Unit | CLO | Tier | Pom |
+|---|---|---|---|---|---|
+| 1 | C-1.1 | Toolchain and compile cycle (`gcc -Wall -Wextra -std=c17 -g`, reading errors, `lldb` basics); program structure, `main`, comments | 1, 5 | Core | 2 |
+| 1 | C-1.2 | Identifiers, keywords, tokens; basic types and ranges, modifiers; constants (`#define`, `const`); `sizeof` | 1 | Core | 2 |
+| 1 | C-1.3 | Formatted I/O: `printf`/`scanf` conversion specs, field width/precision, escape sequences, `scanf` pitfalls | 1 | Core | 2 |
+| 1 | C-1.4 | Expressions and operators: arithmetic, `/` and `%` on ints, assignment, compound, `++`/`--` (pre/post), relational, logical, conditional `?:`, precedence and associativity, implicit conversion and casts | 1 | Core (exam-heavy) | 3 |
+| 1 | C-1.5 | Selection: `if`/`else`, cascaded `if`, nested `if`, `switch` (fall-through, `break`), `?:` rewrites | 1 | Core (exam-heavy) | 3 |
+| 1 | C-1.6 | Loops: `while`, `for`, `do-while`, `break`/`continue`, nested loops, loop conversion, patterns and series | 1 | Core (most exam-heavy) | 4 |
+| 1 | C-1.7 | Functions: definition, prototype, parameters (call by value), `return`, library functions (`math.h`, `ctype.h`), `exit` | 2 | Core | 3 |
+| 1 | C-1.8 | Scope and storage: local, global (external), `static` local, blocks | 2 | Core | 1 |
+| 1 | C-1.9 | Recursion: factorial, Fibonacci, power (fast exponentiation), GCD, sum of series, Tower of Hanoi; recursive vs iterative; tracing call stacks | 2 | Core (exam-heavy) | 2 |
+| 2 | C-2.1 | 1D arrays: declare, initialise, traverse, max/min, frequency count, linear search | 3 | Core | 3 |
+| 2 | C-2.2 | 2D arrays: matrix input/output, add, multiply, diagonal sum, transpose | 3 | Core | 2 |
+| 2 | C-2.3 | Arrays and functions; bubble/selection sort; binary search | 3 | Core | 2 |
+| 2 | C-2.4 | Pointers: `&`, `*`, pointer assignment, pointers as arguments (swap; "call by reference"), pointers as return values, `const`, `NULL` | 3 | Core | 3 |
+| 2 | C-2.5 | Pointer arithmetic; pointers and arrays; array name as pointer; pointers and 2D arrays | 3 | Core | 2 |
+| 2 | C-2.6 | Strings: literals vs arrays, `scanf("%s")` vs `fgets`, `<string.h>`, manual `strlen`/`strcpy`/`strcmp`/concat/reverse, palindrome, case conversion, arrays of strings, `argv` | 3 | Core (exam-heavy) | 4 |
+| 2 | C-2.7 | `typedef`; structures, nested structures, arrays of structures, structures and functions/pointers (`->`); padding and alignment | 3 | Core (exam-heavy) | 3 |
+| 2 | C-2.8 | Unions, enumerations, tagged union (enum + union) | 3 | Standard | 1 |
+| 2 | C-2.9 | Integration: student information system (array of structs, sort by field, search by roll) | 3 | Core | 2 |
+| 3 | C-3.1 | Pointers to pointers, `void *` and casts with pointers, function pointers (`qsort` comparator) | 3, 4 | Standard | 2 |
+| 3 | C-3.2 | Dynamic memory: `malloc`/`calloc`/`realloc`/`free`, dynamic strings and arrays, leaks, dangling pointers, AddressSanitizer | 4 | Core | 3 |
+| 3 | C-3.3 | Linked lists: insert, delete, search, traverse, free | 4 | Core | 3 |
+| 3 | C-3.4 | Files: streams, `stdin`/`stdout`/`stderr`, redirection, `fopen` modes, `fprintf`/`fscanf`/`fgets`/`fputs`, text vs binary, `fread`/`fwrite`, `feof` pitfalls | 4 | Core (exam-heavy) | 4 |
+| 3 | C-3.5 | Bitwise operators, shifts, masking (set/clear/toggle/test), hex/binary tracing, bit-fields | 4 | Core | 2 |
+| 3 | C-3.6 | Preprocessor: `#include`, object- and function-like macros, parenthesisation and side-effect pitfalls, conditional compilation, include guards | 5 | Core | 2 |
+| 3 | C-3.7 | Multi-file programs: headers, `extern`, separate compilation, Makefile (`mingw32-make`) | 5 | Core | 2 |
+| 3 | C-3.8 | Error handling and testing: return codes, `errno`/`perror`, `assert`, simple test functions | 5 | Standard | 1 |
+| 3 | C-3.9 | Standard and external libraries survey; storage classes and declarations recap | 5 | Enrichment | 1 |
+| 3 | C-3.10 | Exam rehearsal: one timed past paper plus error review | all | Core | 1 |
+
+The C project (~20 pomodoros) comes from the project budget, not from these 65.
+
+### 3.3 CSE 116 System and Software Tools Lab
+Source map (chapters, pages, exercises, past-paper analysis): [`CSE_116/research/source-map.md`](CSE_116/research/source-map.md).
+Pomodoros per block: B1 8 · B2 9 · B3 8
+
+| Block | ID | Unit | CLO | Tier | Pom |
+|---|---|---|---|---|---|
+| 1 | T-1.1 | OS families, Unix history, Unix philosophy | 1 | Core | 1 |
+| 1 | T-1.2 | Power-user computing: terminals, shells, CLI vs GUI, control keys | 1 | Standard | 0.5 |
+| 1 | T-1.3 | Reading technical texts and manual pages | 1 | Core | 1 |
+| 1 | T-1.4 | Finding information online and judging reliability | 1 | Standard | 0.5 |
+| 1 | T-1.5 | Filesystem navigation: `pwd ls cd mkdir cp mv rm rmdir`, absolute/relative paths, `.` `..` `~` | 1 | Core | 1.5 |
+| 1 | T-1.6 | Viewing and counting: `cat less head tail wc echo`, wildcards | 1 | Core | 1 |
+| 1 | T-1.7 | Redirection and pipes: `>`, `>>`, `<`, `2>`, `\|`, `sort`, `uniq` (preview) | 1 | Core | 1 |
+| 1 | T-1.8 | Basic Git daily workflow: `config init status add commit log diff push`, `.gitignore` intro | 2 | Core | 1.5 |
+| 2 | T-2.1 | Programming environments: compiler toolchain, IDE vs editor + terminal, PATH | 3 | Core | 1 |
+| 2 | T-2.2 | Vim I: modes, motion, edit, save (vimtutor ch. 1) | 3 | Core | 1.5 |
+| 2 | T-2.3 | Vim II: text objects, visual mode, search and replace, `.vimrc` | 3 | Standard | 1 |
+| 2 | T-2.4 | GNU core utilities tour, `find`, `xargs` | 1 | Core | 1 |
+| 2 | T-2.5 | Regular expressions and `grep` | 1 | Core | 1.5 |
+| 2 | T-2.6 | `sed` and `awk` | 1 | Core | 1.5 |
+| 2 | T-2.7 | Pipelines that solve a problem (word frequency, data cleaning) | 1 | Standard | 1 |
+| 2 | T-2.8 | Compression and archiving: `tar gzip bzip2 xz unzip` (`zip` missing) | 1 | Core | 0.5 |
+| 3 | T-3.1 | Debugging with LLDB (instead of gdb) | 3 | Core | 2 |
+| 3 | T-3.2 | Build systems: GNU make (`mingw32-make`) | 3 | Core | 1.5 |
+| 3 | T-3.3 | Git branching and merging | 2 | Core | 1.5 |
+| 3 | T-3.4 | Merge conflicts and undoing things | 2 | Core | 1 |
+| 3 | T-3.5 | Remotes, `.gitignore`, history, pull requests | 2 | Core | 1 |
+| 3 | T-3.6 | Shell scripting basics (variables, `$1`, `if`, `for`, exit status) | 1 | Standard | 1 |
+| 3 | T-3.7 | OverTheWire Bandit, levels 0–10 | 1 | Enrichment | (outside budget) |
+
+T-3.7 (OverTheWire Bandit) is optional enrichment outside the budget. Permissions, processes/job control and package managers wait for WSL (Git Bash cannot show them).
+
+### 3.4 EEE 121 + EEE 122 Electrical Engineering
+Source map (chapters, pages, exercises, past-paper analysis): [`EEE_121/research/source-map.md`](EEE_121/research/source-map.md).
+Pomodoros per block: B1 12 · B2 10 · B3 11
+
+| Block | ID | Unit | CLO | Tier | Pom |
+|---|---|---|---|---|---|
+| 1 | E-1.1 | Quantities, SI units and prefixes; charge, voltage, current, resistance; sources; passive elements (R, L, C overview) | 1 | Standard | 1 |
+| 1 | E-1.2 | Ohm's law; power and energy; resistor power rating | 1, 2 | Core | 1.5 |
+| 1 | E-1.3 | Series circuits, KVL, voltage-divider rule (VDR), ground/subscript notation ($V_{ab}$, $V_b$) | 2 | Core | 2 |
+| 1 | E-1.4 | Parallel circuits, KCL, current-divider rule (CDR) | 2 | Core | 1.5 |
+| 1 | E-1.5 | Series-parallel (compound) circuits; loaded dividers; bridge networks | 2 | Core | 1.5 |
+| 1 | E-1.6 | Practical sources, source conversion; branch-current method | 2 | Core | 1.5 |
+| 1 | E-1.7 | Mesh (incl. supermesh) and nodal (incl. supernode) analysis; determinants/Cramer | 2, 3 | Core | 3 |
+| 2 | E-2.1 | Superposition (and why it fails for power) | 2 | Core | 1.5 |
+| 2 | E-2.2 | Thevenin and Norton equivalents | 2 | Core | 2.5 |
+| 2 | E-2.3 | Maximum power transfer; reciprocity | 2 | Standard | 1 |
+| 2 | E-2.4 | Capacitors: capacitance, series/parallel, energy; inductors: inductance, series/parallel, energy | 1 | Standard | 1.5 |
+| 2 | E-2.5 | RC charging and discharging; time constant $\tau = RC$; $v_C$, $i_C$ sketches | 3 | Core | 2 |
+| 2 | E-2.6 | RL storage and decay; $\tau = L/R$ | 3 | Standard | 1.5 |
+| 3 | E-3.1 | AC generation; sinusoid parameters (peak, p-p, period, frequency, $\omega$); phase lead/lag | 3 | Core | 1.5 |
+| 3 | E-3.2 | Average and RMS (effective) values; proof of $V_{rms} = V_m/\sqrt{2}$ | 3 | Core | 1 |
+| 3 | E-3.3 | Complex numbers (rectangular/polar, conversions, arithmetic) and phasors | 5 | Core | 2 |
+| 3 | E-3.4 | R, L, C response to sinusoids; reactance; frequency response of R, L, C | 3 | Core | 1.5 |
+| 3 | E-3.5 | Impedance and admittance; series, parallel and series-parallel ac circuits; phasor diagrams | 3, 5 | Core | 2 |
+| 3 | E-3.6 | Average (real), reactive and apparent power; power triangle; power factor (leading/lagging) | 4 | Core | 1.5 |
+| 3 | E-3.7 | Series and parallel resonance; quality factor $Q$; bandwidth and selectivity | 4 | Standard | 1.5 |
+
+Plus labs and review per block (EEE 122): Block 1 labs L-1.1–L-1.3 (3); Block 2 labs L-2.1–L-2.2, past-paper set and timed test (5); Block 3 labs L-3.1–L-3.3 and final past-paper set (4). Lab plan: `EEE_121/research/source-map.md` §6.
+
+### 3.5 MAT 133 Discrete Mathematics
+Source map (chapters, pages, exercises, past-paper analysis): [`MAT_133/research/source-map.md`](MAT_133/research/source-map.md).
+Pomodoros per block: B1 15 · B2 15 · B3 15
+
+| Block | ID | Unit | CLO | Tier | Pom |
+|---|---|---|---|---|---|
+| 1 | D-1.1 | Propositions, connectives, truth tables, conditionals (converse, contrapositive, inverse) | 2 | Core | 2 |
+| 1 | D-1.2 | Logical equivalence, laws of the algebra of propositions, tautology and satisfiability ("logical truth") | 2 | Core | 2.5 |
+| 1 | D-1.3 | Predicates, quantifiers, nested quantifiers, negating quantified statements, translating English | 2 | Core | 2.5 |
+| 1 | D-1.4 | Sets: notation, subsets, power set, Cartesian product, set operations and identities, element-wise proofs | 1 | Core | 2 |
+| 1 | D-1.5 | Functions: injective, surjective, bijective, inverse, composition, floor and ceiling | 1 | Core | 2 |
+| 1 | D-1.6 | Relations: properties (ref/sym/antisym/trans), representation, closures (reflexive, symmetric, transitive; Warshall) | 1 | Core | 2 |
+| 1 | D-1.7 | Equivalence relations and partitions; partial orders, Hasse diagrams | 1 | Core (equiv.) / Standard (posets) | 1.5 |
+| 1 | D-1.8 | Cardinality of infinite sets: countable sets, Cantor's diagonal argument | 1 | Standard | 0.5 |
+| 2 | D-2.1 | Rules of inference; proof methods: direct, contrapositive, contradiction, cases, iff, counterexample | 2 | Core | 2.5 |
+| 2 | D-2.2 | Ordinary induction, strong induction, well ordering | 2 | Core | 3 |
+| 2 | D-2.3 | Recursive definitions and structural induction | 2 | Standard | 1.5 |
+| 2 | D-2.4 | State machines, the invariant principle, partial correctness and termination | 2 | Standard | 1.5 |
+| 2 | D-2.5 | Counting rules: sum, product, generalized product, bijection, division; counting sequences and subsets | 3 | Core | 2 |
+| 2 | D-2.6 | Permutations, combinations, repetition (MISSISSIPPI-type), binomial theorem | 3 | Core | 2 |
+| 2 | D-2.7 | Pigeonhole principle | 3 | Core | 1 |
+| 2 | D-2.8 | Inclusion–exclusion and combinatorial proofs | 3 | Core (I–E) / Standard (comb. proofs) | 1.5 |
+| 3 | D-3.1 | Recurrences: setting up, linear homogeneous and non-homogeneous with constant coefficients | 3 | Core | 2 |
+| 3 | D-3.2 | Ordinary generating functions: closed forms, using them to count and to solve recurrences | 3 | Standard | 1 |
+| 3 | D-3.3 | Asymptotic growth: $O$, $\Omega$, $\Theta$, $o$, $\sim$ | 3 | Core | 1 |
+| 3 | D-3.4 | Graphs: terminology, degree and handshake, special graphs, bipartite, isomorphism, representations, connectivity | 4 | Core | 2 |
+| 3 | D-3.5 | Euler circuits and paths, Hamiltonian cycles | 4 | Core | 1 |
+| 3 | D-3.6 | Planarity, Euler's formula, Kuratowski; graph colouring | 4 | Standard | 1.5 |
+| 3 | D-3.7 | Trees and rooted trees: terminology, $n-1$ edges, expression trees and traversals, DFS/BFS spanning trees; plus shortest path (Dijkstra) and MST (Prim), which are examined in 2023 | 4 | Core | 2 |
+| 3 | D-3.8 | Divisibility, gcd and Euclid's algorithm, primes, fundamental theorem of arithmetic, prime number theorem (statement) | 5 | Core | 2 |
+| 3 | D-3.9 | Congruences, linear congruences, inverses, CRT, Fermat's little theorem, RSA overview | 5 | Core | 2.5 |
+
+Shortest paths (Dijkstra) and minimum spanning trees (Prim) are added to D-3.7 because the 2023 final examined them.
+
+### 3.6 MAT 135 Calculus and Analytic Geometry
+Source map (chapters, pages, exercises, past-paper analysis): [`MAT_135/research/source-map.md`](MAT_135/research/source-map.md).
+Pomodoros per block: B1 17 · B2 17 · B3 16
+
+| Block | ID | Unit | CLO | Tier | Pom |
+|---|---|---|---|---|---|
+| 1 | M-1.0 | Prerequisite refresher: functions, inverse, domain/range; limit laws; derivative rules (product, quotient, chain, implicit, inverse trig, log differentiation) | 1 | Core | 3 |
+| 1 | M-1.1 | Real numbers: bounds, sup/inf, completeness (LUB); ε-neighbourhoods, interior/isolated/accumulation points, open/closed sets; countable vs uncountable | 1 | Core (sup/inf, neighbourhoods) / Enrichment (countability) | 2 |
+| 1 | M-1.2 | Limits and continuity formally: ε–δ, one-sided limits, continuity and differentiability of piecewise functions | 1 | Core | 2 |
+| 1 | M-1.3 | Sequences and series: convergence, geometric/telescoping, nth-term, integral, comparison, limit comparison, ratio, root, alternating; absolute vs conditional; lim sup / lim inf | 2 | Core (tests) / Enrichment (lim sup) | 2.5 |
+| 1 | M-1.4 | Derivatives modelling change: velocity/acceleration, related rates, critical points, first/second derivative tests, concavity, inflection, curve sketching, optimisation | 1 | Core | 2.5 |
+| 1 | M-1.5 | IVT, Rolle's theorem, Mean Value Theorem (statement, verification, finding $c$) | 1–2 | Core | 1.5 |
+| 1 | M-1.6 | Indeterminate forms and L'Hôpital's rule (incl. $0^0$, $1^\infty$, $\infty-\infty$) | 1 | Standard | 1 |
+| 1 | M-1.7 | Successive differentiation, $n$th derivatives, Leibniz's theorem ($y_n$ relations) | 1 | Standard | 1 |
+| 1 | M-1.8 | Power series, radius/interval of convergence; Taylor/Maclaurin series; Taylor's theorem with remainder | 2 | Core | 1.5 |
+| 2 | M-2.1 | Antiderivatives, indefinite integrals, substitution | 4 | Core | 2 |
+| 2 | M-2.2 | Riemann sums, definite integral as a limit of sums, FTC I and II | 4 | Core | 2 |
+| 2 | M-2.3 | Techniques: by parts, trig integrals, trig substitution, partial fractions, completing the square | 4 | Core | 3.5 |
+| 2 | M-2.4 | Reduction formulas ($\int\tan^n x$, $\int\sin^n x$), Wallis' formula; beta–gamma (survey) | 4 | Standard (reduction/Wallis) / Enrichment (beta–gamma) | 1.5 |
+| 2 | M-2.5 | Area between curves | 4 | Core | 1 |
+| 2 | M-2.6 | Arc length (Cartesian); parametric and polar curves: area and arc length (cycloid, cardioid) | 4 | Core | 2.5 |
+| 2 | M-2.7 | Double integrals over rectangles (iterated, Fubini); polar double integrals | 4 | Standard | 1.5 |
+| 2 | M-2.8 | Triple integrals; cylindrical and spherical coordinates; volumes | 4 | Standard | 2 |
+| 2 | M-2.9 | Mixed review: past-paper Q3/Q5/Q6-type set | 4 | Core | 1 |
+| 3 | M-3.1 | ODE basics and modelling: order/degree, solutions, IVPs, slope fields; exponential growth/decay, Newton cooling, logistic | 5 | Core | 2 |
+| 3 | M-3.2 | First-order techniques: separable, linear (integrating factor), exact, homogeneous, Bernoulli, substitution $u=x+y$ | 5 | Core | 3 |
+| 3 | M-3.3 | Existence and uniqueness; autonomous equations, phase line, equilibria and stability | 5 | Standard | 1.5 |
+| 3 | M-3.4 | Systems as models: predator–prey, SIR epidemic, phase plane (qualitative) | 5 | Enrichment | 1 |
+| 3 | M-3.5 | 2D: change of axes (translation, rotation), pair of straight lines, general second-degree equation, classifying and reducing conics (focus, directrix, latus rectum) | 3 | Core | 3 |
+| 3 | M-3.6 | 3D basics: coordinates, direction cosines/ratios, projection, collinear/coplanar points | 3 | Core | 1.5 |
+| 3 | M-3.7 | Planes and lines in 3D; shortest distance between skew lines | 3 | Core | 2 |
+| 3 | M-3.8 | Sphere, cone, cylinder, surfaces of revolution, quadrics; homogeneous coordinates | 3 | Enrichment | 1 |
+| 3 | M-3.9 | Final mixed review (timed half paper) | all | Core | 1 |
+
+Second-order constant-coefficient ODEs and partial derivatives appear only in the old MAT 131/231 papers: Enrichment, outside the 50 pomodoros.
 
 ---
 
@@ -202,12 +398,12 @@ Attendance is logged daily in [`ATTENDANCE.md`](ATTENDANCE.md) and committed to 
 
 | # | Subject pair | Project (final choice made at the start of Block 2) |
 |---|---|---|
-| P1 | CSE 111 | <!-- P1 --> |
-| P2 | CSE 113 + 114 | <!-- P2 --> |
-| P3 | CSE 116 | <!-- P3 --> |
-| P4 | EEE 121 + 122 | <!-- P4 --> |
-| P5 | MAT 133 | <!-- P5 --> |
-| P6 | MAT 135 | <!-- P6 --> |
+| P1 | CSE 111 | Recommended: **`bitsx` bits explorer** in C (number bases, complements, IEEE 754, UTF-8) |
+| P2 | CSE 113 + 114 | Recommended: **Student Records Manager** (multi-file C, structs, files, dynamic memory, Makefile, Git) |
+| P3 | CSE 116 | Recommended: **shell toolkit for this study repo** (stats on notes, logs and attendance) |
+| P4 | EEE 121 + 122 | Recommended: **mesh/nodal solver** in C by Gaussian elimination, checked against LTspice |
+| P5 | MAT 133 | Recommended: **number-theory and toy RSA tool** in C (gcd, modular inverse, fast exponentiation) |
+| P6 | MAT 135 | Recommended: **Euler vs RK4 ODE solver** in C for exponential, logistic and SIR models |
 
 Full specifications, milestones and rubrics are in [`projects/README.md`](projects/README.md).
 All projects are due **Tue 2027-02-16, 23:59**, the last day of finals.
@@ -280,4 +476,4 @@ E:\1st_Semester\
 | Version | Date | Change |
 |---|---|---|
 | v1.0 | 2026-12-01 | First issue, after the intake interview |
-| v1.0.1 | 2026-12-04 | Whole calendar moved +2 days (Day 1 = Sat 2026-12-05), because the Block 1 schedule was not ready by the original start date. Structure, weights and rules are unchanged. CSE 116 quiz source clarified |
+| v1.0.1 | 2026-12-04 | Whole calendar moved +2 days (Day 1 = Sat 2026-12-05), because the Block 1 schedule was not ready by the original start date. Structure, weights and rules are unchanged. CSE 116 quiz source clarified. §3 course content filled from the six source maps; §6 recommended projects named |
