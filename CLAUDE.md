@@ -71,6 +71,22 @@ All agents run on the latest Opus; effort is set in each agent file's frontmatte
 6. **Talk to the student directly** for quick answers; use `tutor` for longer
    teaching sessions or when a topic needs a structured walkthrough.
 
+## Daily running (student's standing instructions, 2026-12-05)
+- **Day plans:** `schedule/block-N.md` is the block's master table. `schedule/day-NN.txt` is the plain-text, step-by-step
+  plan for one day (Source / Do / Output / Manner per pomodoro, then a close-the-day step). Write the next day's file when
+  a day is reported.
+- **Reporting a pomodoro:** the student writes rough results and notes (e.g. `CSE_116/code/Wnn/transcript.md`).
+  `clerk` formats them, keeping the student's explanations word for word, because it is graded work. It also replaces the
+  Windows user name and PC name with `<you>` and `<host>`, since the repo is public. `tutor` writes formative feedback
+  (no marks, no viva answers) to `<COURSE>/sessions/YYYY-MM-DD-Pn-feedback.md` and adds error-log rows. Then the head agent
+  reviews, rebuilds the PDFs, commits and pushes.
+- **Carry-over (SYLLABUS §7):** pomodoros not done roll to the next day, in order. That day's attendance is counted out
+  of the larger total. If the student studies fewer subjects in a day than planned, the skipped ones get extra time over
+  the next days, so each subject keeps its share.
+- **Attendance:** log the real count in `ATTENDANCE.md`. If the student decides a day's status themselves (e.g. Present
+  after a late start), apply it and footnote it as their decision. Real focus time for split or long pomodoros goes in
+  its Time log.
+
 ## Folder conventions (per course folder)
 ```
 <COURSE>/
