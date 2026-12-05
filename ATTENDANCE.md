@@ -8,10 +8,10 @@ Block retake if < 16/21 in a block. Programme fail if < 48/63 overall.
 ## Running totals
 | Block | Days held | Present-equivalent | % | Status |
 |---|---|---|---|---|
-| Block 1 | 0 / 21 | 0 | — | — |
+| Block 1 | 1 / 21 | 0 | 0% | — |
 | Block 2 | 0 / 21 | 0 | — | — |
 | Block 3 | 0 / 21 | 0 | — | — |
-| **Overall** | 0 / 63 | 0 | — | — |
+| **Overall** | 1 / 63 | 0 | 0% | — |
 
 ## Daily log
 Add one row per day (or ask Claude to add it). Pomodoros = done / planned.
@@ -19,8 +19,8 @@ Add one row per day (or ask Claude to add it). Pomodoros = done / planned.
 ### Block 1 (Sat 2026-12-05 → Fri 2026-12-25)
 | Day | Date | Pomodoros | Status | Note (one line: what got done or what slipped) |
 |---|---|---|---|---|
-| 1 | 2026-12-05 Sat | /7 | | |
-| 2 | 2026-12-06 Sun | /5 | | |
+| 1 | 2026-12-05 Sat | 1/7 | Absent (0) | Late start; P1 done (CSE 116 Part A). P2–P7 moved to Day 2. P1 took 85 min (20+20+25+20, 4 sittings, 10–12 min gaps) |
+| 2 | 2026-12-06 Sun | /11 | | |
 | 3 | 2026-12-07 Mon | /5 | | |
 | 4 | 2026-12-08 Tue | /5 | | |
 | 5 | 2026-12-09 Wed | /5 | | |
@@ -40,3 +40,10 @@ Add one row per day (or ask Claude to add it). Pomodoros = done / planned.
 | 19 | 2026-12-23 Wed | /5 | | |
 | 20 | 2026-12-24 Thu | /5 | | |
 | 21 | 2026-12-25 Fri | /7 | | |
+
+### Time log (actual focus time per planned pomodoro)
+Log the real time here whenever a pomodoro runs long or is split. It shows which tasks are over-sized, so the plan can be re-cut.
+
+| Day | Pomodoro | Planned | Actual focus | Sittings | Note |
+|---|---|---|---|---|---|
+| 1 | P1 CSE 116 T-1.5 | 25 min | 85 min | 20+20+25+20 (gaps 10–12 min) | first time in Git Bash; Part A was sized too big for one pomodoro |

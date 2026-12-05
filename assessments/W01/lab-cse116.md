@@ -39,22 +39,22 @@ exercises) are done on Day 6 (P4), when you also tidy the transcript and write `
 ## Part A (T-1.5): moving around the filesystem
 Work in `~/cse116-play` (create it first). Tick each item in the transcript as `- [x]`.
 
-- [ ] A1. `cd ~`, `pwd`, then `mkdir -p cse116-play/a/b/c` and `cd cse116-play`. Show `pwd` again.
-- [ ] A2. `ls`, `ls -l` and `ls -la`. Under the output, say what `.` and `..` are and why only `-a` shows them.
-- [ ] A3. **Relative paths:** from `cse116-play`, go to `a/b/c` in one command; then back to `cse116-play` with `..`
+- [x] A1. `cd ~`, `pwd`, then `mkdir -p cse116-play/a/b/c` and `cd cse116-play`. Show `pwd` again.
+- [x] A2. `ls`, `ls -l` and `ls -la`. Under the output, say what `.` and `..` are and why only `-a` shows them.
+- [x] A3. **Relative paths:** from `cse116-play`, go to `a/b/c` in one command; then back to `cse116-play` with `..`
       (one command); show `pwd` after each.
-- [ ] A4. **Absolute paths:** go to `a/b` using an absolute path that starts with `/c/Users/...` (or `~/...`); show `pwd`.
-- [ ] A5. `cd -` twice. Show what it prints each time and explain what it does.
-- [ ] A6. Create a file with `echo "first note" > a/b/note.txt` and show it with `cat a/b/note.txt`.
+- [x] A4. **Absolute paths:** go to `a/b` using an absolute path that starts with `/c/Users/...` (or `~/...`); show `pwd`.
+- [x] A5. `cd -` twice. Show what it prints each time and explain what it does.
+- [x] A6. Create a file with `echo "first note" > a/b/note.txt` and show it with `cat a/b/note.txt`.
       (`>` is formally taught in Week 3; here it is only a quick way to make a file.)
-- [ ] A7. `cp -r a a-copy`, then `ls -R a-copy`. Explain why `cp` without `-r` fails on a directory (show the error).
-- [ ] A8. `mv` used twice: once to **rename** (`a-copy/b/note.txt` → `a-copy/b/readme.txt`) and once to **move**
+- [x] A7. `cp -r a a-copy`, then `ls -R a-copy`. Explain why `cp` without `-r` fails on a directory (show the error).
+- [x] A8. `mv` used twice: once to **rename** (`a-copy/b/note.txt` → `a-copy/b/readme.txt`) and once to **move**
       (`a-copy` → `backup`). Show `ls -R backup`.
-- [ ] A9. `rmdir backup/b/c` (works: empty), then `rmdir backup` (fails: show the error and explain).
-- [ ] A10. `rm -ri backup`: answer the prompts and show that `backup` is gone.
-- [ ] A11. Windows drives: `ls /c` (first few lines are enough), then `cd "$USERPROFILE"; pwd` and `cd ~; pwd`.
+- [x] A9. `rmdir backup/b/c` (works: empty), then `rmdir backup` (fails: show the error and explain).
+- [x] A10. `rm -ri backup`: answer the prompts and show that `backup` is gone.
+- [x] A11. Windows drives: `ls /c` (first few lines are enough), then `cd "$USERPROFILE"; pwd` and `cd ~; pwd`.
       Are they the same folder? Explain the difference between `C:\Users\<you>` and `/c/Users/<you>`.
-- [ ] A12. Final state: `ls -R ~/cse116-play` showing `a/b/c` and `a/b/note.txt` still there.
+- [x] A12. Final state: `ls -R ~/cse116-play` showing `a/b/c` and `a/b/note.txt` still there.
 
 ## Part B (T-1.8): Git in a throwaway repository
 Do this **outside** the programme repo (in `~/cse116-play/git-demo`), so nothing here can end up on GitHub.

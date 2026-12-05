@@ -49,7 +49,11 @@ C code → `CSE_113/code/Wnn/` · shell transcripts → `CSE_116/code/Wnn/` · l
 | 6 | MAT 133 | D-1.1 | Propositions, connectives, truth tables, conditionals (converse/contrapositive/inverse). Read and take notes | Rosen §1.1 PDF 24–36; Brehm 1.1.x videos | `MAT_133/notes/01-propositions.md` |
 | 7 | CSE 111 | I-1.1, I-1.2 | Data vs information vs code; abstraction; device classes; generations table (hardware, software, paradigm) | Fr §1.1 PDF 20–29; K §3.4 PDF 65–67; Fz §1.4 PDF 29–31; CS50 Week 0 (first part) | `CSE_111/notes/01-central-ideas.md` |
 
-### Day 2 · Sun 2026-12-06 · class day · 5
+> **Actual (2026-12-05):** late start, only #1 done. #2–#7 moved to Day 2 (see `schedule/day-02.txt`); K&P §1.2–1.3 skim moved to Day 6 #4.
+
+### Day 2 · Sun 2026-12-06 · class day · 11
+> Carries Day 1 #2–#7 first (6 pomodoros), then the 5 rows below. See `schedule/day-02.txt`.
+
 | # | Course | Unit | Task | Source | Output |
 |---|---|---|---|---|---|
 | 1 | MAT 135 | M-1.0 | Refresher 2/3: limit laws. OSC1 §2.3 Ex ~98–130: pick 6 | OSC1 §2.3 PDF 168–186 | `MAT_135/practice/W01-M1.0.md` |
@@ -89,7 +93,7 @@ C code → `CSE_113/code/Wnn/` · shell transcripts → `CSE_116/code/Wnn/` · l
 | 1 | MAT 133 | D-1.2 → D-1.3 | Finish §1.3 Ex 26, 66. Start predicates and quantifiers | Rosen §1.3 PDF 61–62; §1.4 PDF 63–70 | `MAT_133/practice/W01-D1.2.md` |
 | 2 | MAT 135 | M-1.4 | Rate of change, velocity, acceleration. Thomas §3.4 odd pick 4 | Thomas §3.4 PDF 160–169 | `MAT_135/practice/W01-M1.4.md` |
 | 3 | EEE 122 | L-1.1 | **Lab:** V, I, R and Ohm's law (Tinkercad meters, then Falstad). Follow `assessments/W01/lab-eee.md` | `EEE_122/lab-report-template.md` | `EEE_122/labs/L-1.1-report.md` |
-| 4 | CSE 116 | T-1.5, T-1.8 | Finish the MS-Shell exercises; ProGit 2.5 (remotes: pull/push); complete `assessments/W01/lab-cse116.md` | MS-Shell; ProGit 2.5 | `CSE_116/code/W01/transcript.md` |
+| 4 | CSE 116 | T-1.5, T-1.8 | Finish the MS-Shell exercises; ProGit 2.5 (remotes: pull/push); complete `assessments/W01/lab-cse116.md` | MS-Shell; ProGit 2.5; K&P §1.2–1.3 PDF 23–38 (skim, carried from Day 1) | `CSE_116/code/W01/transcript.md` |
 | 5 | C | C-1.4 | Arithmetic operators, `/` and `%` on ints, assignment. Lab: digit reversal of a 3-digit number (King PP 3). Finish `lab-c.md` | King §4.1–4.2 PDF 82–92; PP PDF 100 | `CSE_113/code/W01/` |
 
 ### Day 7 · Fri 2026-12-11 · off day · 7 · *Review & Quiz Day*

@@ -3,7 +3,7 @@
 Overall tracker (kept by the clerk). Status: ⬜ not started · 🟨 in progress · ✅ done · 🔁 needs review.
 Grades live in [`GRADEBOOK.md`](GRADEBOOK.md), attendance in [`ATTENDANCE.md`](ATTENDANCE.md).
 
-## Programme status — 2026-12-04
+## Programme status — 2026-12-05
 | Item | Status | Note |
 |---|---|---|
 | Syllabus v1.0.1 | ✅ | Calendar moved +2 days; Day 1 = Sat 2026-12-05 |
@@ -22,7 +22,7 @@ Unit-level status is filled in once each source map lists the units.
 |---|---|---|---|---|
 | CSE 111 | ⬜ | ⬜ | ⬜ | |
 | CSE 113 / 114 | ⬜ | ⬜ | ⬜ | |
-| CSE 116 | ⬜ | ⬜ | ⬜ | |
+| CSE 116 | 🟨 (T-1.5 Part A done) | ⬜ | ⬜ | |
 | EEE 121 / 122 | ⬜ | ⬜ | ⬜ | |
 | MAT 133 | ⬜ | ⬜ | ⬜ | |
 | MAT 135 | ⬜ | ⬜ | ⬜ | |
@@ -34,4 +34,5 @@ Unit-level status is filled in once each source map lists the units.
 ## Next actions
 - [x] Source maps → syllabus §3, `RESOURCES.md`, `schedule/block-1.md`
 - [ ] Topics with thin local coverage. Ask for materials (your format: PDF / HTML+CSS+JS / video) before the day: base-r complement subtraction (Day 9), EBCDIC/BCD/Gray code (Day 11; the scanned CSE 111 handout is now readable), Leibniz's theorem (Day 12), Tower of Hanoi (Day 19)
-- [ ] Day 1 (Sat 2026-12-05): follow `schedule/block-1.md`
+- [x] Day 1 (Sat 2026-12-05): partial — P1 only (late start); P2–P7 moved to Day 2
+- [ ] Day 2 (Sun 2026-12-06): 11 pomodoros, follow `schedule/day-02.txt`

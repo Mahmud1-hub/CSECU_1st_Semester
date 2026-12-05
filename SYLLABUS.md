@@ -1,5 +1,5 @@
 # CSE CU — 1st Semester, Rebuilt
-**Living syllabus · v1.0.1 · issued 2026-12-04 · next revision: after Block 1 (2026-12-26)**
+**Living syllabus · v1.0.2 · issued 2026-12-05 · next revision: after Block 1 (2026-12-26)**
 
 This is a re-engineered version of the University of Chittagong B.Sc. (Engg.) CSE
 1st semester (OBE curriculum, 2024–26 sessions). The **content** stays faithful to the
@@ -441,6 +441,7 @@ Recognitions appear on the transcript in `GRADEBOOK.md`.
   5 minutes go to logging attendance and committing.
 - **Off day (7 pomodoros):** a deep problem-set session, an EEE or Tools lab, project or C time, and
   one **retrieval review** (redo yesterday's mistakes from memory and update the error log).
+- **Carry-over and subject balance (added 2026-12-05, student's rule):** a late start does not delete work. Pomodoros not done roll to the next day, in order, and that day's attendance is counted out of the larger total. If you study fewer subjects in a day than planned (e.g. two courses instead of three), the subjects you skipped get extra time over the next days, so each subject still gets its §2 share by the end of the week. Tell Claude and the plan is re-cut.
 - **Learning method** (evidence-based):
   - **Retrieval practice:** attempt before reading the solution.
   - **Spaced review:** each topic resurfaces after 1, 3, 7 and 21 days.
@@ -477,3 +478,4 @@ E:\1st_Semester\
 |---|---|---|
 | v1.0 | 2026-12-01 | First issue, after the intake interview |
 | v1.0.1 | 2026-12-04 | Whole calendar moved +2 days (Day 1 = Sat 2026-12-05), because the Block 1 schedule was not ready by the original start date. Structure, weights and rules are unchanged. CSE 116 quiz source clarified. §3 course content filled from the six source maps; §6 recommended projects named |
+| v1.0.2 | 2026-12-05 | §7: carry-over and subject-balance rule (late start on Day 1: P2–P7 moved to Day 2) |
