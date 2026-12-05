@@ -8,10 +8,10 @@ Block retake if < 16/21 in a block. Programme fail if < 48/63 overall.
 ## Running totals
 | Block | Days held | Present-equivalent | % | Status |
 |---|---|---|---|---|
-| Block 1 | 1 / 21 | 0 | 0% | — |
+| Block 1 | 1 / 21 | 1 | 100% | — |
 | Block 2 | 0 / 21 | 0 | — | — |
 | Block 3 | 0 / 21 | 0 | — | — |
-| **Overall** | 1 / 63 | 0 | 0% | — |
+| **Overall** | 1 / 63 | 1 | 100% | — |
 
 ## Daily log
 Add one row per day (or ask Claude to add it). Pomodoros = done / planned.
@@ -19,7 +19,7 @@ Add one row per day (or ask Claude to add it). Pomodoros = done / planned.
 ### Block 1 (Sat 2026-12-05 → Fri 2026-12-25)
 | Day | Date | Pomodoros | Status | Note (one line: what got done or what slipped) |
 |---|---|---|---|---|
-| 1 | 2026-12-05 Sat | 1/7 | Absent (0) | Late start; P1 done (CSE 116 Part A). P2–P7 moved to Day 2. P1 took 85 min (20+20+25+20, 4 sittings, 10–12 min gaps) |
+| 1 | 2026-12-05 Sat | 1/7 | Present (1)* | Late start (busy during the day); P1 done (CSE 116 Part A). P2–P7 moved to Day 2. P1 took 85 min (20+20+25+20, 4 sittings, 10–12 min gaps) |
 | 2 | 2026-12-06 Sun | /11 | | |
 | 3 | 2026-12-07 Mon | /5 | | |
 | 4 | 2026-12-08 Tue | /5 | | |
@@ -40,6 +40,8 @@ Add one row per day (or ask Claude to add it). Pomodoros = done / planned.
 | 19 | 2026-12-23 Wed | /5 | | |
 | 20 | 2026-12-24 Thu | /5 | | |
 | 21 | 2026-12-25 Fri | /7 | | |
+
+\* **Day 1:** marked Present (1) by the student's decision (late start, busy during the day). Under §5 the count of 1/7 would be Absent. P2–P7 were not dropped: they were carried to Day 2.
 
 ### Time log (actual focus time per planned pomodoro)
 Log the real time here whenever a pomodoro runs long or is split. It shows which tasks are over-sized, so the plan can be re-cut.

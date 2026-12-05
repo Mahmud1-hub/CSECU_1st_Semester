@@ -143,7 +143,7 @@ Manner :
 
 STEP 8 - Close the day (5-10 min, not a pomodoro)
 -------------------------------------------------
-[done] Fill today's row in ATTENDANCE.md:  Day 1 | 2026-12-05 Sat | N/7 | Present/Partial | one-line note  -> 1/7, Absent
+[done] Fill today's row in ATTENDANCE.md:  Day 1 | 2026-12-05 Sat | N/7 | Present/Partial | one-line note  -> 1/7, Present (your decision: late start, P2-P7 carried to Day 2)
 [ ] Check before adding: git status  (no .exe, no PDFs, no private notes, nothing from library/)
 [ ] cd /e/1st_Semester && git add -A && git commit -m "Day 01: setup, shell, git, hello.c, propositions, central ideas" && git push
 [ ] Tell me "Day 1 done" and I will update PROGRESS.md and check your files.
