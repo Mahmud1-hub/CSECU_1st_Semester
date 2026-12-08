@@ -20,6 +20,14 @@ Books ("PDF n" = page n of the PDF file, not the printed page number):
 +-----------------------------------------------------------------------------------------+
 
 
+ORDER TODAY (student's choice, 2026-12-08: hardest work while the mind is fresh)
+-------------------------------------------------------------------------------
+  P2 C hello.c -> P3 C breaking it -> P4 MAT 135 -> P1 CSE 116 Git basics
+  >>> LONG BREAK <<<  -> P5 MAT 133 -> P6 CSE 111
+  The "Recall" warm-up stays with the CSE 116 pomodoro (it is about shell commands).
+  The pomodoro numbers below are kept as written; just follow this order.
+
+
 HOW TO WORK TODAY (applies to every step)
 -----------------------------------------
 * One pomodoro = 25 min focused work + 5 min break. Long break (20-30 min) after pomodoro 4 only.
@@ -100,7 +108,7 @@ Manner :
   - Type in the .md: each problem, your final answer, and a one-line "how" (maths as $...$).
   - Wrong answer -> error log line.
 
-  >>> LONG BREAK (20-30 min). Eat, walk, no screens if possible. <<<
+  >>> LONG BREAK (20-30 min) after your 4th pomodoro (see ORDER TODAY). Eat, walk, no screens. <<<
 
 
 POMODORO 5 - MAT 133 (D-1.1) - Propositions and truth tables
