@@ -21,7 +21,7 @@ Unit-level status is filled in once each source map lists the units.
 | Course | Block 1 units | Block 2 units | Block 3 units | Weak spots |
 |---|---|---|---|---|
 | CSE 111 | ⬜ | ⬜ | ⬜ | |
-| CSE 113 / 114 | ⬜ | ⬜ | ⬜ | |
+| CSE 113 / 114 | 🟨 (C-1.1 started: hello.c, errors.md) | ⬜ | ⬜ | |
 | CSE 116 | 🟨 (T-1.5 Part A done) | ⬜ | ⬜ | |
 | EEE 121 / 122 | ⬜ | ⬜ | ⬜ | |
 | MAT 133 | ⬜ | ⬜ | ⬜ | |
@@ -30,6 +30,7 @@ Unit-level status is filled in once each source map lists the units.
 ## Weak spots (from quizzes, CTs and tutor sessions)
 | Date | Course | Unit | What went wrong | Fix planned |
 |---|---|---|---|---|
+| 2026-12-08 | CSE 113 | C-1.1 | Preprocessor vs compiler vs linker; declaration vs definition; compile time vs run time; reading `line:column` and notes | c89 experiment + viva V1/V2 drafts; 5-min declaration-vs-definition check before Day 5 C (see `CSE_113/sessions/2026-12-08-P3-feedback.md`) |
 
 ## Next actions
 - [x] Source maps → syllabus §3, `RESOURCES.md`, `schedule/block-1.md`

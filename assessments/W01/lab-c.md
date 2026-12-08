@@ -10,9 +10,9 @@
 | Marks | 20 (CSE 114 weekly lab-task component, 45% of the course; lowest of 9 weeks dropped) |
 | Where the work goes | `CSE_113/code/W01/` (source, `README.md`, `viva.md`) and a short cover note in `assessments/W01/submissions/lab-c.md` |
 
-**Schedule match.** Task 1 is built on Day 1 (`hello.c`, `errors.md`) and Day 3 (`sizes.c`), Task 2 on Day 5
-(`receipt.c`), Task 3 on Day 6 (`digits.c`). The Celsius/Fahrenheit table in the Day 3 row is practice only and is not
-graded (a neat table needs a loop, which comes in Week 2).
+**Schedule match (re-cut 2026-12-08).** Task 1 is built on Day 4 (`hello.c`, `errors.md`) and Day 6 (`sizes.c`), Task 2
+on Day 7 (`receipt.c`), Task 3 on Day 8 (`digits.c`). The Celsius/Fahrenheit table in the `sizes.c` row is practice only
+and is not graded (a neat table needs a loop, which comes in Week 2).
 
 **Allowed C:** only what Week 1 teaches: `#include`, `#define`, `const`, variables of the basic types, `printf`,
 `scanf`, arithmetic operators, `/`, `%` and `=`. **No `if`, loops, `++`/`--`, arrays or your own functions.**

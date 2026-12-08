@@ -70,6 +70,7 @@ Manner :
 
 POMODORO 2 - C (C-1.1) - The compile cycle, hello.c
 ---------------------------------------------------
+STATUS: DONE (done 1st today) - hello.c + extra King Ch 2 programs (pun, hello_kr, parkinson, pp_01)
 Source : King Ch 1, PDF 30-37 (skim); King Ch 2, Sec. 2.1-2.3, PDF 38-46 (read)
 Do     : Write hello.c ("hello, world", with int main(void) and return 0;), then in Git Bash:
            cd /e/1st_Semester/CSE_113/code/W01
@@ -83,6 +84,7 @@ Manner :
 
 POMODORO 3 - C (C-1.1) - Breaking it on purpose
 -----------------------------------------------
+STATUS: DONE (done 2nd today) - CSE_113/code/W01/errors.md
 Source : King Ex 1, 2 and Programming Project 1 (PDF 62-63);
          CS50x Week 1 lecture, first ~25 min at 1.25x  https://cs50.harvard.edu/x/
 Do     : Break hello.c in 5 separate ways, ONE at a time (fix it before the next):
