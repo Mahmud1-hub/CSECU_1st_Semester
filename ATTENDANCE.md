@@ -23,7 +23,7 @@ Add one row per day (or ask Claude to add it). Pomodoros = done / planned.
 | 1 | 2026-12-05 Sat | 1/7 | Present (1)* | Late start (busy during the day); P1 done (CSE 116 Part A). P2–P7 moved to Day 2. P1 took 85 min (20+20+25+20, 4 sittings, 10–12 min gaps) |
 | 2 | 2026-12-06 Sun | 0/11 | Absent (0) | Missed (no study). All 11 moved: Day 1 leftovers → Day 4, Day 2 rows → Day 5 (re-cut 2026-12-08) |
 | 3 | 2026-12-07 Mon | 0/5 | Absent (0) | Missed (no study). Diagnostic, sizes.c → Day 6; Rosen §1.1 exercises → Day 5 |
-| 4 | 2026-12-08 Tue | /6 | | |
+| 4 | 2026-12-08 Tue | 2/6 so far | (day in progress) | P2–P3 done (C: hello.c, King Ch 2 programs, errors.md) in 4 × 25 min; break at 09:40, P4, P1, P5, P6 still to do |
 | 5 | 2026-12-09 Wed | /6 | | |
 | 6 | 2026-12-10 Thu | /6 | | |
 | 7 | 2026-12-11 Fri | /8 | | |
@@ -52,3 +52,4 @@ Log the real time here whenever a pomodoro runs long or is split. It shows which
 | Day | Pomodoro | Planned | Actual focus | Sittings | Note |
 |---|---|---|---|---|---|
 | 1 | P1 CSE 116 T-1.5 | 25 min | 85 min | 20+20+25+20 (gaps 10–12 min) | first time in Git Bash; Part A was sized too big for one pomodoro |
+| 4 | P2 + P3 C-1.1 (hello.c, errors.md) | 50 min | 100 min | 4 × 25 (about 08:05–09:30) | done first (student's choice: C while fresh); extra King Ch 2 programs (Ex 1, Ex 2, PP 1, pun.c) made it run long |
