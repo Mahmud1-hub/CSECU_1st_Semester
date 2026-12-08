@@ -4,8 +4,8 @@
 |---|---|
 | Programme week | W01 (Days 1–7) |
 | Released | Day 1, Sat 2026-12-05 |
-| **Finish** | **Day 6, Thu 2026-12-10** (C slot), per `schedule/block-1.md` |
-| **Due** | **Day 7, Fri 2026-12-11, 23:59** |
+| **Finish** | **Day 8, Sat 2026-12-12** (original Day 6 C slot), per `schedule/block-1.md` |
+| **Due** | **Day 9, Sun 2026-12-13, 23:59** |
 | Units | C-1.1 toolchain and compile cycle · C-1.2 types, constants, `sizeof` · C-1.3 `printf`/`scanf` · C-1.4 (first part) `/`, `%`, assignment |
 | Marks | 20 (CSE 114 weekly lab-task component, 45% of the course; lowest of 9 weeks dropped) |
 | Where the work goes | `CSE_113/code/W01/` (source, `README.md`, `viva.md`) and a short cover note in `assessments/W01/submissions/lab-c.md` |

@@ -25,8 +25,8 @@ Subject-pair tags used in filenames: `c` (CSE 113/114), `cse111`, `cse116`, `eee
 |---|---|---|
 | 1 | Sat 2026-12-05 | W01 problem sets released |
 | 3 | Mon 2026-12-07 | Diagnostic pre-test (ungraded) |
-| 7 | Fri 2026-12-11 | Week 1 quizzes · W01 psets due 23:59 |
-| 14 | Fri 2026-12-18 | Week 2 quizzes · W02 psets due 23:59 |
+| 8–9 | Sat 2026-12-12 → Sun 2026-12-13 | Week 1 quizzes · W01 psets due Sun 2026-12-13, 23:59 |
+| 14–15 | Fri 2026-12-18 → Sat 2026-12-19 | Week 2 quizzes · W02 psets due Sat 2026-12-19, 23:59 |
 | 20–21 | Thu 2026-12-24 → Fri 2026-12-25 | **CT 1 + Lab Test 1** · W03 psets due Day 21, 23:59 |
 
 ## How to take a timed paper

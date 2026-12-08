@@ -1,30 +1,30 @@
-# Week 1 (W01) · Days 1–7 · Sat 2026-12-05 → Fri 2026-12-11
+# Week 1 (W01) · Days 1–9 · Sat 2026-12-05 → Sun 2026-12-13 (re-cut 2026-12-08)
 
 Rules and weights: [`SYLLABUS.md` §4](../../SYLLABUS.md#4-evaluation-system). Day-by-day plan:
-[`schedule/block-1.md`](../../schedule/block-1.md) (Week 1). Everything here is **released on Day 1** and **due on Day 7,
-Fri 2026-12-11, 23:59**.
+[`schedule/block-1.md`](../../schedule/block-1.md) (Week 1). Everything here is **released on Day 1** and **due on Day 9,
+Sun 2026-12-13, 23:59** (re-cut 2026-12-08; was Fri 12-11).
 
 ## Files in this folder
 
 | File | Course (gradebook column) | Units | Marks | Work on it | Finish by |
 |---|---|---|---|---|---|
-| [`pset-cse111.md`](pset-cse111.md) | CSE 111 · Psets | I-1.1 – I-1.4 | 20 | after the CSE 111 slots on Days 1 and 4 | Day 7 |
-| [`pset-c.md`](pset-c.md) | CSE 113 · Psets | C-1.1 – C-1.4 (first part) | 20 | after the C slots, Days 1–6 | Day 7 |
-| [`pset-eee.md`](pset-eee.md) | EEE 121 · Psets | E-1.1, E-1.2, E-1.3 (series + KVL) | 20 | after the EEE slots on Days 2 and 5 | Day 7 |
-| [`pset-mat133.md`](pset-mat133.md) | MAT 133 · Psets | D-1.1, D-1.2, D-1.3 (first part) | 20 | after the MAT 133 slots on Days 1, 3, 4, 6 | Day 7 |
-| [`pset-mat135.md`](pset-mat135.md) | MAT 135 · Psets | M-1.0, M-1.2, M-1.4 (first part) | 20 | after the MAT 135 slots on Days 1, 2, 5, 6 | Day 7 |
-| [`lab-c.md`](lab-c.md) | CSE 114 · Lab tasks | C-1.1 – C-1.4 paired labs | 20 | C slots Days 1, 3, 5, 6 | **Day 6** (C slot) |
-| [`lab-cse116.md`](lab-cse116.md) | CSE 116 · Lab tasks | T-1.5, T-1.8 | 20 | Day 1 P1–P2, Day 6 P4 | **Day 6** (CSE 116 slot) |
-| [`lab-eee.md`](lab-eee.md) | EEE 122 · Lab tasks | L-1.1 | 20 | Day 6 P3 | report finished Day 7 |
+| [`pset-cse111.md`](pset-cse111.md) | CSE 111 · Psets | I-1.1 – I-1.4 | 20 | after the CSE 111 slots on Days 1 and 4 | Day 9 |
+| [`pset-c.md`](pset-c.md) | CSE 113 · Psets | C-1.1 – C-1.4 (first part) | 20 | after the C slots, Days 1–6 | Day 9 |
+| [`pset-eee.md`](pset-eee.md) | EEE 121 · Psets | E-1.1, E-1.2, E-1.3 (series + KVL) | 20 | after the EEE slots on Days 2 and 5 | Day 9 |
+| [`pset-mat133.md`](pset-mat133.md) | MAT 133 · Psets | D-1.1, D-1.2, D-1.3 (first part) | 20 | after the MAT 133 slots on Days 1, 3, 4, 6 | Day 9 |
+| [`pset-mat135.md`](pset-mat135.md) | MAT 135 · Psets | M-1.0, M-1.2, M-1.4 (first part) | 20 | after the MAT 135 slots on Days 1, 2, 5, 6 | Day 9 |
+| [`lab-c.md`](lab-c.md) | CSE 114 · Lab tasks | C-1.1 – C-1.4 paired labs | 20 | C slots Days 1, 3, 5, 6 | **Day 8** (C slot) |
+| [`lab-cse116.md`](lab-cse116.md) | CSE 116 · Lab tasks | T-1.5, T-1.8 | 20 | Day 1 P1–P2, Day 6 P4 | **Day 8** (CSE 116 slot) |
+| [`lab-eee.md`](lab-eee.md) | EEE 122 · Lab tasks | L-1.1 | 20 | Day 6 P3 | report finished Day 9 |
 
-**Due for everything: Fri 2026-12-11, 23:59.** The lab tasks are meant to be *finished* in their Day 6 slots; Day 7
-(P5–P7) is for completing write-ups and submitting. Late rule: up to 24 h late costs 20%; after that 0, unless a
+**Due for everything: Sun 2026-12-13, 23:59.** The lab tasks are meant to be *finished* in their original Day 6 slots (now done on Day 8); the Day 9
+submission slots is for completing write-ups and submitting. Late rule: up to 24 h late costs 20%; after that 0, unless a
 declared breather moved the deadline (+1 day per breather day, no penalty).
 
 Each problem set is about 60–75 minutes of work: do the questions for a unit in the last 5–10 minutes of that unit's
-slot, and finish the rest on Day 7.
+slot, and finish the rest on Day 9.
 
-## Also on Day 7 (not in this folder yet)
+## Also on Days 8–9 (not in this folder yet)
 Weekly quizzes, 12–15 min each, closed book, **released on demand** (say "release Week 1 quiz C", etc.):
 C (counts for CSE 113 **and** CSE 114), CSE 116, MAT 135, MAT 133, EEE (counts for EEE 121 **and** EEE 122), CSE 111.
 Quiz papers and your answers go in `assessments/W01/` and `assessments/W01/submissions/` on the day.

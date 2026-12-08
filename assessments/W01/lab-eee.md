@@ -3,8 +3,8 @@
 | | |
 |---|---|
 | Programme week | W01 (Days 1–7) |
-| Lab slot | **Day 6, Thu 2026-12-10, P3** (one pomodoro: about 10 min build, 10 min measure, 5 min start the write-up), per `schedule/block-1.md` |
-| **Due** | **Day 7, Fri 2026-12-11, 23:59** (finish the report in the Day 7 submission slots) |
+| Lab slot | **Day 8, Sat 2026-12-12** (original Day 6 P3) (one pomodoro: about 10 min build, 10 min measure, 5 min start the write-up), per `schedule/block-1.md` |
+| **Due** | **Day 9, Sun 2026-12-13, 23:59** (finish the report in the Day 9 submission slots) |
 | Units | L-1.1 (pairs with E-1.1 and E-1.2; KVL is used in one viva question) |
 | Simulators | **Tinkercad Circuits** (tinkercad.com/circuits, free account) for meter technique, then **Falstad CircuitJS** (falstad.com/circuit) |
 | Marks | 20 (EEE 122 weekly lab-task component, 45% of the course; lowest of 9 weeks dropped) |

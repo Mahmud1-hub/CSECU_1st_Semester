@@ -4,13 +4,13 @@
 |---|---|
 | Programme week | W01 (Days 1–7) |
 | Released | Day 1, Sat 2026-12-05 |
-| **Due** | **Day 7, Fri 2026-12-11, 23:59** |
+| **Due** | **Day 9, Sun 2026-12-13, 23:59** |
 | Units | I-1.1 central ideas · I-1.2 device classes and generations · I-1.3 computational thinking, flowchart, pseudocode · I-1.4 number systems and conversions |
 | Marks | 20 (counts toward the CSE 111 problem-set component, 25% of the course) |
 | Expected time | about 60–75 minutes |
 
 **When to work on it** (from `schedule/block-1.md`): Q1–Q2 after the Day 1 CSE 111 slot (I-1.1, I-1.2);
-Q3–Q7 after the Day 4 slots (I-1.3, I-1.4). Finish on Day 7.
+Q3–Q7 after the Day 4 slots (I-1.3, I-1.4). Finish by Day 9.
 
 ## Rules
 - **Open book, open notes.** You may use your notes, the books in `library/` and a calculator for checking.

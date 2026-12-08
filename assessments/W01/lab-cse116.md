@@ -4,8 +4,8 @@
 |---|---|
 | Programme week | W01 (Days 1–7) |
 | Released | Day 1, Sat 2026-12-05 |
-| **Finish** | **Day 6, Thu 2026-12-10** (CSE 116 slot), per `schedule/block-1.md` |
-| **Due** | **Day 7, Fri 2026-12-11, 23:59** |
+| **Finish** | **Day 8, Sat 2026-12-12** (original Day 6 CSE 116 slot), per `schedule/block-1.md` |
+| **Due** | **Day 9, Sun 2026-12-13, 23:59** |
 | Units | T-1.5 filesystem navigation · T-1.8 basic Git daily workflow |
 | Marks | 20 (CSE 116 weekly lab-task component, 45% of the course; lowest of 9 weeks dropped) |
 | Evidence file | `CSE_116/code/W01/transcript.md` (+ `CSE_116/code/W01/viva.md`) and a cover note in `assessments/W01/submissions/lab-cse116.md` |

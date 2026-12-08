@@ -4,13 +4,13 @@
 |---|---|
 | Programme week | W01 (Days 1–7) |
 | Released | Day 1, Sat 2026-12-05 |
-| **Due** | **Day 7, Fri 2026-12-11, 23:59** |
+| **Due** | **Day 9, Sun 2026-12-13, 23:59** |
 | Units | M-1.0 refresher (functions, inverses, domain/range, limit laws, derivative rules incl. chain, implicit and logarithmic differentiation) · M-1.2 limits and continuity ($\varepsilon$–$\delta$ basics, one-sided limits, continuity and differentiability of piecewise functions) · M-1.4 (first part) rates of change, velocity, acceleration |
 | Marks | 20 (MAT 135 problem-set component, 25% of the course) |
 | Expected time | about 60–75 minutes |
 
 **When to work on it** (from `schedule/block-1.md`): Q1–Q2 after Days 1–2 (M-1.0); Q3–Q5 after Day 5 (M-1.2);
-Q6–Q7 after Day 6 (M-1.4). Finish on Day 7.
+Q6–Q7 after Day 6 (M-1.4). Finish by Day 9.
 
 **Scope note.** No question needs the Mean Value Theorem, extrema tests, L'Hôpital or series (Week 2 onwards).
 

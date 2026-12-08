@@ -4,13 +4,13 @@
 |---|---|
 | Programme week | W01 (Days 1–7) |
 | Released | Day 1, Sat 2026-12-05 |
-| **Due** | **Day 7, Fri 2026-12-11, 23:59** |
+| **Due** | **Day 9, Sun 2026-12-13, 23:59** |
 | Units | D-1.1 propositions, truth tables, conditionals · D-1.2 logical equivalence, laws, tautology, satisfiability · D-1.3 (first part) predicates and single quantifiers |
 | Marks | 20 (MAT 133 problem-set component, 25% of the course) |
 | Expected time | about 60–75 minutes |
 
 **When to work on it** (from `schedule/block-1.md`): Q1–Q3 after Days 1 and 3 (D-1.1); Q4–Q6 after Day 4 (D-1.2);
-Q7 after Day 6 (start of D-1.3). Finish on Day 7.
+Q7 after Day 6 (start of D-1.3). Finish by Day 9.
 
 **Scope note.** Only single quantifiers ($\forall x$, $\exists x$ on their own) are needed. Nested quantifiers and
 negating quantified statements come in Week 2.

@@ -13,6 +13,33 @@ Rules: [`SYLLABUS.md`](../SYLLABUS.md) · Sources: [`RESOURCES.md`](../RESOURCES
 - **Last 5 min of the day:** log in [`ATTENDANCE.md`](../ATTENDANCE.md), then `git add -A && git commit -m "Day NN: …" && git push`.
 - Running late? Do the rows in order and log the real count. The 75% rule only needs ≥ 4/5 (class) or ≥ 6/7 (off) for Present.
 
+## Catch-up re-cut (2026-12-08)
+Days 2 and 3 (2026-12-06/07) were missed, leaving 16 pomodoros behind; carrying them all to Day 4 would have made it a 21-pomodoro day. Instead the backlog is spread over Days 4–19 in the original order: every class day carries 6 pomodoros (was 5), every off day (Days 7, 8, 14, 15) carries 8 (was 7). Days 20–21 (CT 1 + Lab Test 1) are unchanged, and the plan is caught up by the end of Day 19. The day tables below stay as the content list under their **original** day numbers; the table here says which rows are done on which day. Notation "Dd#r" = original Day d, row r. (Head agent's default; the student can change it.)
+
+| Day | Date | Load | Rows done that day (in this order) | Note |
+|---|---|---|---|---|
+| 4 | 2026-12-08 Tue | 6 | D1#2, D1#3, D1#4, D1#5, D1#6, D1#7 | Day 1 leftovers |
+| 5 | 2026-12-09 Wed | 6 | D2#1, D2#2, D2#3, D2#4, D2#5, D3#4 |  |
+| 6 | 2026-12-10 Thu | 6 | D3#1–3 (diagnostic, one 75-min sitting), D3#5, D4#1, D4#2 | D3#4 was moved before the diagnostic so the 75-min test stays in one sitting |
+| 7 | 2026-12-11 Fri | 8 | D4#3, D4#4, D4#5, D5#1, D5#2, D5#3, D5#4, D5#5 |  |
+| 8 | 2026-12-12 Sat | 8 | D6#1, D6#2, D6#3, D6#4, D6#5, D7#1, D7#2, D7#3 | W01 quizzes start (C + CSE 116, then MAT 135 + MAT 133) |
+| 9 | 2026-12-13 Sun | 6 | D7#4, D7#5–7, D8#2, D8#3 | W01 quizzes EEE + CSE 111; W01 due 23:59; say "grade W01"; W02 released |
+| 10 | 2026-12-14 Mon | 6 | D8#1, D8#4, D8#5, D8#6, D8#7, D9#1 | D8#1 (W01 feedback review) moved after grading |
+| 11 | 2026-12-15 Tue | 6 | D9#2, D9#3, D9#4, D9#5, D10#1, D10#2 |  |
+| 12 | 2026-12-16 Wed | 6 | D10#3, D10#4, D10#5, D11#1, D11#2, D11#3 |  |
+| 13 | 2026-12-17 Thu | 6 | D11#4, D11#5, D12#1, D12#2, D12#3, D12#4 |  |
+| 14 | 2026-12-18 Fri | 8 | D12#5, D13#1, D13#2, D13#3, D13#4, D13#5, D14#1, D14#2 | W02 quizzes start |
+| 15 | 2026-12-19 Sat | 8 | D14#3, D14#4, D14#5–7, D15#2, D15#3, D15#4 | W02 due 23:59; say "grade W02"; W03 released |
+| 16 | 2026-12-20 Sun | 6 | D15#1, D15#5, D15#6, D15#7, D16#1, D16#2 | D15#1 (W02 feedback review) moved after grading |
+| 17 | 2026-12-21 Mon | 6 | D16#3, D16#4, D16#5, D17#1, D17#2, D17#3 |  |
+| 18 | 2026-12-22 Tue | 6 | D17#4, D17#5, D18#1, D18#2, D18#3, D18#4 |  |
+| 19 | 2026-12-23 Wed | 6 | D18#5, D19#1, D19#2, D19#3, D19#4, D19#5 | caught up |
+| 20 | 2026-12-24 Thu | 5 | as planned (CT 1 part A) |  |
+| 21 | 2026-12-25 Fri | 7 | as planned (CT 1 part B + Lab Test 1) |  |
+
+Attendance thresholds for the new loads (SYLLABUS §5 percentages): 6 → Present ≥ 5, Partial 3–4, Absent ≤ 2. 8 → Present ≥ 7, Partial 4–6, Absent ≤ 3.
+New deadlines: W01 due Sun 2026-12-13 23:59 (was Fri 12-11). W02 released Day 9 (Sun 12-13), due Sat 2026-12-19 23:59 (was Fri 12-18). W03 unchanged (released Day 15, due Fri 12-25).
+
 ## Source key (all under `library/`; "PDF n" = page n of the PDF file, not the printed number)
 | Key | File |
 |---|---|
@@ -36,7 +63,7 @@ C code → `CSE_113/code/Wnn/` · shell transcripts → `CSE_116/code/Wnn/` · l
 
 ---
 
-## Week 1 · Days 1–7 · W01 psets released Day 1, due Fri 12-11 23:59
+## Week 1 · Days 1–7 · W01 psets released Day 1, due Sun 12-13 23:59 (re-cut; was Fri 12-11)
 
 ### Day 1 · Sat 2026-12-05 · off day · 7 · *Setup day*
 | # | Course | Unit | Task | Source | Output |
@@ -53,6 +80,8 @@ C code → `CSE_113/code/Wnn/` · shell transcripts → `CSE_116/code/Wnn/` · l
 
 ### Day 2 · Sun 2026-12-06 · class day · 11
 > Carries Day 1 #2–#7 first (6 pomodoros), then the 5 rows below. See `schedule/day-02.txt`.
+>
+> **Actual (2026-12-06):** missed (0/11). Moved per the catch-up re-cut: Day 1 leftovers → Day 4, these rows → Day 5.
 
 | # | Course | Unit | Task | Source | Output |
 |---|---|---|---|---|---|
@@ -63,6 +92,8 @@ C code → `CSE_113/code/Wnn/` · shell transcripts → `CSE_116/code/Wnn/` · l
 | 5 | C | C-1.2 | Variables, assignment, `scanf`, `#define`, identifiers, layout. King Ex 4–10 | King §2.4–2.8 PDF 46–57; Ex PDF 62 | `CSE_113/code/W01/` |
 
 ### Day 3 · Mon 2026-12-07 · class day · 5 · *Diagnostic*
+> **Actual (2026-12-07):** missed (0/5). Moved per the catch-up re-cut: #4 → Day 5, #1–3 and #5 → Day 6.
+
 | # | Course | Unit | Task | Source | Output |
 |---|---|---|---|---|---|
 | 1–3 | all | — | **Diagnostic pre-test (ungraded, 75 min, closed book).** Say "release diagnostic". Answer honestly; blanks are useful data | written on the day | `assessments/diagnostic/` |
@@ -107,7 +138,7 @@ C code → `CSE_113/code/Wnn/` · shell transcripts → `CSE_116/code/Wnn/` · l
 
 ---
 
-## Week 2 · Days 8–14 · W02 psets released Day 8, due Fri 12-18 23:59
+## Week 2 · Days 8–14 · W02 psets released Day 9, due Sat 12-19 23:59 (re-cut)
 
 ### Day 8 · Sat 2026-12-12 · off day · 7
 | # | Course | Unit | Task | Source | Output |

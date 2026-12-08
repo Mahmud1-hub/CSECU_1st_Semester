@@ -37,7 +37,7 @@ STEP 0 - Before you start (5 min, not a pomodoro)
 
 POMODORO 1 - CSE 116 (T-1.5) - Moving around the filesystem
 ------------------------------------------------------------
-STATUS: DONE (transcript in CSE_116/code/W01/transcript.md) (took 85 min in 4 sittings: 20+20+25+20). K&P skim not done -> moved to Day 6 P4.
+STATUS: DONE (transcript in CSE_116/code/W01/transcript.md) (took 85 min in 4 sittings: 20+20+25+20). K&P skim not done -> moved to Day 6 P4 (now done on Day 8, re-cut 2026-12-08).
 Source : MIT Missing Semester 2020, "Course overview + the shell"
          https://missing.csail.mit.edu/2020/course-shell/  (watch the FIRST HALF only)
          K&P Sec. 1.2-1.3, PDF 23-38 (skim)
@@ -54,7 +54,7 @@ Manner :
 
 POMODORO 2 - CSE 116 (T-1.8) - Git basics
 -----------------------------------------
-STATUS: MOVED TO DAY 2 (late start)
+STATUS: MOVED TO DAY 2 (late start); Day 2 missed -> now Day 4 (re-cut 2026-12-08)
 Source : Pro Git, ch. 1.1-1.7 and 2.1-2.2 (skim)  https://git-scm.com/book/en/v2
 Do     : assessments/W01/lab-cse116.md -> Part B, items B1 to B8, in ~/cse116-play/git-demo
          (init, status, add, commit, diff, diff --staged, restore, log --oneline, .gitignore)
@@ -68,7 +68,7 @@ Manner :
 
 POMODORO 3 - C (C-1.1) - The compile cycle, hello.c
 ---------------------------------------------------
-STATUS: MOVED TO DAY 2 (late start)
+STATUS: MOVED TO DAY 2 (late start); Day 2 missed -> now Day 4 (re-cut 2026-12-08)
 Source : King Ch 1, PDF 30-37 (skim); King Ch 2, Sec. 2.1-2.3, PDF 38-46 (read)
 Do     : Write hello.c ("hello, world", with int main(void) and return 0;), then in Git Bash:
            cd /e/1st_Semester/CSE_113/code/W01
@@ -82,7 +82,7 @@ Manner :
 
 POMODORO 4 - C (C-1.1) - Breaking it on purpose
 -----------------------------------------------
-STATUS: MOVED TO DAY 2 (late start)
+STATUS: MOVED TO DAY 2 (late start); Day 2 missed -> now Day 4 (re-cut 2026-12-08)
 Source : King Ex 1, 2 and Programming Project 1 (PDF 62-63);
          CS50x Week 1 lecture, first ~25 min at 1.25x  https://cs50.harvard.edu/x/
 Do     : Break hello.c in 5 separate ways, ONE at a time (fix it before the next):
@@ -100,7 +100,7 @@ Manner :
 
 POMODORO 5 - MAT 135 (M-1.0) - Refresher 1/3: functions, domain/range, inverses
 -------------------------------------------------------------------------------
-STATUS: MOVED TO DAY 2 (late start)
+STATUS: MOVED TO DAY 2 (late start); Day 2 missed -> now Day 4 (re-cut 2026-12-08)
 Source : OSC1 Sec. 1.1, PDF 16; Sec. 1.4, PDF 86-103
          3Blue1Brown "Essence of Calculus", chapter 1  https://www.3blue1brown.com/topics/calculus
 Do     : OSC1 Sec. 1.4 exercises 183-228: pick 6 (mix: 2 domain/range, 2 find the inverse, 2 graph/verify)
@@ -114,7 +114,7 @@ Manner :
 
 POMODORO 6 - MAT 133 (D-1.1) - Propositions and truth tables
 ------------------------------------------------------------
-STATUS: MOVED TO DAY 2 (late start)
+STATUS: MOVED TO DAY 2 (late start); Day 2 missed -> now Day 4 (re-cut 2026-12-08)
 Source : Rosen Sec. 1.1, PDF 24-36; Kimberly Brehm "Discrete Math I (Rosen)" videos 1.1.x
          https://www.youtube.com/playlist?list=PLl-gb0E4MII28GykmtuBXNUNoej-vY5Rz
 Do     : Read and take notes: propositions, connectives (not, and, or, xor, ->, <->),
@@ -129,7 +129,7 @@ Manner :
 
 POMODORO 7 - CSE 111 (I-1.1, I-1.2) - Central ideas, device classes, generations
 --------------------------------------------------------------------------------
-STATUS: MOVED TO DAY 2 (late start)
+STATUS: MOVED TO DAY 2 (late start); Day 2 missed -> now Day 4 (re-cut 2026-12-08)
 Source : Fr Sec. 1.1, PDF 20-29; K Sec. 3.4, PDF 65-67; Fz Sec. 1.4, PDF 29-31;
          CS50x Week 0 (first part)  https://cs50.harvard.edu/x/weeks/0/
 Do     : Data vs information vs code; what abstraction is; classes of computing devices;
