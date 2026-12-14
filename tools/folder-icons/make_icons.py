@@ -11,15 +11,17 @@ FONTS = "C:/Windows/Fonts/"
 BOLD, SYM = FONTS + "seguibl.ttf", FONTS + "seguisym.ttf"
 SMALL = FONTS + "segoeuib.ttf"
 
-# course colours: theory = strong shade, its lab = lighter shade of the same hue
+# course colours: theory = strong shade, its lab = lighter shade of the same hue.
+# Hues match the dashboard's validated subject palette (tools/dashboard): CSE 111 blue, EEE orange, CSE 116 aqua,
+# MAT 133 amber, C magenta, MAT 135 green.
 COURSE = {
     "CSE_111": ("#1E6FD9", "111", "Intro CS"),
-    "CSE_113": ("#5E35B1", "113", "C theory"),
-    "CSE_114": ("#9C7FE0", "114", "C Lab"),
+    "CSE_113": ("#D6336C", "113", "C theory"),
+    "CSE_114": ("#F08CB3", "114", "C Lab"),
     "CSE_116": ("#00897B", "116", "Unix Lab"),
     "EEE_121": ("#E65100", "121", "Circuits"),
     "EEE_122": ("#FFA040", "122", "EEE Lab"),
-    "MAT_133": ("#C62828", "133", "Discrete"),
+    "MAT_133": ("#D28E05", "133", "Discrete"),
     "MAT_135": ("#2E7D32", "135", "Calculus"),
 }
 ROLE = {  # course sub-folders: same colour as the course, glyph says the role
@@ -27,7 +29,7 @@ ROLE = {  # course sub-folders: same colour as the course, glyph says the role
     "research": ("\U0001F50D", "Sources"), "sessions": ("\U0001F4AC", "Feedback"),
 }
 TOP = {
-    "inbox": ("#F9C80E", "\U0001F4E5", "Drop here"),
+    "inbox": ("#DDE3EC", "\U0001F4E5", "Drop here"),
     "assessments": ("#AD1457", "\u2714", "Tests"),
     "schedule": ("#455A64", "\U0001F4C5", "Plan"),
     "library": ("#6D4C41", "\U0001F4DA", "Books"),
@@ -38,10 +40,10 @@ LIB = {
     "00_Official": ("#37474F", "\U0001F3DB", "Official"),
     "01_Past_Papers": ("#8D6E63", "\U0001F4C4", "Past papers"),
     "CSE_111_Intro_CS": ("#1E6FD9", "111", "Books"),
-    "CSE_113_114_C_Programming": ("#5E35B1", "113\u00B7114", "Books"),
+    "CSE_113_114_C_Programming": ("#D6336C", "113\u00B7114", "Books"),
     "CSE_116_Unix_Tools": ("#00897B", "116", "Books"),
     "EEE_121_122_Circuits": ("#E65100", "121\u00B7122", "Books"),
-    "MAT_133_Discrete_Math": ("#C62828", "133", "Books"),
+    "MAT_133_Discrete_Math": ("#D28E05", "133", "Books"),
     "MAT_135_Calculus": ("#2E7D32", "135", "Books"),
 }
 

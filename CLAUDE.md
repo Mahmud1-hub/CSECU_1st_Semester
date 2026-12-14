@@ -125,6 +125,11 @@ Root-level: `PROGRESS.md` (overall tracker, clerk-owned).
 - Shell: PowerShell primary; Git Bash available.
 - Folder icons (colour = course, label = role): `python -I tools/folder-icons/make_icons.py` (`--dry --preview x.png` to look
   first). Re-run after creating course sub-folders such as `notes/`, `practice/` or `Wnn/`. Icons and `desktop.ini` are local only.
+- Dashboard (`tools/dashboard/`, native WPF, built with `build.ps1`; `bin/` is git-ignored): a morning flyout the first time
+  each day the folder is opened (Explorer watcher started at logon by `install.ps1`, plus a SessionStart hook), an evening
+  flyout (`Dashboard.exe --detach --evening`, step 7 of the inbox run) and `stats.html` (`--stats`). It only reads ATTENDANCE.md,
+  `schedule/week-NN.md` (✅/⬜), SYLLABUS §3, the error logs, GRADEBOOK.md and the day plan, so keep those formats. The focus cell
+  should read like `45+40+30 min` or `1h 55m`. Quotes are in `tools/dashboard/quotes.txt`; a `> ` line in `PURPOSE.md` shows as "your why".
 - Phone photos for the repo: `python -I tools/clean_photo.py <in> <out.jpg>` (strips EXIF/GPS, fixes rotation, max 2000 px).
 - Output tools: Node.js, `ffmpeg`, Python (numpy, Pillow). PDF = HTML printed by the approved Edge in
   headless mode (`--print-to-pdf`). No LaTeX, pandoc or matplotlib.

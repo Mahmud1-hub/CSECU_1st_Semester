@@ -1,0 +1,45 @@
+# One quote per line:  quote text — author
+# Lines starting with # are ignored. Add your own freely; the flyouts pick one per day (morning and evening differ).
+# Only quotes with a solid attribution are listed (the famous misattributed ones are left out on purpose).
+He who has a why to live can bear almost any how. — Friedrich Nietzsche, Twilight of the Idols
+What I cannot create, I do not understand. — Richard Feynman
+The first principle is that you must not fool yourself, and you are the easiest person to fool. — Richard Feynman
+Study hard what interests you the most in the most undisciplined, irreverent and original manner possible. — Richard Feynman
+The important thing is not to stop questioning. — Albert Einstein
+Do not worry about your difficulties in mathematics. I can assure you mine are still greater. — Albert Einstein
+Pure mathematics is, in its way, the poetry of logical ideas. — Albert Einstein
+Young man, in mathematics you don't understand things. You just get used to them. — John von Neumann
+The purpose of computing is insight, not numbers. — Richard Hamming
+Simplicity is prerequisite for reliability. — Edsger W. Dijkstra
+The art of programming is the art of organizing complexity. — Edsger W. Dijkstra
+Program testing can be used to show the presence of bugs, but never to show their absence. — Edsger W. Dijkstra
+The only way to learn a new programming language is by writing programs in it. — Brian Kernighan and Dennis Ritchie
+Controlling complexity is the essence of computer programming. — Brian Kernighan
+Everyone knows that debugging is twice as hard as writing a program in the first place. — Brian Kernighan
+C is quirky, flawed, and an enormous success. — Dennis Ritchie
+One of my most productive days was throwing away 1,000 lines of code. — Ken Thompson
+When in doubt, use brute force. — Ken Thompson
+Talk is cheap. Show me the code. — Linus Torvalds
+Programs must be written for people to read, and only incidentally for machines to execute. — Harold Abelson and Gerald Jay Sussman
+Any fool can write code that a computer can understand. Good programmers write code that humans can understand. — Martin Fowler
+Make it work, make it right, make it fast. — Kent Beck
+Beware of bugs in the above code; I have only proved it correct, not tried it. — Donald Knuth
+The best way to predict the future is to invent it. — Alan Kay
+If I have seen further it is by standing on the shoulders of Giants. — Isaac Newton
+Nothing in life is to be feared, it is only to be understood. — Marie Curie
+Knowing is not enough; we must apply. Willing is not enough; we must do. — Johann Wolfgang von Goethe
+Well done is better than well said. — Benjamin Franklin
+Where the mind is without fear and the head is held high, where knowledge is free. — Rabindranath Tagore, Gitanjali
+The impediment to action advances action. What stands in the way becomes the way. — Marcus Aurelius, Meditations
+It is not that we have a short time to live, but that we waste a lot of it. — Seneca, On the Shortness of Life
+You do not rise to the level of your goals. You fall to the level of your systems. — James Clear, Atomic Habits
+Every action you take is a vote for the type of person you wish to become. — James Clear, Atomic Habits
+Clarity about what matters provides clarity about what does not. — Cal Newport, Deep Work
+I fear not the man who has practiced 10,000 kicks once, but I fear the man who has practiced one kick 10,000 times. — Bruce Lee
+Absorb what is useful, discard what is useless, add what is specifically your own. — Bruce Lee
+Genius is one per cent inspiration, ninety-nine per cent perspiration. — Thomas Edison
+Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away. — Antoine de Saint-Exupéry
+A man of genius makes no mistakes. His errors are volitional and are the portals of discovery. — James Joyce, Ulysses
+Hard choices, easy life. Easy choices, hard life. — Jerzy Gregorek
+Most good programmers do programming not because they expect to get paid or get adulation by the public, but because it is fun to program. — Linus Torvalds
+Mathematics is the queen of the sciences. — Carl Friedrich Gauss

@@ -36,3 +36,7 @@ tools/md2pdf/node_modules/
 # Inbox: raw dumps stay local (they can hold the PC user/host name); only the README is tracked
 /inbox/*
 !/inbox/README.md
+
+# Dashboard: build output, its state file and the generated stats page (rebuild with tools/dashboard/build.ps1)
+tools/dashboard/bin/
+/stats.html

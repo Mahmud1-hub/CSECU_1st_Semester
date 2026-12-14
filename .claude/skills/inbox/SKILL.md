@@ -98,3 +98,7 @@ Run `git status`: no `.exe`, no PDFs, nothing from `library/` or `inbox/`. Then
 - schedule/day-11.txt: P1 …
 ```
 End with: *Reply "ok", or tell me what's wrong.* Overwrite REVIEW.md on each run. It is local only.
+
+## 7. Close the day (only when a day was reported and judged)
+Run `tools/dashboard/bin/Dashboard.exe --detach --evening` (build it first with `tools/dashboard/build.ps1` if `bin/` is
+missing). It shows the closing flyout (the verdict, focus, streak, items ticked today, the week's progress) and refreshes `stats.html`.

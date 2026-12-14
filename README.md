@@ -14,6 +14,7 @@ MIT/Harvard-style pacing and assessment, over 67 counted study days in three blo
 | Understand the rules, weights and calendar | [`SYLLABUS.md`](SYLLABUS.md) |
 | Know which book or video to use | [`RESOURCES.md`](RESOURCES.md) |
 | See where I stand | [`PROGRESS.md`](PROGRESS.md) · [`GRADEBOOK.md`](GRADEBOOK.md) · [`ATTENDANCE.md`](ATTENDANCE.md) |
+| See my stats and streak | `stats.html` (local), or the **Detailed stats** button on the morning/evening flyout ([`tools/dashboard/`](tools/dashboard/)) |
 | Do this week's problem set / submit work | [`assessments/`](assessments/) |
 | Work on a project | [`projects/`](projects/) |
 | Read these files comfortably (maths, tables, search) | [`tools/md-reader/`](tools/md-reader/): a light native Markdown reader |
