@@ -103,20 +103,32 @@ def make_ico(path, style):
 def attrib(*a): subprocess.run(["attrib", *a], check=False, capture_output=True)
 
 def apply(style):
-    ico, ini = os.path.join(ROOT, ".folder-icon.ico"), os.path.join(ROOT, "desktop.ini")
-    for f in (ico, ini):
+    """Explorer caches folder icons by file name, so each new look gets a new name (.folder-icon-<hash>.ico)."""
+    import glob, hashlib, re, ctypes
+    ini = os.path.join(ROOT, "desktop.ini")
+    tmp = os.path.join(ROOT, ".folder-icon-new.tmp")
+    make_ico(tmp, style)
+    name = ".folder-icon-%s.ico" % hashlib.sha1(open(tmp, "rb").read()).hexdigest()[:8]
+    ico = os.path.join(ROOT, name)
+    for f in glob.glob(os.path.join(ROOT, ".folder-icon*.ico")) + [ini]:
         if os.path.exists(f): attrib("-h", "-s", "-r", f)
-    make_ico(ico, style)
+    for f in glob.glob(os.path.join(ROOT, ".folder-icon*.ico")):
+        os.remove(f)                                    # old root icons only (course folders keep theirs)
+    os.replace(tmp, ico)
     keep = ""
     if os.path.exists(ini):  # keep [ViewState] etc., replace only the [.ShellClassInfo] section
-        import re
         old = open(ini, encoding="utf-8-sig", errors="replace").read()
         keep = re.sub(r"(?ms)^\[\.ShellClassInfo\].*?(?=^\[|\Z)", "", old).strip()
     with open(ini, "w", encoding="utf-8", newline="\r\n") as f:
-        f.write("[.ShellClassInfo]\nIconResource=.folder-icon.ico,0\nInfoTip=CSE 1st Semester rebuild\n")
+        f.write("[.ShellClassInfo]\nIconResource=%s,0\nInfoTip=CSE 1st Semester rebuild\n" % name)
         if keep: f.write("\n" + keep + "\n")
     attrib("+h", "+s", ico); attrib("+h", "+s", ini); attrib("+r", ROOT)
+    sh = ctypes.windll.shell32                          # tell Explorer the folder changed, now
+    sh.SHChangeNotify(0x00002000, 0x0005, ctypes.c_wchar_p(ROOT), None)        # SHCNE_UPDATEITEM, path
+    sh.SHChangeNotify(0x00001000, 0x0005, ctypes.c_wchar_p(os.path.dirname(ROOT)), None)  # SHCNE_UPDATEDIR
+    sh.SHChangeNotify(0x08000000, 0x0000, None, None)                          # SHCNE_ASSOCCHANGED
     subprocess.run(["ie4uinit.exe", "-show"], check=False, capture_output=True)
+    return name
 
 def preview(out, styles):
     W = 150 * 2 + 20
@@ -138,4 +150,4 @@ if __name__ == "__main__":
     style = int(a[a.index("--style") + 1]) if "--style" in a else 5
     if "--preview" in a: preview(a[a.index("--preview") + 1], sorted(STYLES) if "--all" in a else [style])
     if "--dry" not in a and "--preview" not in a:
-        apply(style); print("icon: repo root, style", style)
+        print("icon: repo root, style", style, "->", apply(style))
