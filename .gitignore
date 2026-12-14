@@ -8,6 +8,7 @@
 
 # Windows / editor noise
 desktop.ini
+.folder-icon.ico
 Thumbs.db
 *.swp
 *~

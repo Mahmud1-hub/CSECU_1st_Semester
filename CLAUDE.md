@@ -116,6 +116,8 @@ Root-level: `PROGRESS.md` (overall tracker, clerk-owned).
   (use `--help` or man7.org), `make` (use `mingw32-make`), `zip` (use Windows `tar.exe -a`), `tree`, `top`, `wget`;
   `chmod` has no visible effect. No WSL/Ubuntu for now (student's choice).
 - Shell: PowerShell primary; Git Bash available.
+- Folder icons (colour = course, label = role): `python -I tools/folder-icons/make_icons.py` (`--dry --preview x.png` to look
+  first). Re-run after creating course sub-folders such as `notes/`, `practice/` or `Wnn/`. Icons and `desktop.ini` are local only.
 - Phone photos for the repo: `python -I tools/clean_photo.py <in> <out.jpg>` (strips EXIF/GPS, fixes rotation, max 2000 px).
 - Output tools: Node.js, `ffmpeg`, Python (numpy, Pillow). PDF = HTML printed by the approved Edge in
   headless mode (`--print-to-pdf`). No LaTeX, pandoc or matplotlib.

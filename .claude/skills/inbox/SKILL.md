@@ -10,7 +10,7 @@ and later verify it. **Your job:** everything in between. Never ask them to move
 Student-facing guide: `inbox/README.md`.
 
 ## 0. Look
-- List `inbox/` and skip `README.md`, `REVIEW.md(.pdf)` and `_filed/`. If nothing is left, say so in one line and stop.
+- List `inbox/` and skip `README.md`, `REVIEW.md(.pdf)`, `_filed/`, `desktop.ini` and `.folder-icon.ico` (the folder's icon). If nothing is left, say so in one line and stop.
 - Read every item in full: text and code with Read, and photos with Read (look at them).
 - Fix the date. Programme day N = (date − 2026-12-05) + 1. Use file modification times when an item says nothing about when it was done.
 - Load the plan. The newest `schedule/day-NN.txt` and the catch-up table in `schedule/block-N.md` give the pomodoros
@@ -56,7 +56,8 @@ Send one brief with the full routing table. For one or two tiny items you may fi
 - **Records.** Update the code-folder `README.md` index, the course `README.md` status, `PROGRESS.md`, `ATTENDANCE.md`
   (the real count; a status the student chose → footnote it as their decision) and `STATUS: DONE` lines in `schedule/day-NN.txt`.
 - Rebuild the PDF twin of every `.md` it touched: `node tools/md2pdf/md2pdf.mjs <files…>`.
-- Move each processed original into `inbox/_filed/YYYY-MM-DD/`. **Never delete.**
+- Move each processed original into `inbox/_filed/YYYY-MM-DD/`. **Never delete.** If it made a new folder, run
+  `python -I tools/folder-icons/make_icons.py` so that folder gets its icon.
 - Report: original → destination for each piece, plus anything not filed or left with a `?`.
 
 ## 3. Feedback → `tutor`
