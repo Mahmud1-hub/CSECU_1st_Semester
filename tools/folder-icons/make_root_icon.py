@@ -102,9 +102,23 @@ def make_ico(path, style):
 
 def attrib(*a): subprocess.run(["attrib", *a], check=False, capture_output=True)
 
+def set_folder_icon(folder, icon):
+    """SHGetSetFolderCustomSettings (what the Properties > Customize tab uses): rewrites the icon line of
+    desktop.ini and tells Explorer, which otherwise keeps showing a cached (or missing) old icon."""
+    import ctypes
+    from ctypes import wintypes as w
+    class FCS(ctypes.Structure):
+        _fields_ = [("dwSize", w.DWORD), ("dwMask", w.DWORD), ("pvid", ctypes.c_void_p),
+                    ("pszWebViewTemplate", w.LPWSTR), ("cchWebViewTemplate", w.DWORD),
+                    ("pszWebViewTemplateVersion", w.LPWSTR), ("pszInfoTip", w.LPWSTR), ("cchInfoTip", w.DWORD),
+                    ("pclsid", ctypes.c_void_p), ("dwFlags", w.DWORD), ("pszIconFile", w.LPWSTR),
+                    ("cchIconFile", w.DWORD), ("iIconIndex", ctypes.c_int), ("pszLogo", w.LPWSTR), ("cchLogo", w.DWORD)]
+    s = FCS(dwSize=ctypes.sizeof(FCS), dwMask=0x10, pszIconFile=icon)        # FCSM_ICONFILE
+    return ctypes.windll.shell32.SHGetSetFolderCustomSettings(ctypes.byref(s), folder, 0x2)  # FCS_FORCEWRITE
+
 def apply(style):
     """Explorer caches folder icons by file name, so each new look gets a new name (.folder-icon-<hash>.ico)."""
-    import glob, hashlib, re, ctypes
+    import glob, hashlib, re
     ini = os.path.join(ROOT, "desktop.ini")
     tmp = os.path.join(ROOT, ".folder-icon-new.tmp")
     make_ico(tmp, style)
@@ -123,10 +137,7 @@ def apply(style):
         f.write("[.ShellClassInfo]\nIconResource=%s,0\nInfoTip=CSE 1st Semester rebuild\n" % name)
         if keep: f.write("\n" + keep + "\n")
     attrib("+h", "+s", ico); attrib("+h", "+s", ini); attrib("+r", ROOT)
-    sh = ctypes.windll.shell32                          # tell Explorer the folder changed, now
-    sh.SHChangeNotify(0x00002000, 0x0005, ctypes.c_wchar_p(ROOT), None)        # SHCNE_UPDATEITEM, path
-    sh.SHChangeNotify(0x00001000, 0x0005, ctypes.c_wchar_p(os.path.dirname(ROOT)), None)  # SHCNE_UPDATEDIR
-    sh.SHChangeNotify(0x08000000, 0x0000, None, None)                          # SHCNE_ASSOCCHANGED
+    set_folder_icon(ROOT, ico)                          # official API: Explorer drops its cached icon
     subprocess.run(["ie4uinit.exe", "-show"], check=False, capture_output=True)
     return name
 
