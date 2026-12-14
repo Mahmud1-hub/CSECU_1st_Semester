@@ -1,7 +1,7 @@
 """Icon for the programme's root folder: the words "CSE 1st SEMESTER" on a transparent background
 (no folder shape). Gradient lettering with a dark outline, so it reads on light and dark Explorer themes.
 Writes a hidden `.folder-icon.ico` + `desktop.ini` into the repo root (both local only, like the course icons).
-Usage (from the repo root):  python -I tools/folder-icons/make_root_icon.py [--style N] [--dry] [--preview out.png]"""
+Usage (from the repo root):  python -I tools/folder-icons/make_root_icon.py [--style N] (default 5) [--dry] [--preview out.png]"""
 import os, subprocess, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -18,6 +18,8 @@ STYLES = {
         ["#FF6D00", "#FF1744", "#D500F9"], "#00E5FF"),
     4: (F + "CascadiaCode.ttf", F + "CascadiaCode.ttf", ("Bold", "Bold"),
         ["#00E676", "#00B0FF", "#2962FF"], "#FFEA00"),
+    5: (F + "bahnschrift.ttf", F + "bahnschrift.ttf", ("Bold", "Bold Condensed"),   # student's pick, 2026-12-14
+        ["#FFFFFF", "#FFFFFF"], "#DC143C"),
 }
 OUTLINE = (18, 22, 38, 255)
 
@@ -133,7 +135,7 @@ def preview(out, styles):
 
 if __name__ == "__main__":
     a = sys.argv
-    style = int(a[a.index("--style") + 1]) if "--style" in a else 1
+    style = int(a[a.index("--style") + 1]) if "--style" in a else 5
     if "--preview" in a: preview(a[a.index("--preview") + 1], sorted(STYLES) if "--all" in a else [style])
     if "--dry" not in a and "--preview" not in a:
         apply(style); print("icon: repo root, style", style)
