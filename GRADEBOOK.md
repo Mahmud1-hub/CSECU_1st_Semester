@@ -39,7 +39,7 @@ Weights: Lab tasks 45 · Quizzes 10 · Lab Test 1 10 · Lab Test 2 10 · Lab Fin
 | P5 | MAT 133 | | | |
 | P6 | MAT 135 | | | |
 
-## Transcript (issued 2027-02-17)
+## Transcript (issued 2027-02-26)
 | Course | Credits | Main % | + Bonus | Final % | Grade | Points | Recognition |
 |---|---|---|---|---|---|---|---|
 | CSE 111 | 3 | | | | | | |

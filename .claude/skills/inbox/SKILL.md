@@ -93,9 +93,9 @@ Run `git status`: no `.exe`, no PDFs, nothing from `library/` or `inbox/`. Then
 ## I need from you
 - pset-mat135: hints used? time taken?
 ## Feedback to read
-- MAT_135/sessions/2026-12-14-P4-feedback.md (2 new error-log rows)
+- MAT_135/sessions/2026-12-14-feedback.md (2 new error-log rows)
 ## Next
-- schedule/day-11.txt: P1 …
+- Tomorrow: ask "what's on today's plate?" (leftovers stay on schedule/week-NN.md)
 ```
 End with: *Reply "ok", or tell me what's wrong.* Overwrite REVIEW.md on each run. It is local only.
 

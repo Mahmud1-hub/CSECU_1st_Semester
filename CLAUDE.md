@@ -36,10 +36,11 @@ Do not move or rename library files unless the student asks.
 ## The programme (the student's rebuilt semester)
 The root holds the programme documents, which are tracked in Git and pushed to
 https://github.com/Mahmud1-hub/CSECU_1st_Semester (public):
-`README.md` (home), `SYLLABUS.md` (living syllabus, versioned after each 21-day block),
+`README.md` (home), `SYLLABUS.md` (living syllabus, v1.1; versioned after each 3-week block),
 `RESOURCES.md` (Primary/Supplement/Reference list), `PROGRESS.md`, `ATTENDANCE.md`,
-`GRADEBOOK.md`, `schedule/` (one file per 21-day block), `assessments/` (quizzes, psets,
-CTs, exams, submissions, grading), `projects/` (one project per subject pair).
+`GRADEBOOK.md`, `schedule/` (`week-NN.md` task lists, `day-NN.txt` morning plans, `block-N.md` content lists), `assessments/` (quizzes, psets,
+CTs, exams, submissions, grading), `projects/` (one project per subject pair), `inbox/` (the student's drop folder, local)
+and `PURPOSE.md` (planned: the student's why, shown on the morning flyout).
 Commit and push after every meaningful change. The repo-local git identity uses the GitHub noreply
 email, so never put the student's real email in the repo.
 

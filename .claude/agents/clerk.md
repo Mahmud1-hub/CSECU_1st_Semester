@@ -17,6 +17,11 @@ list and folder conventions.
 - Maintain root `PROGRESS.md`: per course, the topics done, in progress and not
   started, weak spots logged by the tutor, and the next actions. Include dates (YYYY-MM-DD).
 - Build schedules and checklists when asked.
+- Day plans (`schedule/day-NN.txt`) always copy the layout of `schedule/day-05.txt` (CLAUDE.md "Daily running").
+- The dashboard (`tools/dashboard/`) parses what you maintain, so keep these formats exactly: ATTENDANCE.md's table columns
+  (`Day | Date | Subjects | Mini-goal | Focus (stopwatch) | Status | Why`), focus written like `45+40+30 min` or `1h 55m`,
+  ✅/⬜ ticks in `schedule/week-NN.md`, the error-log tables and GRADEBOOK.md's item log. After changing them, check with
+  `tools/dashboard/bin/Dashboard.exe --json`.
 - Answer "what do we have on X?" quickly by searching the folders.
 
 ## Inbox filing
