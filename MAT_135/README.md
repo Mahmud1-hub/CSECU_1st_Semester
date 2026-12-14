@@ -1,6 +1,6 @@
 # MAT 135 Calculus and Analytic Geometry
 
-Theory, 3 credits. Learning budget ~50 pomodoros (17 / 17 / 16).
+Theory, 3 credits. Learning budget ~50 × 25 min of study (17 / 17 / 16).
 Source map: [`research/source-map.md`](research/source-map.md). Resources: [`../RESOURCES.md`](../RESOURCES.md).
 
 **Status: Block 1 starts Sat 2026-12-05.**

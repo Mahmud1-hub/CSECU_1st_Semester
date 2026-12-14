@@ -2,16 +2,16 @@
 
 | | |
 |---|---|
-| Programme week | W01 (Days 1–7) |
+| Programme week | W01 (Days 1–11) |
 | Released | Day 1, Sat 2026-12-05 |
-| **Finish** | **Day 8, Sat 2026-12-12** (original Day 6 CSE 116 slot), per `schedule/block-1.md` |
-| **Due** | **Day 9, Sun 2026-12-13, 23:59** |
+| **Finish** | by the due date; see `schedule/week-01.md` |
+| **Due** | **Sun 2026-12-20, 23:59** (re-dated 2026-12-14, syllabus v1.1) |
 | Units | T-1.5 filesystem navigation · T-1.8 basic Git daily workflow |
 | Marks | 20 (CSE 116 weekly lab-task component, 45% of the course; lowest of 9 weeks dropped) |
 | Evidence file | `CSE_116/code/W01/transcript.md` (+ `CSE_116/code/W01/viva.md`) and a cover note in `assessments/W01/submissions/lab-cse116.md` |
 
-**Schedule match.** Parts A and B are done on Day 1 (P1 and P2). Part C (remotes) and Part D (Missing Semester
-exercises) are done on Day 6 (P4), when you also tidy the transcript and write `viva.md`.
+**Schedule match.** Part A was done on Day 1. Parts B, C (remotes) and D (Missing Semester exercises), then tidying the
+transcript and writing `viva.md`, are paced within W01: see `schedule/week-01.md`.
 
 **Environment.** Git Bash on Windows. Things that differ from the Linux lecture videos:
 - there is **no `man`**: use `<command> --help`, `help cd` (for shell built-ins) or man7.org;
@@ -91,7 +91,7 @@ In `E:\1st_Semester` (`cd /e/1st_Semester`):
 - [ ] C5. Show `git status` once **before** `git add -A` on a day when you created files, and say what you checked
       before adding everything (no `.exe`, no PDFs, no private notes).
 
-## Part D (Day 6): Missing Semester "Course overview + the shell" exercises, Git Bash version
+## Part D: Missing Semester "Course overview + the shell" exercises, Git Bash version
 Source: https://missing.csail.mit.edu/2020/course-shell/ (exercises at the end of the page).
 
 - [ ] D1. `echo $SHELL`. Which shell is it?

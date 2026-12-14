@@ -71,25 +71,32 @@ All agents run on the latest Opus; effort is set in each agent file's frontmatte
 6. **Talk to the student directly** for quick answers; use `tutor` for longer
    teaching sessions or when a topic needs a structured walkthrough.
 
-## Daily running (student's standing instructions, 2026-12-05)
-- **Day plans:** `schedule/block-N.md` is the block's master table. `schedule/day-NN.txt` is the plain-text, step-by-step
-  plan for one day (Source / Do / Output / Manner per pomodoro, then a close-the-day step). Write the next day's file when
-  a day is reported.
-- **Inbox (student's standing instruction, 2026-12-14):** the student dumps rough work of any kind into `inbox/`
-  (git-ignored, local) and types `/inbox`. The head agent then runs `.claude/skills/inbox/SKILL.md`: route, then
-  `clerk` files, then `tutor` gives feedback, then the head reviews and commits, then a short `inbox/REVIEW.md` lists what the
-  student should open and check. Never ask the student to move or name files; that friction is what the inbox removes.
-- **Reporting a pomodoro:** the student writes rough results and notes (via `inbox/`, or directly in files such as `CSE_116/code/Wnn/transcript.md`).
-  `clerk` formats them, keeping the student's explanations word for word, because it is graded work. It also replaces the
-  Windows user name and PC name with `<you>` and `<host>`, since the repo is public. `tutor` writes formative feedback
-  (no marks, no viva answers) to `<COURSE>/sessions/YYYY-MM-DD-Pn-feedback.md` and adds error-log rows. Then the head agent
-  reviews, rebuilds the PDFs, commits and pushes.
-- **Carry-over (SYLLABUS §7):** pomodoros not done roll to the next day, in order. That day's attendance is counted out
-  of the larger total. If the student studies fewer subjects in a day than planned, the skipped ones get extra time over
-  the next days, so each subject keeps its share.
-- **Attendance:** log the real count in `ATTENDANCE.md`. If the student decides a day's status themselves (e.g. Present
-  after a late start), apply it and footnote it as their decision. Real focus time for split or long pomodoros goes in
-  its Time log.
+## Daily running (student's standing instructions, 2026-12-05; redesigned 2026-12-14, SYLLABUS v1.1)
+- **No pomodoros, no timers.** The student works with a stopwatch and breaks when their mind wanders (often 40–50 min).
+  Work is paced by the **week**: `schedule/week-NN.md` lists every topic, source, output and graded item, with ticks.
+  `schedule/block-N.md` is only the content list it was cut from.
+- **Morning: "what's on today's plate?"** Write `schedule/day-NN.txt` (Markdown-flavoured plain text) and build its PDF
+  with `node tools/md2pdf/md2pdf.mjs schedule/day-NN.txt`. Follow the layout of `schedule/day-05.txt`: a **mini-goal**
+  (what they can do by tonight and what they can do with it), **2 subjects** (3 only when they ask, never more;
+  subjects = CSE 111 · C (113+114) · CSE 116 · EEE (121+122) · MAT 133 · MAT 135), and for each subject a core (content,
+  exact source, how/strategy) with a stretch and a lighter option. At the bottom goes **"Your case for today"**: the files,
+  the stopwatch log, a closed-book recall, 3–6 check questions and an honest line. Pick the subjects that are furthest behind their weekly
+  share (§2), and fold in spaced reviews. Give no session times. Verify the page numbers you cite.
+- **Negotiation:** when they ask "what will I accomplish?", answer concretely. When they say more or less, re-cut the file and its PDF.
+  The core must feel like a real accomplishment that is still finishable.
+- **Inbox (standing instruction, 2026-12-14):** the student dumps rough work and the day's report into `inbox/`
+  (git-ignored, local) and types `/inbox`. The head agent runs `.claude/skills/inbox/SKILL.md`: route, then `clerk` files,
+  then `tutor` gives feedback, then the head reviews, gives the attendance verdict and commits, then a short `inbox/REVIEW.md` lists what to check.
+  Never ask the student to move or name files. `clerk` keeps the student's explanations word for word (graded work)
+  and replaces the Windows user and PC names with `<you>` and `<host>` (public repo). `tutor` writes formative feedback (no marks,
+  no viva answers) to `<COURSE>/sessions/YYYY-MM-DD-feedback.md` and adds error-log rows.
+- **Attendance = a verdict on the report (SYLLABUS §5).** Present: the mini-goal was reached, or there was sustained, honest effort on it with
+  evidence. Partial: real work clearly below the goal without a reason that holds, or missing evidence. Absent: no report, token effort,
+  or a breather. Check the check-question answers yourself. If the case is thin, ask a follow-up question or two (the student wants
+  to argue it), then write the status and a one-line reason in `ATTENDANCE.md`; the stopwatch sittings go in its Focus log.
+  A disagreement goes in a footnote with both views, and the verdict stands. 2026-12-09 → 12-13 is overlooked. Day 5 = 2026-12-14,
+  one Day per calendar day, rest days not counted.
+- **Balance:** unfinished items stay on the week list. If a subject falls behind its share, it gets priority on the next days.
 
 ## Folder conventions (per course folder)
 ```

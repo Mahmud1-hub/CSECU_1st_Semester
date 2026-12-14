@@ -1,6 +1,6 @@
 # Inbox: dump your work here
 
-Finish a pomodoro, drop whatever you made into this folder, then type **`/inbox`** in Claude Code.
+Finish a sitting or the day, drop whatever you made into this folder, then type **`/inbox`** in Claude Code.
 Claude sorts it into the right course folder, formats it, gets tutor feedback, updates attendance and the
 day plan, commits and pushes. You then get a short checklist, `inbox/REVIEW.md`, that names the files to open and what to check in each.
 
@@ -15,12 +15,12 @@ Anything, in any rough shape. No naming rules, no folders to choose.
 | Notes, answers, pset questions | a `.txt` or `.md`, as messy as you like |
 | A mistake you noticed | one line: what you got wrong and what is right |
 | A question / doubt | a line starting with `?` |
-| The day | one line such as `P1 P2 P4 done, P3 skipped, P2 took 40 min` |
+| The day | your report: the "Your case for today" list at the bottom of the day file, e.g. `C + MAT 135 today; sittings 45+40+30 min; core done, stretch half` |
 
 Everything can go into **one file** if that is easier. Claude splits it.
 
 ## Helpful, never required
-- A first line saying what it is: `P4 MAT135`, `pset mat135 Q1-Q2`, `CSE116 Part B`.
+- A first line saying what it is: `MAT135 limits`, `pset mat135 Q1-Q2`, `CSE116 Part B`.
 - For pset answers: whether you used any hint, and the time taken (it goes into the honour-code header).
 
 ## What Claude keeps to

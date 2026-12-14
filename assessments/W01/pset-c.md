@@ -2,15 +2,14 @@
 
 | | |
 |---|---|
-| Programme week | W01 (Days 1–7) |
+| Programme week | W01 (Days 1–11) |
 | Released | Day 1, Sat 2026-12-05 |
-| **Due** | **Day 9, Sun 2026-12-13, 23:59** |
+| **Due** | **Sun 2026-12-20, 23:59** (re-dated 2026-12-14, syllabus v1.1) |
 | Units | C-1.1 toolchain and compile cycle · C-1.2 identifiers, types, constants, `sizeof` · C-1.3 `printf`/`scanf` · C-1.4 (first part) arithmetic operators, `/` and `%` on integers, simple assignment |
 | Marks | 20 (CSE 113 problem-set component, 25% of the course). The lab programs are separate: see `lab-c.md` (CSE 114) |
 | Expected time | about 60–75 minutes |
 
-**When to work on it** (from `schedule/block-1.md`): Q1 after Days 1–3 (C-1.1, C-1.2); Q3 after Days 4–5 (C-1.3);
-Q2, Q4–Q7 after Day 6 (C-1.4). Finish by Day 9.
+**When to work on it:** see `schedule/week-01.md` (you pace the days within the week); finish by the due date.
 
 **Only Week 1 C is needed.** No question needs `if`, loops, `++`/`--`, logical operators, `?:` or casts. Do not use
 them in your programs either: the point is to see how far `/`, `%` and assignment can take you.

@@ -1,6 +1,6 @@
 # CSE 116 System and Software Tools Lab
 
-Lab, 2 credits (Unix, shell, Vim, Git, debuggers, make). Learning budget ~25 pomodoros (8 / 9 / 8). Practised daily in Git Bash.
+Lab, 2 credits (Unix, shell, Vim, Git, debuggers, make). Learning budget ~25 × 25 min of study (8 / 9 / 8). Practised daily in Git Bash.
 Source map: [`research/source-map.md`](research/source-map.md). Resources: [`../RESOURCES.md`](../RESOURCES.md).
 
 **Status: Block 1 starts Sat 2026-12-05.**

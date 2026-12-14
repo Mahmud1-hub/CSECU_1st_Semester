@@ -2,14 +2,14 @@
 
 A self-run, re-engineered version of the University of Chittagong B.Sc. (Engg.) CSE
 1st semester (OBE curriculum, 2024–26 sessions): eight courses relearned properly, with
-MIT/Harvard-style pacing and assessment, over 63 study days in three 21-day blocks.
+MIT/Harvard-style pacing and assessment, over 67 counted study days in three blocks (25 + 21 + 21 days), run as self-paced weeks.
 
-**Day 1: Sat 2026-12-05 · Finals: Fri 2027-02-12 → Tue 2027-02-16 · Results: Wed 2027-02-17**
+**Day 1: Sat 2026-12-05 · Finals: Sun 2027-02-21 → Thu 2027-02-25 · Results: Fri 2027-02-26**
 
 ## Start here
 | I want to… | Open |
 |---|---|
-| See today's plan | [`schedule/`](schedule/) (the current block's file, find today's date) |
+| See today's plan | [`schedule/`](schedule/): today's `day-NN.txt` (+ PDF) and the week's task list `week-NN.md` |
 | Hand in work (any rough form) | drop it in [`inbox/`](inbox/), then type `/inbox` |
 | Understand the rules, weights and calendar | [`SYLLABUS.md`](SYLLABUS.md) |
 | Know which book or video to use | [`RESOURCES.md`](RESOURCES.md) |
@@ -35,11 +35,12 @@ Each course folder has `README.md`, `research/` (source maps), `notes/`, `practi
 `code/` (CSE) and `sessions/` (tutor logs and the error log).
 
 ## Daily routine
-1. Open today's `schedule/day-NN.txt` and do the pomodoros (25 min work + 5 min break).
-2. After each pomodoro (or at the end of the day), drop whatever you made, however rough, into [`inbox/`](inbox/)
-   and type **`/inbox`** in Claude Code. Claude files it in the right folder, gets tutor feedback, logs attendance,
-   commits and pushes.
-3. Open `inbox/REVIEW.md`, check the files it lists, and reply "ok".
+1. **Morning:** ask Claude "what's on today's plate?". You get `schedule/day-NN.txt` + PDF: a mini-goal, 2 subjects,
+   content, sources and strategy. Ask for more or less if it does not fit the day.
+2. **Work** with a stopwatch; take a break when your mind wanders. Log the sittings.
+3. **Evening:** drop your work and your report ("Your case for today", at the bottom of the day file) into
+   [`inbox/`](inbox/) and type **`/inbox`**. Claude files it and gives the day's attendance verdict.
+4. Open `inbox/REVIEW.md`, check the files it lists, and reply "ok".
 
 ## How this is run
 A head agent (Claude) plans and reviews. Four sub-agents do the work: a researcher maps

@@ -5,7 +5,7 @@ Compiled from §5–§7 "Project options" of each `<COURSE>/research/source-map.
 ## Common rules
 - **Final choice:** made at the start of Block 2, **Mon 2026-12-28**. ★ = the researcher's recommended option.
 - **Due:** **Tue 2027-02-16, 23:59** (last day of finals).
-- **Time:** 54 pomodoros in total, mostly in Blocks 2–3, **outside** the learning budgets: **P2 = 14, P1/P3/P4/P5/P6 = 8 each**. The researchers sized some options larger (P2 ~20, others 8–10); scope the chosen option's "core" deliverables to fit and treat the rest as stretch goals. Four projects are in C, so they double as C practice.
+- **Time:** 54 pom in total (1 pom ≈ 25 min of focus, about 22 h), mostly in Blocks 2–3, **outside** the learning budgets: **P2 = 14, P1/P3/P4/P5/P6 = 8 each**. The researchers sized some options larger (P2 ~20, others 8–10); scope the chosen option's "core" deliverables to fit and treat the rest as stretch goals. Four projects are in C, so they double as C practice.
 - **Folder:** `projects/P<n>-<slug>/` (e.g. `projects/P2-student-records/`), with its own `README.md`, source, `Makefile` and tests. Commit often.
 - **Bonus** (added to every course in the pair; course total capped at 100%):
 

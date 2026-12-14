@@ -1,6 +1,6 @@
 # CSE 113 Structured Programming (C)
 
-Theory, 3 credits. Paired with the lab [`../CSE_114/`](../CSE_114/README.md). Learning budget for 113 + 114 together: ~65 pomodoros (22 / 22 / 21).
+Theory, 3 credits. Paired with the lab [`../CSE_114/`](../CSE_114/README.md). Learning budget for 113 + 114 together: ~65 × 25 min of study (22 / 22 / 21).
 Source map (covers CSE 113 + 114): [`research/source-map.md`](research/source-map.md). Resources: [`../RESOURCES.md`](../RESOURCES.md).
 
 **Status: Block 1 starts Sat 2026-12-05.**

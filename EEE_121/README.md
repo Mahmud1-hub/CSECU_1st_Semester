@@ -1,6 +1,6 @@
 # EEE 121 Electrical Engineering
 
-Theory, 3 credits. Paired with the lab [`../EEE_122/`](../EEE_122/README.md). Budget for 121 + 122: ~45 pomodoros (15 per block, lab time included).
+Theory, 3 credits. Paired with the lab [`../EEE_122/`](../EEE_122/README.md). Budget for 121 + 122: ~45 × 25 min of study (15 per block, lab time included).
 Source map (covers EEE 121 + 122): [`research/source-map.md`](research/source-map.md). Resources: [`../RESOURCES.md`](../RESOURCES.md).
 
 **Status: Block 1 starts Sat 2026-12-05.**

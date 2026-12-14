@@ -1,6 +1,6 @@
 # EEE 122 Electrical Engineering Lab
 
-Lab, 1 credit. Run on simulators (Falstad CircuitJS, LTspice, Tinkercad). Paired with [`../EEE_121/`](../EEE_121/README.md); lab time is inside the EEE 45-pomodoro budget.
+Lab, 1 credit. Run on simulators (Falstad CircuitJS, LTspice, Tinkercad). Paired with [`../EEE_121/`](../EEE_121/README.md); lab time is inside the EEE budget of about 45 × 25 min.
 Source map and lab plan: [`../EEE_121/research/source-map.md`](../EEE_121/research/source-map.md) §6. Report template: [`lab-report-template.md`](lab-report-template.md).
 
 **Status: Block 1 starts Sat 2026-12-05.**
@@ -17,7 +17,7 @@ Source map and lab plan: [`../EEE_121/research/source-map.md`](../EEE_121/resear
 
 ## Simulators
 FAL = Falstad (intuition, quick checks); LTS = LTspice (numbers, sweeps, transients); TC = Tinkercad (meter technique, L-1.1 only).
-Each lab is ~1 pomodoro: 10 min build, 10 min measure, 5 min start the write-up.
+Each lab is about one 25-min sitting: 10 min build, 10 min measure, 5 min start the write-up.
 
 ## Lab plan
 Status: ⬜ not started · 🟨 in progress · ✅ done.

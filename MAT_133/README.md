@@ -1,6 +1,6 @@
 # MAT 133 Discrete Mathematics
 
-Theory, 3 credits. Learning budget 45 pomodoros (15 per block).
+Theory, 3 credits. Learning budget 45 × 25 min of study (15 per block).
 Source map: [`research/source-map.md`](research/source-map.md). Resources: [`../RESOURCES.md`](../RESOURCES.md).
 
 **Status: Block 1 starts Sat 2026-12-05.**

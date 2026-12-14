@@ -2,16 +2,16 @@
 
 | | |
 |---|---|
-| Programme week | W01 (Days 1–7) |
+| Programme week | W01 (Days 1–11) |
 | Released | Day 1, Sat 2026-12-05 |
-| **Finish** | **Day 8, Sat 2026-12-12** (original Day 6 C slot), per `schedule/block-1.md` |
-| **Due** | **Day 9, Sun 2026-12-13, 23:59** |
+| **Finish** | by the due date; see `schedule/week-01.md` |
+| **Due** | **Sun 2026-12-20, 23:59** (re-dated 2026-12-14, syllabus v1.1) |
 | Units | C-1.1 toolchain and compile cycle · C-1.2 types, constants, `sizeof` · C-1.3 `printf`/`scanf` · C-1.4 (first part) `/`, `%`, assignment |
 | Marks | 20 (CSE 114 weekly lab-task component, 45% of the course; lowest of 9 weeks dropped) |
 | Where the work goes | `CSE_113/code/W01/` (source, `README.md`, `viva.md`) and a short cover note in `assessments/W01/submissions/lab-c.md` |
 
-**Schedule match (re-cut 2026-12-08).** Task 1 is built on Day 4 (`hello.c`, `errors.md`) and Day 6 (`sizes.c`), Task 2
-on Day 7 (`receipt.c`), Task 3 on Day 8 (`digits.c`). The Celsius/Fahrenheit table in the `sizes.c` row is practice only
+**Schedule match (re-dated 2026-12-14, syllabus v1.1).** Task 1 (`hello.c`, `errors.md`, then `sizes.c`), Task 2
+(`receipt.c`), Task 3 (`digits.c`): in that order, paced within W01, see `schedule/week-01.md`. The Celsius/Fahrenheit table in the `sizes.c` row is practice only
 and is not graded (a neat table needs a loop, which comes in Week 2).
 
 **Allowed C:** only what Week 1 teaches: `#include`, `#define`, `const`, variables of the basic types, `printf`,

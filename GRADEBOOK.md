@@ -27,7 +27,7 @@ Weights: Lab tasks 45 · Quizzes 10 · Lab Test 1 10 · Lab Test 2 10 · Lab Fin
 ## Item log
 | Date | Item | Course | Score | Notes / weak spots |
 |---|---|---|---|---|
-| | Diagnostic pre-test (Day 3, ungraded) | all | — | |
+| | Diagnostic pre-test (optional, any time before CT 1, ungraded) | all | — | |
 
 ## Projects (bonus; see SYLLABUS §6)
 | # | Pair | Score P | Bonus (pts) | Recognition |

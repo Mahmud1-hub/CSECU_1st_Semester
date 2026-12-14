@@ -1,0 +1,110 @@
+# Day 5 · Mon 2026-12-14 · W01 (due Sun 12-20) · C + MAT 135
+
+Week list: schedule/week-01.md (this is the first plan under Syllabus v1.1: no timers, two subjects).
+Books ("PDF n" = page n of the PDF file):
+
+- **King** = library/CSE_113_114_C_Programming/King - C Programming, A Modern Approach (2nd ed).pdf
+- **OSC1** = library/MAT_135_Calculus/Calculus/Strang, Herman - Calculus Volume 1 (OpenStax).pdf
+
+
+## Today's mini-goal
+
+By tonight:
+
+1. **C Lab Task 1 is finished.** You can write programs that take numbers from the keyboard, compute with them and
+   print the result. You also know how big every C type is *on your own machine*, and why Linux would print different sizes.
+2. **You can take any function a CU paper gives you and find its domain, range and inverse**, and pset-mat135 Q1 is drafted.
+
+**What you can do with it**
+
+- C: every program from here on, starting with this week's receipt formatter and digit tricks, is built from variables, types and
+  input. `sizeof` and `<limits.h>` tell you when an `int` will overflow, which is a classic bug and a classic viva question.
+  Today closes one of the three graded C lab tasks.
+- MAT 135: domains and inverses are the language the rest of calculus is written in. `ln` is the inverse of `e^x`,
+  `arcsin` exists only because `sin` gets its domain restricted, and a limit only makes sense where a function is defined. The CU 2025 final
+  asked exactly this (Q1(a), (b)), and so does your pset Q1.
+
+Want more or less? Say so and this file is re-cut. Stretch and lighter options are under each subject.
+
+
+## How to work today
+
+- **Stopwatch, not timer.** Work until your mind starts to wander, then take a real break. Note each sitting's minutes.
+- **Order is yours.** A suggestion: C first, since on Day 4 you liked starting with C while fresh. Then MAT 135 on paper.
+- **Start each subject with 2–3 minutes of recall, from memory, on a blank page:**
+  - C: what did breaking hello.c teach you? (Don't open errors.md first.)
+  - MAT 135: what is a function? What does "one-to-one" mean?
+- **Drop everything you make into inbox/**, as rough as you like. You don't need to name or file anything.
+- Stuck for more than 10 minutes? Write the question as a line starting with `?`, move on, and drop it in the inbox.
+
+
+## Subject 1 · C (CSE 113 + 114) · C-1.2 · about 1.5–2 h
+
+### Core
+
+1. **Read King §2.4–2.8 (PDF 46–57):** variables and assignment, reading input with `scanf`, `#define` constants,
+   identifiers, layout.
+   *How:* keep Git Bash open while you read. Type every program in the text yourself (`dweight.c`, `dweight2.c`,
+   `celsius.c`): no pasting. **Predict the output before you run it**, then:
+   `cd /e/1st_Semester/CSE_113/code/W01 && gcc -Wall -Wextra -std=c17 -g -o dweight dweight.c && ./dweight`
+2. **King Ch 2 Exercises 4–10 (PDF 62–63).** Where an exercise asks "is this legal?" or "what is printed?", write your
+   answer first, then test it with a 3-line program.
+3. **Skim King Ch 7 §7.1–7.3 (PDF 154–171), then read §7.6 `sizeof` (PDF 180).**
+   *Strategy:* you are reading *for* sizes.c. Keep a scrap list of the 8 basic types: signed/unsigned, the
+   size King says is "typical", and what the standard guarantees. Then let your machine tell you the truth.
+4. **Write `sizes.c`** exactly as `assessments/W01/lab-c.md` Task 1 item 3 specifies (the table format, `%zu`,
+   `BITS_PER_BYTE`, `<limits.h>`). It must compile with **zero warnings**.
+5. **Self-viva for Task 1, V1–V4** (lab-c.md): answer in your own words, roughly. Task 1 is then complete.
+
+### Stretch (if you want more)
+
+- pset-c **Q3** (`printf` formatting and `sizeof`) uses exactly what you did today. Then **Q1**, the theory one-liners.
+
+### Lighter (if the day is short)
+
+- Skip the Ch 7 skim: write sizes.c from the lab spec and §7.6 only, and leave the self-viva for your next C day.
+
+
+## Subject 2 · MAT 135 · M-1.0 refresher 1/3 · about 1–1.5 h
+
+### Core
+
+1. *(Optional, 17 min)* 3Blue1Brown, *Essence of Calculus*, ch. 1. Watch it now if you have the energy, otherwise tonight.
+   https://www.3blue1brown.com/topics/calculus
+2. **Read OSC1 §1.4 Inverse Functions (PDF 86–103):** when an inverse exists (one-to-one, the horizontal line test),
+   how to find it algebraically, why the graph of the inverse is the mirror image in y = x, restricting a domain, and inverse trig.
+   If the words "domain" and "range" feel rusty, first glance at OSC1 §1.1 (PDF 16).
+   *How:* paper and pen. For each worked example, cover the solution and try it yourself first.
+3. **Six problems from OSC1 §1.4 Ex 183–228:** 2 domain/range, 2 "find the inverse", 2 "verify f(f⁻¹(x)) = x" or a
+   graph. Pick **odd numbers** so you can check them in the Answer Key (PDF 783 onward, Chapter 1).
+   Photograph the page or type it roughly into the inbox.
+4. **pset-mat135 Q1** (`assessments/W01/pset-mat135.md`): draft it. It's open book, but your own work. Note any hint you
+   used and how long it took (this goes in the honour-code header).
+
+### Stretch (if you want more)
+
+- Refresher 2/3 started: OSC1 §2.3 limit laws (PDF 168–186), 4 odd problems from Ex 98–130.
+
+### Lighter (if the day is short)
+
+- Four problems instead of six; Q1 moves to the next MAT 135 day.
+
+
+## Your case for today (report tonight: put it in inbox/, then type /inbox)
+
+1. **The work:** everything you made (C programs, the Ex 4–10 answers, sizes.c, the viva answers; the MAT problems
+   as photos or typed, and the Q1 draft).
+2. **Stopwatch log:** each sitting with its minutes, e.g. `C 45 + 35, MAT 40 + 25`.
+3. **Closed-book recall** (write it *before* looking at anything; 4–6 lines): what is a variable, really? What does
+   `scanf` need, and why? What does it mean for a function to have an inverse, and how do you find one?
+4. **Check questions.** Answer them **before** looking anything up; wrong answers are fine, since they show what to fix.
+   - C1. In `scanf("%d", &n);` what is the `&` for, in your own words? What happens if you forget it?
+   - C2. On your machine, which type has the same size as `long`? Why might Linux print a different number?
+   - C3. Which of these is not a legal identifier, and why: `_total`, `2nd_value`, `rate_2`, `float`?
+   - M1. What is the domain of f(x) = √(4 − x²) / (x − 1)?
+   - M2. Find the inverse of f(x) = (2x + 1) / (x − 3), and the domain of the inverse.
+   - M3. Why does f(x) = x² on all real numbers have no inverse, and what is the usual fix?
+5. **One honest line:** what slipped, and why (if anything did).
+
+*What counts as Present today:* both cores done, or honestly fought through (the stopwatch log and the work show it), with
+the recall and the check questions answered.

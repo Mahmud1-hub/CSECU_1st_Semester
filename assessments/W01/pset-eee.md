@@ -2,18 +2,16 @@
 
 | | |
 |---|---|
-| Programme week | W01 (Days 1–7) |
+| Programme week | W01 (Days 1–11) |
 | Released | Day 1, Sat 2026-12-05 |
-| **Due** | **Day 9, Sun 2026-12-13, 23:59** |
+| **Due** | **Sun 2026-12-20, 23:59** (re-dated 2026-12-14, syllabus v1.1) |
 | Units | E-1.1 quantities, SI units, prefixes · E-1.2 Ohm's law, power, energy, power rating · E-1.3 (first part) series circuits and KVL |
 | Marks | 20 (EEE 121 problem-set component, 25% of the course). The simulator lab is separate: see `lab-eee.md` (EEE 122) |
 | Expected time | about 60–75 minutes |
 
-**When to work on it** (from `schedule/block-1.md`): Q1 and Q5 after Day 2 (E-1.1, E-1.2); Q3 after Day 5
-(power rating); Q2 and Q4 after the Day 5 series/KVL slot. Finish by Day 9.
+**When to work on it:** see `schedule/week-01.md` (you pace the days within the week); finish by the due date.
 
-**Scope note.** The voltage-divider rule and the subscript/ground notation ($V_{ab}$, $V_b$) are taught in Week 2
-(Day 9). Nothing here needs them: every voltage can be found with Ohm's law and KVL.
+**Scope note.** The voltage-divider rule and the subscript/ground notation ($V_{ab}$, $V_b$) are taught in Week 2. Nothing here needs them: every voltage can be found with Ohm's law and KVL.
 
 ## Rules
 - **Open book, open notes, calculator allowed.** Draw the circuit for every circuit question and mark the current

@@ -1,6 +1,6 @@
 ---
 name: inbox
-description: Process the student's rough work dumped in inbox/. Sort each item into the right course folder, format it (keeping the student's words verbatim), get tutor feedback, update attendance and the day plan, commit and push, then hand the student a short review list. Use when the student types /inbox or says "check/process the inbox", "I dumped it", "Day N done", or reports finished pomodoros.
+description: Process the student's rough work dumped in inbox/. Sort each item into the right course folder, format it (keeping the student's words verbatim), get tutor feedback, update attendance and the day plan, commit and push, then hand the student a short review list. Use when the student types /inbox or says "check/process the inbox", "I dumped it", "Day N done", or reports their day.
 ---
 
 # Inbox run (Head Agent procedure)
@@ -12,14 +12,15 @@ Student-facing guide: `inbox/README.md`.
 ## 0. Look
 - List `inbox/` and skip `README.md`, `REVIEW.md(.pdf)`, `_filed/`, `desktop.ini` and `.folder-icon.ico` (the folder's icon). If nothing is left, say so in one line and stop.
 - Read every item in full: text and code with Read, and photos with Read (look at them).
-- Fix the date. Programme day N = (date − 2026-12-05) + 1. Use file modification times when an item says nothing about when it was done.
-- Load the plan. The newest `schedule/day-NN.txt` and the catch-up table in `schedule/block-N.md` give the pomodoros
-  that were due, in order, with the **Output** path each one names. Pomodoros not done carry over (SYLLABUS §7).
+- Fix the date. Day numbers (SYLLABUS v1.1 §1.1): Days 1–4 = 2026-12-05 → 12-08; 12-09 → 12-13 overlooked; from Day 5 = 2026-12-14,
+  one Day per calendar day (rest days not counted). Use file modification times when an item says nothing about when it was done.
+- Load the plan. The day's `schedule/day-NN.txt` (mini-goal, core/stretch items, "Your case for today") and the
+  current `schedule/week-NN.md` (every item with its **Output** path) say what was due and where it goes.
 
 ## 1. Route (head does this: it needs judgement)
-Write a routing table with one row per piece: original → course, kind, unit, day/pomodoro → destination.
-If one file holds several things, split it into pieces. First rule: **if a piece is the work of a planned pomodoro,
-it goes to that pomodoro's Output path.** Otherwise:
+Write a routing table with one row per piece: original → course, kind, unit, week item → destination.
+If one file holds several things, split it into pieces. First rule: **if a piece is the work of a week-list item,
+it goes to that item's Output path**, and the item gets its ✅ in `week-NN.md`. Otherwise:
 
 | Piece looks like | Destination |
 |---|---|
@@ -33,7 +34,7 @@ it goes to that pomodoro's Output path.** Otherwise:
 | Photo of handwritten work | `<dest folder>/img/<md-name>-pN.jpg` (cleaned), embedded in its `.md` with a typed transcription under it, headed _Transcribed by Claude: check against the photo_ |
 | A mistake they noticed | a row in `<COURSE>/sessions/error-log.md` |
 | A `?` question / doubt | answered by the tutor in the feedback file |
-| Day report (done/skipped, times, status choice) | `ATTENDANCE.md` row + Time log; carry-over into the next day file |
+| Day report ("Your case for today": stopwatch log, recall, check answers, what slipped) | attendance verdict (step 4); `ATTENDANCE.md` row + Focus log |
 | Can't place it | leave it in `inbox/` and ask in REVIEW.md |
 
 `Wnn` = the week that holds the day the work was done (Block 1: W01 = Days 1–9, W02 = Days 10–15, W03 = Days 16–21;
@@ -54,7 +55,7 @@ Send one brief with the full routing table. For one or two tiny items you may fi
 - **Submissions** start with the honour-code header (`assessments/Wnn/README.md`). If hints or time are not stated,
   write `?` there and report it.
 - **Records.** Update the code-folder `README.md` index, the course `README.md` status, `PROGRESS.md`, `ATTENDANCE.md`
-  (the real count; a status the student chose → footnote it as their decision) and `STATUS: DONE` lines in `schedule/day-NN.txt`.
+  (the real count; a status the student chose → footnote it as their decision) and the ✅ ticks in `schedule/week-NN.md`.
 - Rebuild the PDF twin of every `.md` it touched: `node tools/md2pdf/md2pdf.mjs <files…>`.
 - Move each processed original into `inbox/_filed/YYYY-MM-DD/`. **Never delete.** If it made a new folder, run
   `python -I tools/folder-icons/make_icons.py` so that folder gets its icon.
@@ -62,7 +63,7 @@ Send one brief with the full routing table. For one or two tiny items you may fi
 
 ## 3. Feedback → `tutor`
 Send this after filing, one brief per course; run them in parallel when there are several courses. Skip admin-only pieces.
-- Formative feedback in `<COURSE>/sessions/YYYY-MM-DD-Pn-feedback.md`: no marks, no viva answers, and no full solutions
+- Formative feedback in `<COURSE>/sessions/YYYY-MM-DD-feedback.md`: no marks, no viva answers, and no full solutions
   to pset questions that have not been graded yet.
 - Add error-log rows for real mistakes, and answer the student's `?` questions in the same file.
 - The tutor must **not** edit the student's filed work. Build the PDF twins.
@@ -74,7 +75,9 @@ Send this after filing, one brief per course; run them in parallel when there ar
 - Compile every new or changed `.c` with `gcc -Wall -Wextra -std=c17 -g -o name name.c` and run it. Report warnings
   in REVIEW.md, but do not fix the student's code.
 - Check the maths in the feedback and transcriptions. Use `MdReader.exe --tex-check` for unusual LaTeX. The PDF builds must show no errors.
-- If a day was reported, write the next `schedule/day-NN.txt` (carry-over and balance rules in CLAUDE.md).
+- **Attendance verdict** (SYLLABUS §5) if a day was reported. Mark the check questions yourself and weigh the files, the stopwatch log and the
+  recall against the mini-goal. If the case is thin, ask the student one or two pointed questions before deciding (they want to argue it).
+  Write the status and a one-line reason. Do **not** write the next day's plan here: that comes when they ask "what's on today's plate?".
 
 ## 5. Commit and push
 Run `git status`: no `.exe`, no PDFs, nothing from `library/` or `inbox/`. Then

@@ -1,9 +1,15 @@
-# Block 1 — Foundations · Days 1–21 · Sat 2026-12-05 → Fri 2026-12-25
+# Block 1 — Foundations · content list (W01–W03) · Sat 2026-12-05 → Sun 2027-01-03
 
 Rules: [`SYLLABUS.md`](../SYLLABUS.md) · Sources: [`RESOURCES.md`](../RESOURCES.md) and each course's `research/source-map.md`.
 **117 pomodoros**: 88 learning + 3 diagnostic + 26 on Review & Quiz days and CT/Lab-Test days.
 
-## How to read this file
+> **Since Syllabus v1.1 (2026-12-14) this file is a content list, not a timetable.** The day tables below keep their
+> original day numbers and dates only as a way to group the topics: Week 1 = Days 1–7, Week 2 = Days 8–14 and Week 3 = Days 15–21 below.
+> What to do is now in `schedule/week-NN.md` (the week's task list, self-paced) and `schedule/day-NN.txt` (the plan
+> written each morning). Real dates: W01 due Sun 2026-12-20, W02 Mon 12-21 → Sun 12-27, W03 Mon 12-28 → Sun 2027-01-03
+> (CT 1 + Lab Test 1). The pomodoro counts, "class/off day" labels and the catch-up re-cut below are historical.
+
+## How to read this file (historical, v1.0)
 - One row = one pomodoro (25 min work + 5 min break). Class days (Sun–Thu) have 5, off days (Fri, Sat) have 7.
 - **Every pomodoro:** read the source → do the listed exercises (try before looking at answers) → write the output file.
   Exercises in this file are **practice** (self-checked: odd answers at the back of Floyd/Thomas, even answers in RosenSol).
@@ -13,7 +19,7 @@ Rules: [`SYLLABUS.md`](../SYLLABUS.md) · Sources: [`RESOURCES.md`](../RESOURCES
 - **Last 5 min of the day:** log in [`ATTENDANCE.md`](../ATTENDANCE.md), then `git add -A && git commit -m "Day NN: …" && git push`.
 - Running late? Do the rows in order and log the real count. The 75% rule only needs ≥ 4/5 (class) or ≥ 6/7 (off) for Present.
 
-## Catch-up re-cut (2026-12-08)
+## Catch-up re-cut (2026-12-08) (superseded by v1.1 on 2026-12-14)
 Days 2 and 3 (2026-12-06/07) were missed, leaving 16 pomodoros behind; carrying them all to Day 4 would have made it a 21-pomodoro day. Instead the backlog is spread over Days 4–19 in the original order: every class day carries 6 pomodoros (was 5), every off day (Days 7, 8, 14, 15) carries 8 (was 7). Days 20–21 (CT 1 + Lab Test 1) are unchanged, and the plan is caught up by the end of Day 19. The day tables below stay as the content list under their **original** day numbers; the table here says which rows are done on which day. Notation "Dd#r" = original Day d, row r. (Head agent's default; the student can change it.)
 
 | Day | Date | Load | Rows done that day (in this order) | Note |

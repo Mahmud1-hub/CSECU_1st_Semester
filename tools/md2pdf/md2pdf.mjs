@@ -49,7 +49,7 @@ const rel = (p) => path.relative(ROOT, p).split(path.sep).join("/");
 function courseFor(relPath) {
   const top = relPath.split("/")[0];
   if (COURSES[top]) return COURSES[top];
-  const stem = path.basename(relPath, ".md").replace(/-(solutions?|key)$/i, "");
+  const stem = path.parse(relPath).name.replace(/-(solutions?|key)$/i, "");
   if (FILE_COURSE[stem]) return COURSES[FILE_COURSE[stem]];
   return "1st Semester Rebuild";
 }
@@ -120,7 +120,7 @@ function buildHtml(mdPath) {
   const { html: bodyRaw, headings } = renderMarkdown(src, path.dirname(mdPath));
 
   // Title block: the first H1 becomes the document title.
-  let title = path.basename(mdPath, ".md");
+  let title = path.parse(mdPath).name;
   let body = bodyRaw;
   const h1 = body.match(/<h1 id="[^"]*">([\s\S]*?)<\/h1>\n?/);
   if (h1) {
@@ -210,7 +210,8 @@ function printPdf(edge, htmlPath, pdfPath, profileDir) {
 
 // ---------- file selection ----------
 function studyMarkdownFiles() {
-  const out = execFileSync("git", ["ls-files", "--cached", "--others", "--exclude-standard", "*.md"], { cwd: ROOT, encoding: "utf8" });
+  // Markdown files, plus the day plans (schedule/day-NN.txt), which are written as Markdown-flavoured plain text
+  const out = execFileSync("git", ["ls-files", "--cached", "--others", "--exclude-standard", "*.md", "schedule/day-*.txt"], { cwd: ROOT, encoding: "utf8" });
   return out.split(/\r?\n/).filter(Boolean)
     .filter((f) => !EXCLUDE.some((re) => re.test(f)))
     .map((f) => path.join(ROOT, f));
@@ -225,7 +226,7 @@ function main() {
   let files = explicit.length ? explicit : studyMarkdownFiles();
   if (!explicit.length && !all) {
     files = files.filter((f) => {
-      const pdf = f.replace(/\.md$/i, ".pdf");
+      const pdf = f.replace(/\.(md|txt)$/i, ".pdf");
       return !fs.existsSync(pdf) || fs.statSync(pdf).mtimeMs < Math.max(fs.statSync(f).mtimeMs,
         fs.statSync(path.join(HERE, "academic.css")).mtimeMs, fs.statSync(fileURLToPath(import.meta.url)).mtimeMs);
     });
@@ -237,11 +238,12 @@ function main() {
   const profile = path.join(work, "profile");
   let ok = 0, failed = 0;
   for (const md of files) {
-    const pdf = md.replace(/\.md$/i, ".pdf");
+    const pdf = md.replace(/\.(md|txt)$/i, ".pdf");
     try {
+      if (pdf === md) throw new Error("only .md and .txt files can be converted");
       const html = buildHtml(md);
       const mathErrors = (html.match(/class="katex-error"[^>]*title="([^"]*)"/g) || []);
-      const htmlPath = keepHtml ? md.replace(/\.md$/i, ".html") : path.join(work, path.basename(md, ".md") + ".html");
+      const htmlPath = keepHtml ? md.replace(/\.(md|txt)$/i, ".html") : path.join(work, path.parse(md).name + ".html");
       fs.writeFileSync(htmlPath, html, "utf8");
       printPdf(edge, htmlPath, pdf, profile);
       ok++;

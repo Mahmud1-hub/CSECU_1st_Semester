@@ -1,12 +1,12 @@
 # CSE CU — 1st Semester, Rebuilt
-**Living syllabus · v1.0.2 · issued 2026-12-05 · next revision: after Block 1 (2026-12-26)**
+**Living syllabus · v1.1 · issued 2026-12-14 · next revision: after Block 1 (2027-01-04)**
 
 This is a re-engineered version of the University of Chittagong B.Sc. (Engg.) CSE
 1st semester (OBE curriculum, 2024–26 sessions). The **content** stays faithful to the
 official syllabus. The **delivery, pacing, assessment and grading** are redesigned on the
 model of MIT and Harvard courses, for one student studying alongside their 4th semester.
 
-> Revision rule: this document is updated after every completed 21-day block.
+> Revision rule: this document is updated after every completed block (3 weeks).
 > Each revision bumps the version, records what changed in the [Revision log](#9-revision-log),
 > and re-plans the remaining blocks from actual progress and grades.
 
@@ -17,12 +17,11 @@ model of MIT and Harvard courses, for one student studying alongside their 4th s
 | | |
 |---|---|
 | Courses | CSE 111, CSE 113, CSE 114, CSE 116, EEE 121, EEE 122, MAT 133, MAT 135 (20 credits) |
-| Duration | 63 study days in 3 blocks of 21, plus rest days and a final-exam week (≈ 10.5 weeks) |
-| Start / end | Sat 2026-12-05 → Tue 2027-02-16 |
-| Daily load | **Class days (Sun–Thu): 2.5 h = 5 pomodoros** · **Off days (Fri, Sat): 3.5 h = 7 pomodoros** |
-| Pomodoro | 25 min focused work + 5 min break (no phone, no tabs unrelated to the task) |
-| Per block | 15 class days × 5 + 6 off days × 7 = **117 pomodoros (≈ 49 h of focus)** |
-| Whole programme | **351 pomodoros** + final-exam week |
+| Duration | 9 self-paced weeks in 3 blocks (67 counted days), plus rest days and a final-exam week |
+| Start / end | Sat 2026-12-05 → Thu 2027-02-25 (Dec 9–13 overlooked; see §1.1) |
+| How work is paced | **By the week, not the day.** Each week has a task list and a due date; you spread it over the days as you like, some days more, some less (§7) |
+| A day | A **mini-goal** in **2 subjects** (3 if you ask, never more). Work with a stopwatch and break when your mind starts to wander (often 40–50 min). No timers |
+| Load | About **16 h of focus a week** on average (≈ 146 h over the programme), shared by subject as in §2 |
 | Environment | Windows. C: LLVM-MinGW `gcc`, `lldb`, `mingw32-make`. Shell: Git Bash. Circuits: simulators |
 | Resources | English only. See [`RESOURCES.md`](RESOURCES.md) |
 
@@ -30,35 +29,47 @@ model of MIT and Harvard courses, for one student studying alongside their 4th s
 
 | Phase | Study days | Dates | Notes |
 |---|---|---|---|
-| **Block 1** | Day 1–21 | Sat 2026-12-05 → Fri 2026-12-25 | Foundations. Diagnostic pre-test on Day 3. **CT 1 + Lab Test 1** on Days 20–21 |
-| Rest | — | Sat 12-26 → Sun 12-27 | Full rest. No study. Syllabus v1.1 issued |
-| **Block 2** | Day 22–42 | Mon 2026-12-28 → Sun 2027-01-17 | Core build. Projects start. **Midterm + Lab Test 2** on Days 41–42 |
-| Rest | — | Mon 01-18 → Tue 01-19 | Full rest. Syllabus v1.2 issued |
-| **Block 3** | Day 43–63 | Wed 2027-01-20 → Tue 2027-02-09 | Completion and integration. **CT 2** on Days 62–63 |
-| Rest / prep | — | Wed 02-10 → Thu 02-11 | Light revision only (optional), project polish |
-| **Finals week** | F1–F5 | Fri 2027-02-12 → Tue 2027-02-16 | 5 theory finals, 3 lab finals. **Projects due Tue 02-16, 23:59** |
-| Results | — | Wed 2027-02-17 | Final grades, project bonuses, recognitions. Syllabus v2.0 (archive) |
+| Phase | Week | Days | Dates | Notes |
+|---|---|---|---|---|
+| **Block 1** | W01 | 1–11 | Sat 2026-12-05 → Tue 12-08, then **Mon 12-14 → Sun 12-20** | Foundations. Restarted on Day 5 (v1.1) |
+| | W02 | 12–18 | Mon 12-21 → Sun 12-27 | |
+| | W03 | 19–25 | Mon 12-28 → Sun 2027-01-03 | **CT 1 + Lab Test 1** (on demand, by Sun 01-03) |
+| Rest | — | — | Mon 01-04 → Tue 01-05 | Full rest. Syllabus v1.2 issued |
+| **Block 2** | W04 | 26–32 | Wed 01-06 → Tue 01-12 | Core build. Projects start |
+| | W05 | 33–39 | Wed 01-13 → Tue 01-19 | |
+| | W06 | 40–46 | Wed 01-20 → Tue 01-26 | **Midterm + Lab Test 2** (by Tue 01-26) |
+| Rest | — | — | Wed 01-27 → Thu 01-28 | Full rest. Syllabus v1.3 issued |
+| **Block 3** | W07 | 47–53 | Fri 01-29 → Thu 02-04 | Completion and integration |
+| | W08 | 54–60 | Fri 02-05 → Thu 02-11 | |
+| | W09 | 61–67 | Fri 02-12 → Thu 02-18 | **CT 2** (by Thu 02-18) |
+| Rest / prep | — | — | Fri 02-19 → Sat 02-20 | Light revision only (optional), project polish |
+| **Finals week** | — | F1–F5 | Sun 2027-02-21 → Thu 02-25 | 5 theory finals, 3 lab finals. **Projects due Thu 02-25, 23:59** |
+| Results | — | — | Fri 2027-02-26 | Final grades, project bonuses, recognitions. Syllabus v2.0 (archive) |
 
-**Programme weeks** are 7 consecutive study days: W1 = Days 1–7, W2 = 8–14, W3 = 15–21,
-W4 = 22–28, W5 = 29–35, W6 = 36–42, W7 = 43–49, W8 = 50–56, W9 = 57–63.
-The **last day of each week is Review & Quiz Day** (Days 7, 14, 28, 35, 49, 56). In W3, W6 and W9
-it is replaced by CT 1, the Midterm and CT 2.
+**Days are counted, not scheduled.** Day numbers exist for attendance only: Day 5 = Mon 2026-12-14, and from
+there one day per calendar day (rest days are not counted). **2026-12-09 → 12-13 is overlooked**: the old
+timetable was a misplan, so those days are not counted at all (student's decision, 2026-12-14).
+**Each week ends at 23:59 on its last day**: psets, lab tasks and that week's quizzes are due then.
+What each week covers is in `schedule/week-NN.md`; how a day is planned is in §7.
 
 ### 1.2 Breathers
 You may call a breather whenever you need one. Tell Claude in advance when you can.
-A breather day counts as **absent** (see §5); the 75% rule leaves room for 15 of them.
-Claude re-plans the schedule around it, and any deadline that falls on that day moves by +1 day without penalty.
+A breather day counts as **absent** (see §5); the 75% rule leaves room for about 16 of them in the programme.
+Because weeks are self-paced, a breather does not move any work; only a deadline that falls on the breather day
+moves by +1 day without penalty.
 
 ---
 
 ## 2. How time is allocated
 
 Weights reflect **credit hours × how weak the foundation is × how much later semesters depend on it**.
+Sizes are still counted in **pomodoro units ("pom" = about 25 min of focused work)**. That is only a unit of size,
+so 6 pom ≈ 2.5 h. It is never a timer.
 Self-ratings at intake (0–5): CSE 111 = 3, C (113/114) = 2, CSE 116 = 3, EEE = 1, MAT 133 = 0, MAT 135 = 0.
 
 | Subject pair | Learning + problem sets | Share | Why |
 |---|---|---|---|
-| CSE 113 + 114 (C) | 65 pomodoros | 25% | Everything later (DS, algorithms, OS, systems) runs on it. Rated 2 |
+| CSE 113 + 114 (C) | 65 pom (≈ 27 h) | 25% | Everything later (DS, algorithms, OS, systems) runs on it. Rated 2 |
 | MAT 135 Calculus | 50 | 20% | Largest syllabus. Rated 0. Feeds probability, signals, ML, graphics |
 | MAT 133 Discrete | 45 | 18% | Rated 0. The language of algorithms and theory |
 | EEE 121 + 122 | 45 | 18% | Rated 1. Feeds digital logic and electronics |
@@ -80,12 +91,12 @@ Tiers are how 20 credits fit into 146 hours honestly: depth goes where it pays o
 
 ## 3. Course content
 
-> Detailed unit lists (IDs, tiers, pomodoro estimates, exact chapters and pages) for every course are in
+> Detailed unit lists (IDs, tiers, size estimates in pom units, exact chapters and pages) for every course are in
 > §3.1–3.6. They are generated from the source maps in each course's `research/` folder.
 
 ### 3.1 CSE 111 Introduction to Computer Science
 Source map (chapters, pages, exercises, past-paper analysis): [`CSE_111/research/source-map.md`](CSE_111/research/source-map.md).
-Pomodoros per block: B1 8 · B2 9 · B3 8
+Size per block (pom): B1 8 · B2 9 · B3 8
 
 | Block | ID | Unit | CLO | Tier | Pom |
 |---|---|---|---|---|---|
@@ -115,7 +126,7 @@ Pomodoros per block: B1 8 · B2 9 · B3 8
 
 ### 3.2 CSE 113 + CSE 114 Structured Programming (C)
 Source map (chapters, pages, exercises, past-paper analysis): [`CSE_113/research/source-map.md`](CSE_113/research/source-map.md).
-Pomodoros per block: B1 22 · B2 22 · B3 21
+Size per block (pom): B1 22 · B2 22 · B3 21
 
 | Block | ID | Unit | CLO | Tier | Pom |
 |---|---|---|---|---|---|
@@ -148,11 +159,11 @@ Pomodoros per block: B1 22 · B2 22 · B3 21
 | 3 | C-3.9 | Standard and external libraries survey; storage classes and declarations recap | 5 | Enrichment | 1 |
 | 3 | C-3.10 | Exam rehearsal: one timed past paper plus error review | all | Core | 1 |
 
-The C project (~20 pomodoros) comes from the project budget, not from these 65.
+The C project (~20 pom) comes from the project budget, not from these 65.
 
 ### 3.3 CSE 116 System and Software Tools Lab
 Source map (chapters, pages, exercises, past-paper analysis): [`CSE_116/research/source-map.md`](CSE_116/research/source-map.md).
-Pomodoros per block: B1 8 · B2 9 · B3 8
+Size per block (pom): B1 8 · B2 9 · B3 8
 
 | Block | ID | Unit | CLO | Tier | Pom |
 |---|---|---|---|---|---|
@@ -184,7 +195,7 @@ T-3.7 (OverTheWire Bandit) is optional enrichment outside the budget. Permission
 
 ### 3.4 EEE 121 + EEE 122 Electrical Engineering
 Source map (chapters, pages, exercises, past-paper analysis): [`EEE_121/research/source-map.md`](EEE_121/research/source-map.md).
-Pomodoros per block: B1 12 · B2 10 · B3 11
+Size per block (pom): B1 12 · B2 10 · B3 11
 
 | Block | ID | Unit | CLO | Tier | Pom |
 |---|---|---|---|---|---|
@@ -213,7 +224,7 @@ Plus labs and review per block (EEE 122): Block 1 labs L-1.1–L-1.3 (3); Block 
 
 ### 3.5 MAT 133 Discrete Mathematics
 Source map (chapters, pages, exercises, past-paper analysis): [`MAT_133/research/source-map.md`](MAT_133/research/source-map.md).
-Pomodoros per block: B1 15 · B2 15 · B3 15
+Size per block (pom): B1 15 · B2 15 · B3 15
 
 | Block | ID | Unit | CLO | Tier | Pom |
 |---|---|---|---|---|---|
@@ -247,7 +258,7 @@ Shortest paths (Dijkstra) and minimum spanning trees (Prim) are added to D-3.7 b
 
 ### 3.6 MAT 135 Calculus and Analytic Geometry
 Source map (chapters, pages, exercises, past-paper analysis): [`MAT_135/research/source-map.md`](MAT_135/research/source-map.md).
-Pomodoros per block: B1 17 · B2 17 · B3 16
+Size per block (pom): B1 17 · B2 17 · B3 16
 
 | Block | ID | Unit | CLO | Tier | Pom |
 |---|---|---|---|---|---|
@@ -279,7 +290,7 @@ Pomodoros per block: B1 17 · B2 17 · B3 16
 | 3 | M-3.8 | Sphere, cone, cylinder, surfaces of revolution, quadrics; homogeneous coordinates | 3 | Enrichment | 1 |
 | 3 | M-3.9 | Final mixed review (timed half paper) | all | Core | 1 |
 
-Second-order constant-coefficient ODEs and partial derivatives appear only in the old MAT 131/231 papers: Enrichment, outside the 50 pomodoros.
+Second-order constant-coefficient ODEs and partial derivatives appear only in the old MAT 131/231 papers: Enrichment, outside the 50 pom.
 
 ---
 
@@ -304,9 +315,9 @@ weekly work is worth the most.
 |---|---|---|
 | Problem sets | **25%** | 9 weekly psets (W1–W9). Open book, own work. Lowest one dropped |
 | Weekly quizzes | **10%** | 6 quizzes (W1, W2, W4, W5, W7, W8), 12–15 min each, closed book. Lowest one dropped |
-| CT 1 | **10%** | End of Block 1 (Days 20–21). 35 min. Block 1 content |
-| Midterm | **15%** | End of Block 2 (Days 41–42). 50 min. Blocks 1–2 |
-| CT 2 | **10%** | End of Block 3 (Days 62–63). 35 min. Block 3 content |
+| CT 1 | **10%** | End of Block 1 (in W03, by Sun 2027-01-03). 35 min. Block 1 content |
+| Midterm | **15%** | End of Block 2 (in W06, by Tue 2027-01-26). 50 min. Blocks 1–2 |
+| CT 2 | **10%** | End of Block 3 (in W09, by Thu 2027-02-18). 35 min. Block 3 content |
 | Final exam | **30%** | Finals week. 2 h. Cumulative, weighted toward Blocks 2–3 |
 
 **Final-replacement rule** (as in Harvard Math 21a): if your Final percentage is higher than
@@ -361,8 +372,8 @@ Rules:
 ### 4.6 How assessments run
 - **Problem sets** are released at the start of each programme week in `assessments/Wnn/` and are due on
   the week's last day at 23:59. Solutions are released only after you submit.
-- **Quizzes, CTs, the Midterm and Finals** are released **on demand**: on the scheduled day, say
-  "release Week N quiz" (or CT 1, etc.). Claude writes the paper then, so there is nothing to peek at.
+- **Quizzes, CTs, the Midterm and Finals** are released **on demand**. Ask for a subject's quiz once you have finished
+  that subject's week (at the latest by the due date), and for a CT in its week; say "release Week N quiz C" (or CT 1, etc.). Claude writes the paper then, so there is nothing to peek at.
   Work timed and closed book, then submit typed answers or photos of handwritten work.
   Claude grades with written feedback and writes your weak spots into `PROGRESS.md`.
 - **Lab tasks** are submitted as code in `<COURSE>/code/` or as a simulator report in `EEE_122/`,
@@ -376,21 +387,29 @@ Rules:
 
 ## 5. Attendance (tracked, not graded, but enforced)
 
-Attendance is logged daily in [`ATTENDANCE.md`](ATTENDANCE.md) and committed to Git the same day.
+**Attendance is earned by a report, not by a clock** (v1.1, student's rule). Each evening, or before you ask for the
+next day's plate at the latest, you report the day: drop your work and your report into `inbox/` and type `/inbox`.
+The report answers the **"Your case for today"** list at the bottom of the day's plan. Claude reads the case,
+may push back with questions (the argument), then gives a verdict with a one-line reason in [`ATTENDANCE.md`](ATTENDANCE.md).
 
-| Status | Rule | Counts as |
+| Status | The report shows… | Counts as |
 |---|---|---|
-| **Present** | ≥ 80% of the day's pomodoros done (≥ 4 of 5 on class days, ≥ 6 of 7 on off days), logged by 23:59 | 1 |
-| **Partial** | 40–79% done (2–3 of 5, or 3–5 of 7) | 0.5 |
-| **Absent** | < 40% done, not logged the same day, or a breather | 0 |
-| Assessment days | Present if the scheduled assessment was taken | 1 |
+| **Present** | The mini-goal reached, **or** sustained, honest work on it with evidence (the work turned out harder than planned) | 1 |
+| **Partial** | Real work, but clearly below the agreed goal without a reason that holds up, or the evidence is missing | 0.5 |
+| **Absent** | No report, token effort, or a breather | 0 |
+| Assessment | Present if a quiz, CT or test was taken that day, and it counts toward that day's case | 1 |
 
-- **Block rule:** fewer than **16 of 21** (≈ 75%) in a block → **Block Retake**. Before the next
+What makes a case convincing: the output files themselves; the stopwatch log (sittings and minutes); a closed-book
+recall (what you learned, in your own words); the day's check questions answered **before** looking anything up; and an
+honest line on what slipped. A thin day with honest, sustained effort beats a long day with no evidence.
+If you disagree with a verdict, both views go in a footnote; the verdict stays.
+
+- **Block rule:** below **75%** of a block's counted days (Block 1: 19 of 25; Blocks 2–3: 16 of 21) → **Block Retake**. Before the next
   block starts, you redo the missed days' content and the block's CT/test (taking the rest days and,
   if needed, pushing the calendar back). The original score is replaced by the retake score, capped at 80%.
-- **Programme rule:** below **75% overall (48 of 63 days)** → every course is marked
+- **Programme rule:** below **75% overall (51 of 67 days)** → every course is marked
   **E (Attendance)** and the programme must be retaken from the first block that broke the rule.
-- Rest days and finals week are not counted in the denominator.
+- Rest days, finals week and the overlooked days (2026-12-09 → 12-13) are not counted in the denominator.
 
 ---
 
@@ -406,7 +425,7 @@ Attendance is logged daily in [`ATTENDANCE.md`](ATTENDANCE.md) and committed to 
 | P6 | MAT 135 | Recommended: **Euler vs RK4 ODE solver** in C for exponential, logistic and SIR models |
 
 Full specifications, milestones and rubrics are in [`projects/README.md`](projects/README.md).
-All projects are due **Tue 2027-02-16, 23:59**, the last day of finals.
+All projects are due **Thu 2027-02-25, 23:59**, the last day of finals.
 
 ### 6.1 Bonus rule
 Each project is scored 0–100 against its rubric (correctness, design, documentation, demo/viva).
@@ -433,22 +452,36 @@ Recognitions appear on the transcript in `GRADEBOOK.md`.
 
 ---
 
-## 7. How a day works
+## 7. How a week and a day work
 
-- **Each day in `schedule/block-N.md` lists every pomodoro:** the subject, unit ID, exact task, exact source
-  (book, chapter, PDF pages, or video URL with timestamps) and the output to produce (a file path).
-- **Class day (5 pomodoros):** two subjects in depth (2 pomodoros each) + one C or lab pomodoro. The last
-  5 minutes go to logging attendance and committing.
-- **Off day (7 pomodoros):** a deep problem-set session, an EEE or Tools lab, project or C time, and
-  one **retrieval review** (redo yesterday's mistakes from memory and update the error log).
-- **Carry-over and subject balance (added 2026-12-05, student's rule):** a late start does not delete work. Pomodoros not done roll to the next day, in order, and that day's attendance is counted out of the larger total. If you study fewer subjects in a day than planned (e.g. two courses instead of three), the subjects you skipped get extra time over the next days, so each subject still gets its §2 share by the end of the week. Tell Claude and the plan is re-cut.
-- **Learning method** (evidence-based):
-  - **Retrieval practice:** attempt before reading the solution.
-  - **Spaced review:** each topic resurfaces after 1, 3, 7 and 21 days.
-  - **Interleaving:** subjects alternate daily.
-  - An **error log** per course in `<COURSE>/sessions/error-log.md`.
-- **End-of-day ritual (5 min):** log the day in `ATTENDANCE.md`, then
-  `git add -A && git commit -m "Day NN: <summary>" && git push`.
+**The week is the unit.** `schedule/week-NN.md` lists everything the week covers, by subject: every topic with its
+source (book, section, PDF pages, video) and its output file, plus the graded items (psets, lab tasks, quizzes).
+Ticks show what is done. Finish the list by the due date, at your own pace.
+
+**The day is planned in the morning.** Ask Claude **"what's on today's plate?"** and you get
+`schedule/day-NN.txt` with a PDF beside it:
+1. **Today's mini-goal**: one or two sentences on what you will be able to do by tonight, and why it matters.
+2. **Two subjects** picked from what is left of the week; the subjects that are furthest behind come first. Three if you ask; never more.
+   Subjects: CSE 111 · C (CSE 113 + 114) · CSE 116 · EEE (121 + 122) · MAT 133 · MAT 135.
+3. **For each subject**: the content (what to learn), where (exact source), how (the strategy), and the output file.
+4. **Stretch** (if you want more) and **lighter** (if the day is short): what to add or drop.
+5. **Your case for today**: what to report tonight to earn the attendance (§5).
+
+Then talk it over. Ask *"what will I actually be able to do after this?"*; say **more** or **less**, and the plan is
+re-cut until it feels like a real accomplishment that you can still finish. Claude keeps the week's subject shares (§2) in
+balance over the following days.
+
+**While working:** start a stopwatch (not a timer) and work until your mind starts to wander, often 40–50 min. Then
+take a real break, note the minutes, and go again. There is no set number of sittings.
+
+**Learning method** (evidence-based, unchanged):
+- **Retrieval practice:** attempt before reading the solution. Start each subject with 2–3 minutes of recall of its last session, from memory.
+- **Spaced review:** each topic resurfaces after 1, 3, 7 and 21 days (Claude folds these into the day plans).
+- **Interleaving:** two subjects a day, rotating through the week.
+- An **error log** per course in `<COURSE>/sessions/error-log.md`.
+
+**Evening:** drop the work and the report into `inbox/` and type `/inbox`. Claude files everything, gives tutor
+feedback and the attendance verdict, commits and pushes, then lists what to check in `inbox/REVIEW.md`.
 
 ---
 
@@ -460,9 +493,9 @@ E:\1st_Semester\
   SYLLABUS.md          this document (living, versioned)
   RESOURCES.md         every resource, tagged Primary / Supplement / Reference, by block and week
   PROGRESS.md          topic status, weak spots, next actions
-  ATTENDANCE.md        daily log (the 75% rule)
+  ATTENDANCE.md        daily verdicts on your reports (the 75% rule)
   GRADEBOOK.md         every score, running grades, transcript
-  schedule/            block-1.md, block-2.md, block-3.md, finals.md
+  schedule/            week-NN.md (each week's task list), day-NN.txt + .pdf (each day's plate), block-N.md (content by block)
   assessments/         W01..W09 psets, quizzes, CTs, midterm, finals, with submissions and grading
   projects/            README (specs + rubrics) and one folder per project
   CSE_111 … MAT_135/   per course: README, research/, notes/, practice/, code/, sessions/
@@ -479,3 +512,4 @@ E:\1st_Semester\
 | v1.0 | 2026-12-01 | First issue, after the intake interview |
 | v1.0.1 | 2026-12-04 | Whole calendar moved +2 days (Day 1 = Sat 2026-12-05), because the Block 1 schedule was not ready by the original start date. Structure, weights and rules are unchanged. CSE 116 quiz source clarified. §3 course content filled from the six source maps; §6 recommended projects named |
 | v1.0.2 | 2026-12-05 | §7: carry-over and subject-balance rule (late start on Day 1: P2–P7 moved to Day 2) |
+| v1.1 | 2026-12-14 | **Self-paced redesign (student's request).** Fixed daily pomodoros removed: work is paced by the week, and each day gets a morning plan with a mini-goal in 2 subjects (3 on request, never more). Stopwatch, not timer. Attendance is earned by a daily report that Claude judges (§5). 2026-12-09 → 12-13 overlooked; Day 5 = 2026-12-14; W01 extended to Sun 12-20; calendar +9 days (finals Sun 02-21 → Thu 02-25). Diagnostic pre-test made optional. Weights, content and assessments unchanged |
