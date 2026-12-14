@@ -131,7 +131,8 @@ Root-level: `PROGRESS.md` (overall tracker, clerk-owned).
   `chmod` has no visible effect. No WSL/Ubuntu for now (student's choice).
 - Shell: PowerShell primary; Git Bash available.
 - Folder icons (colour = course, label = role): `python -I tools/folder-icons/make_icons.py` (`--dry --preview x.png` to look
-  first). Re-run after creating course sub-folders such as `notes/`, `practice/` or `Wnn/`. Icons and `desktop.ini` are local only.
+  first). Re-run after creating course sub-folders such as `notes/`, `practice/` or `Wnn/`. The root folder's own icon (transparent "CSE 1st SEMESTER" lettering) comes from
+  `python -I tools/folder-icons/make_root_icon.py [--style 1-4]` (`--preview x.png --all` compares the styles). Icons and `desktop.ini` are local only.
 - Dashboard (`tools/dashboard/`, native WPF, built with `build.ps1`; `bin/` is git-ignored): a morning flyout the first time
   each day the folder is opened (Explorer watcher started at logon by `install.ps1`, plus a SessionStart hook), an evening
   flyout (`Dashboard.exe --detach --evening`, step 7 of the inbox run) and `stats.html` (`--stats`). It only reads ATTENDANCE.md,
