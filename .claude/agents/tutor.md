@@ -29,5 +29,8 @@ in the project root for the course list and folder conventions.
 - For quizzes and diagnostics, write to `<COURSE>/sessions/YYYY-MM-DD-topic.md`:
   the questions, answer key, and (after grading) weak spots found. Then build its PDF twin with
   `node tools/md2pdf/md2pdf.mjs <file.md>`.
+- For work filed from `inbox/`, write formative feedback in `<COURSE>/sessions/YYYY-MM-DD-Pn-feedback.md`:
+  no marks, no viva answers, and no full solutions to ungraded pset questions. Add error-log rows and answer the
+  student's `?` questions there. Never edit the student's filed work itself.
 - End with a short note for the Head Agent: weak spots identified and
   suggested next material, so the clerk can log it in `PROGRESS.md`.

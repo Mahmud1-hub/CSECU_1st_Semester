@@ -10,6 +10,7 @@ MIT/Harvard-style pacing and assessment, over 63 study days in three 21-day bloc
 | I want to… | Open |
 |---|---|
 | See today's plan | [`schedule/`](schedule/) (the current block's file, find today's date) |
+| Hand in work (any rough form) | drop it in [`inbox/`](inbox/), then type `/inbox` |
 | Understand the rules, weights and calendar | [`SYLLABUS.md`](SYLLABUS.md) |
 | Know which book or video to use | [`RESOURCES.md`](RESOURCES.md) |
 | See where I stand | [`PROGRESS.md`](PROGRESS.md) · [`GRADEBOOK.md`](GRADEBOOK.md) · [`ATTENDANCE.md`](ATTENDANCE.md) |
@@ -34,12 +35,11 @@ Each course folder has `README.md`, `research/` (source maps), `notes/`, `practi
 `code/` (CSE) and `sessions/` (tutor logs and the error log).
 
 ## Daily routine
-1. Open the current block's file in `schedule/` and do the day's pomodoros (25 min work + 5 min break).
-2. Log the day in [`ATTENDANCE.md`](ATTENDANCE.md) before 23:59.
-3. Back up:
-   ```bash
-   git add -A && git commit -m "Day NN: <one-line summary>" && git push
-   ```
+1. Open today's `schedule/day-NN.txt` and do the pomodoros (25 min work + 5 min break).
+2. After each pomodoro (or at the end of the day), drop whatever you made, however rough, into [`inbox/`](inbox/)
+   and type **`/inbox`** in Claude Code. Claude files it in the right folder, gets tutor feedback, logs attendance,
+   commits and pushes.
+3. Open `inbox/REVIEW.md`, check the files it lists, and reply "ok".
 
 ## How this is run
 A head agent (Claude) plans and reviews. Four sub-agents do the work: a researcher maps

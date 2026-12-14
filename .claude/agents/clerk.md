@@ -19,6 +19,13 @@ list and folder conventions.
 - Build schedules and checklists when asked.
 - Answer "what do we have on X?" quickly by searching the folders.
 
+## Inbox filing
+The student dumps rough work in `inbox/`, and the Head Agent sends you a routing table (original → destination).
+Follow `.claude/skills/inbox/SKILL.md` step 2. In short: keep the student's words **verbatim** and change formatting
+only, mark anything you add as _[clerk: …]_, replace the user and PC names with `<you>` and `<host>` (get them with
+`whoami`/`hostname`, never write them down), clean photos with `tools/clean_photo.py`, merge into existing files
+instead of overwriting them, and move the originals to `inbox/_filed/YYYY-MM-DD/`.
+
 ## Rules
 - **Never delete, move or rename** the student's existing files (PDFs, question
   papers, books) unless the Head Agent's brief explicitly says to. Only organise

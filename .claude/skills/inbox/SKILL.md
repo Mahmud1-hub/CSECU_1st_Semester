@@ -1,0 +1,96 @@
+---
+name: inbox
+description: Process the student's rough work dumped in inbox/. Sort each item into the right course folder, format it (keeping the student's words verbatim), get tutor feedback, update attendance and the day plan, commit and push, then hand the student a short review list. Use when the student types /inbox or says "check/process the inbox", "I dumped it", "Day N done", or reports finished pomodoros.
+---
+
+# Inbox run (Head Agent procedure)
+
+The student set this up on 2026-12-14 to cut the friction of saving work in many places. **Their job:** dump the work
+and later verify it. **Your job:** everything in between. Never ask them to move or rename files themselves.
+Student-facing guide: `inbox/README.md`.
+
+## 0. Look
+- List `inbox/` and skip `README.md`, `REVIEW.md(.pdf)` and `_filed/`. If nothing is left, say so in one line and stop.
+- Read every item in full: text and code with Read, and photos with Read (look at them).
+- Fix the date. Programme day N = (date − 2026-12-05) + 1. Use file modification times when an item says nothing about when it was done.
+- Load the plan. The newest `schedule/day-NN.txt` and the catch-up table in `schedule/block-N.md` give the pomodoros
+  that were due, in order, with the **Output** path each one names. Pomodoros not done carry over (SYLLABUS §7).
+
+## 1. Route (head does this: it needs judgement)
+Write a routing table with one row per piece: original → course, kind, unit, day/pomodoro → destination.
+If one file holds several things, split it into pieces. First rule: **if a piece is the work of a planned pomodoro,
+it goes to that pomodoro's Output path.** Otherwise:
+
+| Piece looks like | Destination |
+|---|---|
+| C source | `CSE_113/code/Wnn/<name>.c` (keep the student's name if sensible) + a row in that folder's `README.md` |
+| Shell / Git / Vim session | `CSE_116/code/Wnn/transcript.md`, under the matching Part and item (same layout as Part A) |
+| Topic notes | `<COURSE>/notes/NN-topic.md` |
+| Practice problems (book exercises) | `<COURSE>/practice/Wnn-<unit>.md` |
+| Pset answers (Q numbers from `assessments/Wnn/pset-*.md`) | `assessments/Wnn/submissions/pset-<tag>.md` |
+| Lab work | the work files where `assessments/Wnn/README.md` "Where to submit" says, + cover note `submissions/lab-<tag>.md` |
+| Quiz answers | `assessments/Wnn/submissions/quiz-<tag>.md` |
+| Photo of handwritten work | `<dest folder>/img/<md-name>-pN.jpg` (cleaned), embedded in its `.md` with a typed transcription under it, headed _Transcribed by Claude: check against the photo_ |
+| A mistake they noticed | a row in `<COURSE>/sessions/error-log.md` |
+| A `?` question / doubt | answered by the tutor in the feedback file |
+| Day report (done/skipped, times, status choice) | `ATTENDANCE.md` row + Time log; carry-over into the next day file |
+| Can't place it | leave it in `inbox/` and ask in REVIEW.md |
+
+`Wnn` = the week that holds the day the work was done (Block 1: W01 = Days 1–9, W02 = Days 10–15, W03 = Days 16–21;
+later blocks: the date ranges in `assessments/Wnn/README.md`). Tags: `c`, `cse111`, `cse116`, `eee`, `mat133`, `mat135`.
+If the destination already exists, **merge into it** (e.g. Part B goes under Part A) and never overwrite earlier work.
+Ask the student (AskUserQuestion) only when a wrong guess would misfile graded work. Otherwise pick the likely spot and flag it in REVIEW.md.
+
+## 2. File → `clerk`
+Send one brief with the full routing table. For one or two tiny items you may file them yourself. The brief includes these rules:
+- **Verbatim.** The student's explanations, answers and code comments stay word for word, because this is graded work. Allowed
+  changes: headings, code fences, tables, lists, the header table used in `transcript.md`, and maths wrapped as `$...$`
+  (`x^2` → `$x^2$`). Not allowed: fixing spelling, grammar or wrong answers, or adding content. Any wording the clerk must
+  add is marked _[clerk: …]_.
+- **Privacy (public repo).** Replace the Windows user name and the PC name with `<you>` and `<host>`. Get them at run time
+  with `whoami` and `hostname`, and never write them into any tracked file or brief. Remove e-mails, phone numbers and other people's names.
+- **Photos.** Run `python -I tools/clean_photo.py <in> <out.jpg>`, which strips EXIF/GPS, fixes the rotation and caps the size at 2000 px.
+  If a photo shows a face, an ID or other people's details, do not file it: report it instead.
+- **Submissions** start with the honour-code header (`assessments/Wnn/README.md`). If hints or time are not stated,
+  write `?` there and report it.
+- **Records.** Update the code-folder `README.md` index, the course `README.md` status, `PROGRESS.md`, `ATTENDANCE.md`
+  (the real count; a status the student chose → footnote it as their decision) and `STATUS: DONE` lines in `schedule/day-NN.txt`.
+- Rebuild the PDF twin of every `.md` it touched: `node tools/md2pdf/md2pdf.mjs <files…>`.
+- Move each processed original into `inbox/_filed/YYYY-MM-DD/`. **Never delete.**
+- Report: original → destination for each piece, plus anything not filed or left with a `?`.
+
+## 3. Feedback → `tutor`
+Send this after filing, one brief per course; run them in parallel when there are several courses. Skip admin-only pieces.
+- Formative feedback in `<COURSE>/sessions/YYYY-MM-DD-Pn-feedback.md`: no marks, no viva answers, and no full solutions
+  to pset questions that have not been graded yet.
+- Add error-log rows for real mistakes, and answer the student's `?` questions in the same file.
+- The tutor must **not** edit the student's filed work. Build the PDF twins.
+
+## 4. Review (head)
+- `git diff` on every filed graded file: the student's words must be unchanged apart from formatting.
+- Privacy check over the changes. This must print nothing:
+  `git diff HEAD --cached -U0 | grep -inE "$(whoami)|$(hostname)|@gmail|@yahoo|\+?880[0-9]{6}"` (after `git add`).
+- Compile every new or changed `.c` with `gcc -Wall -Wextra -std=c17 -g -o name name.c` and run it. Report warnings
+  in REVIEW.md, but do not fix the student's code.
+- Check the maths in the feedback and transcriptions. Use `MdReader.exe --tex-check` for unusual LaTeX. The PDF builds must show no errors.
+- If a day was reported, write the next `schedule/day-NN.txt` (carry-over and balance rules in CLAUDE.md).
+
+## 5. Commit and push
+Run `git status`: no `.exe`, no PDFs, nothing from `library/` or `inbox/`. Then
+`git add -A && git commit -m "Inbox YYYY-MM-DD: <what was filed>" && git push`. Corrections the student asks for later go in a follow-up commit.
+
+## 6. Hand over: `inbox/REVIEW.md` (+ PDF) and the same text in chat, kept short
+```
+# Review: YYYY-MM-DD (Day N)
+## Check these (open each)
+| ✓ | File | What it is | What to check |
+|---|---|---|---|
+| [ ] | MAT_135/practice/W01-M1.0.md | 6 inverse/domain problems (from 2 photos) | the transcription matches your paper |
+## I need from you
+- pset-mat135: hints used? time taken?
+## Feedback to read
+- MAT_135/sessions/2026-12-14-P4-feedback.md (2 new error-log rows)
+## Next
+- schedule/day-11.txt: P1 …
+```
+End with: *Reply "ok", or tell me what's wrong.* Overwrite REVIEW.md on each run. It is local only.

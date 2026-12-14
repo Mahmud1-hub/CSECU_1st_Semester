@@ -75,7 +75,11 @@ All agents run on the latest Opus; effort is set in each agent file's frontmatte
 - **Day plans:** `schedule/block-N.md` is the block's master table. `schedule/day-NN.txt` is the plain-text, step-by-step
   plan for one day (Source / Do / Output / Manner per pomodoro, then a close-the-day step). Write the next day's file when
   a day is reported.
-- **Reporting a pomodoro:** the student writes rough results and notes (e.g. `CSE_116/code/Wnn/transcript.md`).
+- **Inbox (student's standing instruction, 2026-12-14):** the student dumps rough work of any kind into `inbox/`
+  (git-ignored, local) and types `/inbox`. The head agent then runs `.claude/skills/inbox/SKILL.md`: route, then
+  `clerk` files, then `tutor` gives feedback, then the head reviews and commits, then a short `inbox/REVIEW.md` lists what the
+  student should open and check. Never ask the student to move or name files; that friction is what the inbox removes.
+- **Reporting a pomodoro:** the student writes rough results and notes (via `inbox/`, or directly in files such as `CSE_116/code/Wnn/transcript.md`).
   `clerk` formats them, keeping the student's explanations word for word, because it is graded work. It also replaces the
   Windows user name and PC name with `<you>` and `<host>`, since the repo is public. `tutor` writes formative feedback
   (no marks, no viva answers) to `<COURSE>/sessions/YYYY-MM-DD-Pn-feedback.md` and adds error-log rows. Then the head agent
@@ -112,6 +116,7 @@ Root-level: `PROGRESS.md` (overall tracker, clerk-owned).
   (use `--help` or man7.org), `make` (use `mingw32-make`), `zip` (use Windows `tar.exe -a`), `tree`, `top`, `wget`;
   `chmod` has no visible effect. No WSL/Ubuntu for now (student's choice).
 - Shell: PowerShell primary; Git Bash available.
+- Phone photos for the repo: `python -I tools/clean_photo.py <in> <out.jpg>` (strips EXIF/GPS, fixes rotation, max 2000 px).
 - Output tools: Node.js, `ffmpeg`, Python (numpy, Pillow). PDF = HTML printed by the approved Edge in
   headless mode (`--print-to-pdf`). No LaTeX, pandoc or matplotlib.
 - Working files (psets, logs, the student's own notes) are Markdown with LaTeX maths (`$...$`).
