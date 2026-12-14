@@ -76,11 +76,17 @@ All agents run on the latest Opus; effort is set in each agent file's frontmatte
   Work is paced by the **week**: `schedule/week-NN.md` lists every topic, source, output and graded item, with ticks.
   `schedule/block-N.md` is only the content list it was cut from.
 - **Morning: "what's on today's plate?"** Write `schedule/day-NN.txt` (Markdown-flavoured plain text) and build its PDF
-  with `node tools/md2pdf/md2pdf.mjs schedule/day-NN.txt`. Follow the layout of `schedule/day-05.txt`: a **mini-goal**
-  (what they can do by tonight and what they can do with it), **2 subjects** (3 only when they ask, never more;
-  subjects = CSE 111 · C (113+114) · CSE 116 · EEE (121+122) · MAT 133 · MAT 135), and for each subject a core (content,
-  exact source, how/strategy) with a stretch and a lighter option. At the bottom goes **"Your case for today"**: the files,
-  the stopwatch log, a closed-book recall, 3–6 check questions and an honest line. Pick the subjects that are furthest behind their weekly
+  with `node tools/md2pdf/md2pdf.mjs schedule/day-NN.txt`. **Use the exact layout of `schedule/day-05.txt`** (student's
+  standing instruction 2026-12-14: well sorted, so it is obvious what to do), with the same numbered sections in the same order:
+  title `# Day N · Weekday D Month YYYY`, then a line `**Week N**, due … · **Today: X, then Y** · stopwatch` →
+  **1 Today at a glance** (table: one column per subject; rows Topic / By tonight you can… / Graded work it closes /
+  Main source / Rough size) → **2 Why today matters** → **3 Before you start** (`- [ ]` git pull, stopwatch, recall prompts) →
+  **4 Part A** and **5 Part B** (Part C only on a 3-subject day): ordered `- [ ] **A1 · …**` steps, each with Read / Do /
+  How / Check / Drop in inbox sub-bullets → **6 More or less?** (table: one row for more, one for short) → **7 Tonight: your case
+  for today** (`- [ ]` the work, the stopwatch log, a closed-book recall, 3–6 check questions, an honest line; then what Present
+  means) → **8 Books used today** (keys and paths). Subjects: 2 (3 only when they ask, never more;
+  subjects = CSE 111 · C (113+114) · CSE 116 · EEE (121+122) · MAT 133 · MAT 135). The dashboard reads the `**Today: …**` line and
+  the "By tonight you can" row, so keep both. Check the PDF's layout after building it. Pick the subjects that are furthest behind their weekly
   share (§2), and fold in spaced reviews. Give no session times. Verify the page numbers you cite.
 - **Negotiation:** when they ask "what will I accomplish?", answer concretely. When they say more or less, re-cut the file and its PDF.
   The core must feel like a real accomplishment that is still finishable.

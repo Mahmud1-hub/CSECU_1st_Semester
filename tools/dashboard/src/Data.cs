@@ -311,15 +311,43 @@ namespace Dashboard
             PlanPdf = File.Exists(pdf) ? pdf : Path.Combine(Root, rel);
             var lines = text.Replace("\r", "").Split('\n');
             PlanTitle = lines[0].TrimStart('#', ' ');
-            var parts = PlanTitle.Split('·');
-            PlanSubjects = parts[parts.Length - 1].Trim();
-            bool inGoal = false;
+            // Layout since 2026-12-14: "**Today: C, then MAT 135**" and an "At a glance" table whose
+            // "By tonight you can" row holds one goal per subject column.
+            var today = Regex.Match(text, @"\*\*Today:\s*(.+?)\*\*");
+            if (today.Success) PlanSubjects = today.Groups[1].Value.Trim();
+            string[] head = null;
             foreach (var ln in lines)
             {
-                if (ln.StartsWith("## ")) { inGoal = ln.IndexOf("mini-goal", StringComparison.OrdinalIgnoreCase) >= 0; continue; }
-                if (!inGoal) continue;
-                var m = Regex.Match(ln, @"^\d+\.\s+\*\*(.+?)\*\*");
-                if (m.Success) PlanGoals.Add(m.Groups[1].Value.Replace("*", "").Trim());
+                if (!ln.StartsWith("|")) continue;
+                var cells = Cells(ln);
+                if (head == null && cells.Length > 1 && cells[0] == "" && cells[1].Length > 0) { head = cells; continue; }
+                if (head != null && cells.Length > 1 && cells[0].StartsWith("By tonight", StringComparison.OrdinalIgnoreCase))
+                {
+                    for (int c = 1; c < cells.Length && c < head.Length; c++)
+                    {
+                        string name = head[c];
+                        int dot = name.IndexOf('·'); if (dot >= 0) name = name.Substring(dot + 1);
+                        int par = name.IndexOf('('); if (par > 0) name = name.Substring(0, par);
+                        PlanGoals.Add(name.Trim() + ": " + cells[c].Replace("*", ""));
+                    }
+                    break;
+                }
+            }
+            if (PlanSubjects == null)
+            {   // older layout: subjects after the last "·" of the title, goals as bold numbered items
+                var parts = PlanTitle.Split('·');
+                PlanSubjects = parts[parts.Length - 1].Trim();
+            }
+            if (PlanGoals.Count == 0)
+            {
+                bool inGoal = false;
+                foreach (var ln in lines)
+                {
+                    if (ln.StartsWith("## ")) { inGoal = ln.IndexOf("mini-goal", StringComparison.OrdinalIgnoreCase) >= 0; continue; }
+                    if (!inGoal) continue;
+                    var m = Regex.Match(ln, @"^\d+\.\s+\*\*(.+?)\*\*");
+                    if (m.Success) PlanGoals.Add(m.Groups[1].Value.Replace("*", "").Trim());
+                }
             }
         }
 
