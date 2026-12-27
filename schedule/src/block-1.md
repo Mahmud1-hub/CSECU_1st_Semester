@@ -3,8 +3,8 @@ pdf: no
 ---
 # Block 1: content list (source for the week lists; not printed)
 
-Used by Claude to cut `week-02.md` and `week-03.md`. Sizes are in pom (about 25 min of work), one row = 1 pom. The day
-grouping is only an ordering; the real days are planned each morning. Dates and rules: `SYLLABUS.md` v1.2.
+Used by Claude to make Sets 2 and 3 of a course when the student chooses it. Sizes are in pom (about 25 min of work), one row = 1 pom. The day
+grouping is only an ordering; the real days are planned each morning. Dates and rules: `SYLLABUS.md` v1.3.
 
 ## Source key (all under `library/`; "PDF n" = page n of the PDF file, not the printed number)
 | Key | File |
@@ -29,7 +29,7 @@ C code → `CSE_113/code/Wnn/` · shell transcripts → `CSE_116/code/Wnn/` · l
 
 ---
 
-## Week 1 (Days 1–7)
+## Set 1
 
 ### Day 1 · *Setup day*
 | # | Course | Unit | Task | Source | Output |
@@ -99,7 +99,7 @@ C code → `CSE_113/code/Wnn/` · shell transcripts → `CSE_116/code/Wnn/` · l
 
 ---
 
-## Week 2 (Days 8–14)
+## Set 2
 
 ### Day 8
 | # | Course | Unit | Task | Source | Output |
@@ -168,7 +168,7 @@ C code → `CSE_113/code/Wnn/` · shell transcripts → `CSE_116/code/Wnn/` · l
 
 ---
 
-## Week 3 (Days 15–21)
+## Set 3
 
 ### Day 15
 | # | Course | Unit | Task | Source | Output |

@@ -36,10 +36,10 @@ Do not move or rename library files unless the student asks.
 ## The programme (the student's rebuilt semester)
 The root holds the programme documents, which are tracked in Git and pushed to
 https://github.com/Mahmud1-hub/CSECU_1st_Semester (public):
-`README.md` (home), `SYLLABUS.md` (living syllabus, v1.3; versioned after each 3-week block),
+`README.md` (home), `SYLLABUS.md` (living syllabus, v1.3; versioned after each block and whenever the student changes a rule),
 `RESOURCES.md` (Primary/Supplement/Reference list), `PROGRESS.md`, `ATTENDANCE.md`,
 `GRADEBOOK.md`, `schedule/` (`calendar.pdf`, `week-NN.pdf`, `day-NN.pdf`; sources in `schedule/src/`), `assessments/` (papers as PDF, sources in
-`Wnn/src/`, submissions, grading), `archive/` (the December attempt; reference only, never counted), `projects/` (one project per subject pair), `inbox/` (the student's drop folder, local)
+`Wnn/src/`, submissions, grading; `bank/` = sets not yet taken), `archive/` (the December attempt; reference only, never counted), `projects/` (one project per subject pair), `inbox/` (the student's drop folder, local)
 and `PURPOSE.md` (planned: the student's why, shown on the morning flyout).
 Commit and push after every meaningful change. The repo-local git identity uses the GitHub noreply
 email, so never put the student's real email in the repo.
@@ -153,6 +153,9 @@ Root-level: `PROGRESS.md` (overall tracker, clerk-owned).
   flyout (`Dashboard.exe --detach --evening`, step 7 of the inbox run) and `stats.html` (`--stats`). It only reads ATTENDANCE.md,
   `schedule/src/week-NN.md` (✅/⬜, `duedate:`), SYLLABUS §3, the error logs, GRADEBOOK.md and the day plan, so keep those formats. The focus cell
   should read like `45+40+30 min` or `1h 55m`. Quotes are in `tools/dashboard/quotes.txt`; a `> ` line in `PURPOSE.md` shows as "your why".
+- Programme scripts (standard library only): `tools/progress.py` (state of every course, the Saturday table; reads `sets:` and the ticks in the week lists and the
+  Subjects column of ATTENDANCE.md; `--date YYYY-MM-DD` to try another day; `--hook` is run by the SessionStart hook in `.claude/settings.json`), `tools/day_docx.py`
+  (the day's Word file; `--check` says whether anything has been written in it), `tools/docx2md.py` (Word to Markdown).
 - Phone photos for the repo: `python -I tools/clean_photo.py <in> <out.jpg>` (strips EXIF/GPS, fixes rotation, max 2000 px).
 - Output tools: Node.js, `ffmpeg`, Python (numpy, Pillow). PDF = HTML printed by the approved Edge in
   headless mode (`--print-to-pdf`). No LaTeX, pandoc or matplotlib.

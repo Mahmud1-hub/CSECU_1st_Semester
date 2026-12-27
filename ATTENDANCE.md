@@ -1,6 +1,6 @@
 # Attendance
 
-Rules: [`SYLLABUS.md` §5](SYLLABUS.md#5-attendance-tracked-not-graded-but-enforced) (v1.2). The count starts fresh on
+Rules: [`SYLLABUS.md` §5](SYLLABUS.md#5-attendance-tracked-not-graded-but-enforced) (v1.3). The count starts fresh on
 Mon 2026-12-28. The December record is kept in `archive/attempt-1/ATTENDANCE.md` and does not count here.
 
 Attendance is **report-based**: each evening you report the day (work left in `inbox/`, and a word to Claude that you are done), at the

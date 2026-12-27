@@ -10,8 +10,8 @@ The December attempt is in `archive/attempt-1/`.
 | Item | Status | Note |
 |---|---|---|
 | Syllabus v1.3, calendar | ✅ | `schedule/calendar.pdf` |
-| Week 1 list, Day 1 sheet | ✅ | `schedule/week-01.pdf`, `schedule/day-01.pdf` |
-| Week 1 problem sets and lab sheets | ✅ | `assessments/W01/*.pdf`, set like CU question papers |
+| Week 1: C, MAT 135, MAT 133, CSE 111 (student's choice) | ✅ | `schedule/week-01.pdf`, `schedule/day-01.pdf`. EEE and CSE 116 Set 1 wait in `assessments/bank/` |
+| Week 1 papers: four problem sets, one lab sheet | ✅ | `assessments/W01/*.pdf`, set like CU question papers |
 | Source maps, `RESOURCES.md`, project specs, error logs | ✅ | Unchanged |
 
 ## By course

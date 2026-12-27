@@ -509,8 +509,9 @@ E:\1st_Semester\
   PROGRESS.md          topic status, weak spots, next actions
   ATTENDANCE.md        daily verdicts on your reports (the 75% rule)
   GRADEBOOK.md         every score, running grades, transcript
+  inbox/               where you leave your work; the day's ready Word file waits here (local only)
   schedule/            calendar.pdf, week-NN.pdf (each week's list), day-NN.pdf (each day's sheet); src/ = their Markdown sources
-  assessments/         W01..W09 papers as PDF (sources in Wnn/src/), CTs, midterm, finals, with submissions and grading
+  assessments/         W01..W10 papers as PDF (sources in Wnn/src/), bank/ (sets not yet taken), CTs, midterm, finals, with submissions and grading
   archive/             the December attempt, for reference only
   projects/            README (specs + rubrics) and one folder per project
   CSE_111 … MAT_135/   per course: README, research/, notes/, practice/, code/, sessions/
