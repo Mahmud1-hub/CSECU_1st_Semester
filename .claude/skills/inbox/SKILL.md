@@ -1,17 +1,24 @@
 ---
 name: inbox
-description: Process the student's rough work dumped in inbox/. Sort each item into the right course folder, format it (keeping the student's words verbatim), get tutor feedback, update attendance and the day plan, commit and push, then hand the student a short review list. Use when the student types /inbox or says "check/process the inbox", "I dumped it", "Day N done", or reports their day.
+description: Process the student's rough work dumped in inbox/. Sort each item into the right course folder, format it (keeping the student's words verbatim), get tutor feedback, sign the attendance, update every record, prepare the next day, commit and push, then report in a few lines. Use when the student types /inbox or says in any words that they are finished ("done", "I'm done for today", "Day N done", "check the inbox", "I dumped it", "sign my attendance") or reports their day.
 ---
 
 # Inbox run (Head Agent procedure)
 
-The student set this up on 2026-12-14 to cut the friction of saving work in many places. **Their job:** dump the work
-and later verify it. **Your job:** everything in between. Never ask them to move or rename files themselves.
+The student set this up on 2026-12-14 to cut the friction of saving work in many places. **Their job:** leave the work in
+`inbox/` and say they are done. **Your job:** everything else (student's instruction, 2026-12-27: administrative work for them is almost none).
+- Never ask them to name, move, format, tick, log, or confirm anything, or to type a command. One message from them = the whole run, start to finish.
+- Do not stop the run to ask. Pick the sensible option, finish, and mention it only if it matters. The only questions allowed are the ones in step 4 (attendance).
+- Missing extras (stopwatch time, hints, a header, a file name) are never a reason to mark a day down or send work back. Write "not recorded" and never invent a value.
 Student-facing guide: `inbox/README.md`.
 
 ## 0. Look
-- List `inbox/` and skip `README.md`, `README.pdf`, `REVIEW.md(.pdf)`, `_filed/`, `desktop.ini`, `.folder-icon*.ico`, `*.exe` and Word's lock files (`~$*.docx`;
-  one of these means the document is still open: ask the student to save and close it). If nothing is left, say so in one line and stop.
+- List `inbox/` and skip `README.md`, `README.pdf`, `REVIEW.md(.pdf)`, `_filed/`, `desktop.ini`, `.folder-icon*.ico`, `*.exe` and Word's lock files (`~$*.docx`).
+  If the document is still open in Word, work from a copy of its last saved version and file the copy; the original moves on the next run. Never close their Word.
+  Mention it only if the saved text looks unfinished.
+- `python -I tools/day_docx.py --check inbox/day-NN.docx schedule/src/day-NN.md` says "untouched" when the prepared Word file has nothing written in it:
+  then it is not work, so leave it where it is. If nothing else is there and they reported nothing, say so in one line and stop.
+- The headings in a prepared `day-NN.docx` come from Claude, not the student. Use them to route the pieces.
 - Read every item in full: text and code with Read, and photos with Read (look at them).
 - **Word files (.docx) are the student's normal format.** Convert each one into the scratchpad first:
   `python -I tools/docx2md.py <in.docx> <scratchpad>/<name>.md` (text word for word, equations as LaTeX, pictures in `img/`). Look at every
@@ -38,11 +45,11 @@ it follows that week's routing comment**, and the item gets its ✅ in `week-NN.
 | A mistake they noticed | a row in `<COURSE>/sessions/error-log.md` |
 | A `?` question / doubt | answered by the tutor in the feedback file |
 | Day report (the "Tonight" section, usually inside `day-NN.docx`: stopwatch log, recall, check answers, what slipped) | attendance verdict (step 4); `ATTENDANCE.md` row + Focus log |
-| Can't place it | leave it in `inbox/` and ask in REVIEW.md |
+| Can't place it | `<likeliest COURSE>/practice/` (or leave it in `inbox/` if no course fits) and one line in REVIEW.md |
 
 `Wnn` = the week that holds the day the work was done (7 days each: W01 = Days 1–7, W02 = Days 8–14, … W09 = Days 57–63). Tags: `c`, `cse111`, `cse116`, `eee`, `mat133`, `mat135`.
 If the destination already exists, **merge into it** (e.g. Part B goes under Part A) and never overwrite earlier work.
-Ask the student (AskUserQuestion) only when a wrong guess would misfile graded work. Otherwise pick the likely spot and flag it in REVIEW.md.
+Never stop to ask where something goes: pick the likely spot and flag it in REVIEW.md if you are unsure.
 
 ## 2. File → `clerk`
 Send one brief with the full routing table. For one or two tiny items you may file them yourself. The brief includes these rules:
@@ -54,8 +61,9 @@ Send one brief with the full routing table. For one or two tiny items you may fi
   with `whoami` and `hostname`, and never write them into any tracked file or brief. Remove e-mails, phone numbers and other people's names.
 - **Photos.** Run `python -I tools/clean_photo.py <in> <out.jpg>`, which strips EXIF/GPS, fixes the rotation and caps the size at 2000 px.
   If a photo shows a face, an ID or other people's details, do not file it: report it instead.
-- **Submissions** start with the honour-code header (`assessments/README.md`). If hints or time are not stated,
-  write `?` there and report it.
+- **Submissions**: the clerk writes the header (`assessments/README.md`). Handing in is the honour statement. Hints: what the student wrote, plus hints
+  Claude gave in chat; otherwise "none stated". Time: from their message or file; otherwise "not recorded". Do not chase either.
+- **Pieces of one problem set or lab** may arrive on different days: add each to the same submission file.
 - **Records.** Update the code-folder `README.md` index, the course `README.md` status, `PROGRESS.md`, `ATTENDANCE.md`
   (the real count; a status the student chose → footnote it as their decision) and the ✅ ticks in `schedule/src/week-NN.md`.
 - Rebuild the PDF twin of every `.md` it touched: `node tools/md2pdf/md2pdf.mjs <files…>`.
@@ -78,29 +86,22 @@ Send this after filing, one brief per course; run them in parallel when there ar
   in REVIEW.md, but do not fix the student's code.
 - Check the maths in the feedback and transcriptions. Use `MdReader.exe --tex-check` for unusual LaTeX. The PDF builds must show no errors.
 - **Attendance verdict** (SYLLABUS §5) if a day was reported. Mark the check questions yourself and weigh the files, the stopwatch log and the
-  recall against the mini-goal. If the case is thin, ask the student one or two pointed questions before deciding (they want to argue it).
-  Write the status and a one-line reason. Do **not** write the next day's plan here: that comes when they ask "what's on today's plate?".
+  recall against the mini-goal. If the evidence supports Present, sign it without
+  asking anything. Only when the verdict would be below Present, ask one or two pointed questions first (they want to argue it), and finish all the other steps meanwhile.
+  Write the status and a one-line reason in `ATTENDANCE.md`, with the totals.
+- **Complete problem sets and labs** (every question handed in) are graded in the same run: `grading.md`, `GRADEBOOK.md`, weak spots in `PROGRESS.md`. The student need not say "grade it".
+- **Prepare the next day** so that nothing has to be asked for in the morning: write `schedule/src/day-NN.md` for the next counted day (CLAUDE.md "Daily running"; carry over
+  what is unfinished), build and look at the PDF, then `python -I tools/day_docx.py schedule/src/day-NN.md` to put the ready Word file in `inbox/`. They can still say more or less.
 
 ## 5. Commit and push
 Run `git status`: no `.exe`, no PDFs, nothing from `library/` or `inbox/`. Then
 `git add -A && git commit -m "Inbox YYYY-MM-DD: <what was filed>" && git push`. Corrections the student asks for later go in a follow-up commit.
 
-## 6. Hand over: `inbox/REVIEW.md` (+ PDF) and the same text in chat, kept short
-```
-# Review: YYYY-MM-DD (Day N)
-## Check these (open each)
-| ✓ | File | What it is | What to check |
-|---|---|---|---|
-| [ ] | MAT_135/practice/W01-M1.0.pdf | 6 inverse/domain problems (from 2 photos) | the transcription matches your paper |
-## I need from you
-- pset-mat135: hints used? time taken?
-## Feedback to read
-- MAT_135/sessions/2026-12-28-feedback.pdf (2 new error-log rows)
-## Next
-- Tomorrow: ask "what's on today's plate?" (leftovers stay on the week list)
-```
-Name the PDFs, not the Markdown files, in what the student is asked to open.
-End with: *Reply "ok", or tell me what's wrong.* Overwrite REVIEW.md on each run. It is local only.
+## 6. Hand over (chat, at most about eight lines)
+Say, in this order: the attendance verdict and its reason · one thing done well and the one mistake most worth fixing · anything graded, with its mark ·
+tomorrow's sheet in one line (`schedule/day-NN.pdf`; the Word file is ready). Then stop. No "reply ok", no checklist, no list of files moved.
+- Add a "please look at" line only if something could really be wrong: an unreadable photo, a transcription you doubt, a piece you could not place.
+- `inbox/REVIEW.md` (+ PDF, local only, overwritten each run) keeps the full routing list and the links to the feedback, for whenever they want it. Reading it is optional.
 
 ## 7. Close the day (only when a day was reported and judged)
 Run `tools/dashboard/bin/Dashboard.exe --detach --evening` (build it first with `tools/dashboard/build.ps1` if `bin/` is

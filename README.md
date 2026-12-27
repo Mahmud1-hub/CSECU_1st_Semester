@@ -10,7 +10,7 @@ MIT/Harvard-style pacing and assessment, over 63 counted study days in three blo
 | I want to… | Open |
 |---|---|
 | See today's plan | [`schedule/`](schedule/): `day-NN.pdf`, `week-NN.pdf` and `calendar.pdf` |
-| Hand in work | save the Word file and any code in [`inbox/`](inbox/), then type `/inbox` |
+| Hand in work | leave it in [`inbox/`](inbox/) and tell Claude you are done |
 | Understand the rules, weights and calendar | [`SYLLABUS.md`](SYLLABUS.md) |
 | Know which book or video to use | [`RESOURCES.md`](RESOURCES.md) |
 | See where I stand | [`PROGRESS.md`](PROGRESS.md) · [`GRADEBOOK.md`](GRADEBOOK.md) · [`ATTENDANCE.md`](ATTENDANCE.md) |
@@ -36,12 +36,11 @@ Each course folder has `README.md`, `research/` (source maps), `notes/`, `practi
 `code/` (CSE) and `sessions/` (tutor logs and the error log).
 
 ## Daily routine
-1. **Morning:** ask Claude "what's on today's plate?". You get `schedule/day-NN.pdf`: a goal for the day, 2 subjects,
-   content, sources and strategy. Ask for more or less if it does not fit the day.
-2. **Work** with a stopwatch; take a break when your mind wanders. Log the sittings.
-3. **Evening:** save your Word file (the work and the "Tonight" section of the sheet) and your code in
-   [`inbox/`](inbox/) and type **`/inbox`**. Claude files it and gives the day's attendance verdict.
-4. Open `inbox/REVIEW.md`, check the files it lists, and reply "ok".
+1. **Morning:** open `schedule/day-NN.pdf` (a goal for the day, 2 subjects, content, sources and strategy) and the ready
+   Word file in [`inbox/`](inbox/). Ask for more or less if it does not fit the day.
+2. **Work** with a stopwatch; take a break when your mind wanders.
+3. **Evening:** leave your work in [`inbox/`](inbox/) and tell Claude you are done. Claude files it, signs the attendance,
+   gives feedback, backs up and prepares the next day.
 
 ## How this is run
 A head agent (Claude) plans and reviews. Four sub-agents do the work: a researcher maps

@@ -88,7 +88,7 @@ six-digit decimal integer can be written in binary. Show the reasoning (powers o
 ---
 
 ## Submission
-Write your answers in one Word file named `pset-cse111.docx`. Photographs of handwritten working may be pasted into it. Begin it with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop everything in the `inbox` folder and type `/inbox`.
+Write your answers in Word; the day's file will do. Photographs of handwritten working may be pasted into it. Leave it in the `inbox` folder, under any name, and tell Claude you are done. Handing it in states that the work is your own; mention any hint you used.
 
 ## Reading
 Forouzan 5e: 1.4, 2.2 and 8.3. Franchitti: 1.1 and 2.1. Kernighan: 2.3 and 3.4.

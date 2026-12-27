@@ -95,7 +95,7 @@ with the domain all people. Translate into logical expressions: **[1.5]**
 ---
 
 ## Submission
-Write your answers in one Word file named `pset-mat133.docx`. Photographs of handwritten working may be pasted into it. Begin it with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop everything in the `inbox` folder and type `/inbox`.
+Write your answers in Word; the day's file will do. Photographs of handwritten working may be pasted into it. Leave it in the `inbox` folder, under any name, and tell Claude you are done. Handing it in states that the work is your own; mention any hint you used.
 
 ## Reading
 Rosen 8e: 1.1, 1.3 and 1.4. *Mathematics for Computer Science* (2018): 3.1 to 3.5 for Q5 and Q6.

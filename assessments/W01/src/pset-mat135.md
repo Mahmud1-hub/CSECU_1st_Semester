@@ -85,7 +85,7 @@ quantity does $-10$ represent? **[0.5]**
 ---
 
 ## Submission
-Write your answers in one Word file named `pset-mat135.docx`. Photographs of handwritten working may be pasted into it. Begin it with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop everything in the `inbox` folder and type `/inbox`.
+Write your answers in Word; the day's file will do. Photographs of handwritten working may be pasted into it. Leave it in the `inbox` folder, under any name, and tell Claude you are done. Handing it in states that the work is your own; mention any hint you used.
 
 ## Reading
 Strang and Herman, *Calculus* vol. 1: 1.4 for Q1; 3.8 for Q2; 2.4 and 2.5 for Q3 to Q5. Thomas 13e: 2.3 to 2.5, 3.2 and 3.4 for Q3 to Q7.

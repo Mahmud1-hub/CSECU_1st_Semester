@@ -105,7 +105,7 @@ V12. What does your program print for `1234` and for `-56`? It need not handle t
 ---
 
 ## Submission
-Four programs (`hello.c`, `sizes.c`, `receipt.c`, `digits.c`) and one Word file, `lab-c.docx`, with the five errors, the test runs and answers V1 to V12. Begin the Word file with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop everything in the `inbox` folder and type `/inbox`.
+Four programs (`hello.c`, `sizes.c`, `receipt.c`, `digits.c`) and your Word file, with the five errors, the test runs and answers V1 to V12. Leave it in the `inbox` folder, under any name, and tell Claude you are done. Handing it in states that the work is your own; mention any hint you used.
 
 ## Reading
 King 2e: chapter 2, chapter 3, 4.1 and 4.2, 7.1 to 7.3 and 7.6. Harvard CS50x, Week 1 lecture, for the compile cycle.

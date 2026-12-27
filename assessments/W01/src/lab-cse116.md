@@ -120,7 +120,7 @@ V10. Name one way Git Bash differs from a Linux terminal that you met this week,
 ---
 
 ## Submission
-One Word file, `lab-cse116.docx`, with Parts A to D and answers V1 to V10. Paste terminal output as text, not as a screenshot. Begin it with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop it in the `inbox` folder and type `/inbox`. Your Windows user name is removed before anything is published; never paste a password or token.
+Your Word file, with Parts A to D and answers V1 to V10. Paste terminal output as text, not as a screenshot. Leave it in the `inbox` folder, under any name, and tell Claude you are done. Handing it in states that the work is your own; mention any hint you used. Your Windows user name is removed before anything is published; never paste a password or token.
 
 ## Reading
 Kernighan and Pike 1.2 and 1.3; Barrett chapter 4; *Pro Git* 1.1 to 1.7, 2.1 to 2.3 and 2.5 (git-scm.com/book).

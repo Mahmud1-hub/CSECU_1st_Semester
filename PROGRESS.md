@@ -32,6 +32,6 @@ Unit-level status is filled in once each source map lists the units.
 | 2026-12-08 | CSE 113 | C-1.1 | Preprocessor vs compiler vs linker; declaration vs definition; compile time vs run time; reading `line:column` and notes | c89 experiment + viva V1/V2 drafts; 5-min declaration-vs-definition check before the next C sitting (see `CSE_113/sessions/2026-12-08-P3-feedback.md`) |
 
 ## Next actions
-- [ ] Day 1 (Mon 2026-12-28): `schedule/day-01.pdf`; report through `inbox/` + `/inbox` in the evening
+- [ ] Day 1 (Mon 2026-12-28): `schedule/day-01.pdf`; in the evening leave the work in `inbox/` and tell Claude
 - [ ] Week 1: finish `schedule/week-01.pdf`; everything due **Sun 2027-01-03, 23:59**; quizzes on demand
 - [ ] Topics with thin local coverage. Ask for materials (your format: PDF / HTML+CSS+JS / video) before the topic comes up: base-r complement subtraction, EBCDIC/BCD/Gray code and Leibniz's theorem (Week 2), Tower of Hanoi (Week 3)

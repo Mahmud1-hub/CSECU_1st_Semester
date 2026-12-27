@@ -28,7 +28,7 @@ Inverses are the way into calculus: $\ln x$ is the inverse of $e^x$, and $\sin^{
 ## 3. Before you start
 
 - [ ] Put the phone away and start the stopwatch.
-- [ ] Open one Word file, `day-01.docx`, for everything you write today. Save it in the `inbox` folder.
+- [ ] Open `day-01.docx` in the `inbox` folder. It is ready, with a heading for each step; write everything there.
 - [ ] From memory, in two lines each: what does a compiler do, and what is a function in mathematics?
 
 ## 4. Part A. C
@@ -54,7 +54,7 @@ B1. **Read** Strang, section 1.4 (86–99): one-to-one functions, finding an inv
 
 B2. **Solve** Strang 1.4, Exercises 189, 191, 193, 201, 203 and 213 (100–102). Then check them in the Answer Key at the back of the book (from 783).
 
-B3. **Write** Question 1 of Problem Set 1 (`assessments/W01/pset-mat135.pdf`). Note how long it took and any hint you used.
+B3. **Write** Question 1 of Problem Set 1 (`assessments/W01/pset-mat135.pdf`).
 
 ## 6. More or less
 
@@ -65,9 +65,8 @@ B3. **Write** Question 1 of Problem Set 1 (`assessments/W01/pset-mat135.pdf`). N
 
 ## 7. Tonight
 
-Close the books, and add these to `day-01.docx`.
+Close the books, and finish `day-01.docx`.
 
-- [ ] Your stopwatch log, for example: C 45 + 35, MAT 40 + 25.
 - [ ] Four to six lines from memory on what you learned today.
 - [ ] Answers to the check questions below, written before you look anything up.
 - [ ] One honest line on anything that slipped.
@@ -76,7 +75,7 @@ Close the books, and add these to `day-01.docx`.
 
 **MAT 135.** (i) What is the domain of $\dfrac{\sqrt{4 - x^2}}{x - 1}$? (ii) Find the inverse of $f(x) = \dfrac{2x + 1}{x - 3}$. (iii) Why has $f(x) = x^2$ no inverse on all real numbers, and what is the usual remedy?
 
-Leave `day-01.docx` and `hello.c` in the `inbox` folder, with photographs of any handwritten work pasted into the Word file. Then type `/inbox`. The day counts as **present** if both parts are done, or honestly attempted with the work to show for it.
+Save the file and tell Claude you are done, with your stopwatch times if you have them: *“done, C 80, MAT 65”*. Photographs of handwritten work may be pasted into the Word file or left in `inbox`. Claude does the rest. The day counts as **present** if both parts are done, or honestly attempted with the work to show for it.
 
 ## 8. Books used today
 

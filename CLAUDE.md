@@ -79,27 +79,31 @@ All agents run on the latest Opus; effort is set in each agent file's frontmatte
 - **No pomodoros, no timers.** The student works with a stopwatch and breaks when their mind wanders (often 40–50 min).
   Work is paced by the **week**: `schedule/src/week-NN.md` lists every topic, source and graded item, with ⬜/✅ ticks (an HTML comment
   holds the routing). `schedule/src/block-N.md` is only the content list it is cut from.
-- **Morning: "what's on today's plate?"** Write `schedule/src/day-NN.md` and build it. **Copy the layout of `schedule/src/day-01.md`**:
+- **Almost no administrative work for the student (standing instruction, 2026-12-27).** They leave work in `inbox/` and say they are done, in any words.
+  Claude does the rest without being asked: sort, file, feedback, sign attendance, tick, grade, back up, prepare the next day. Never ask them to name, move,
+  format, log, confirm or type a command, and never add a step for them to a sheet, paper or routine.
+- **The day sheet** is prepared at the end of the inbox run for the next day, with its Word file (`python -I tools/day_docx.py schedule/src/day-NN.md` → `inbox/day-NN.docx`),
+  or on "what's on today's plate?" if it is missing or a day was skipped. Write `schedule/src/day-NN.md` and build it. **Copy the layout of `schedule/src/day-01.md`**:
   front matter (`layout: sheet`, `ticks: yes`, title `Day N`, left = date, right = `Week N`, left2 = `**Today: X, then Y**`), then
   **1 Today at a glance** (table: one column per subject; rows Topic / By tonight you can… / Graded work / Rough size) →
   **2 Why today matters** → **3 Before you start** → **4 Part A**, **5 Part B** (Part C only on a 3-subject day): steps written `A1. **Verb** …`,
-  each one to three short sentences → **6 More or less** → **7 Tonight** (stopwatch log, recall, 3–6 check questions, an honest line; what
+  each one to three short sentences → **6 More or less** → **7 Tonight** (recall, 3–6 check questions, an honest line; what
   Present means) → **8 Books used today**. At most three airy pages: cut words before adding any. Everything written that day goes into one
-  Word file, `day-NN.docx`. Subjects: 2 (3 only when they ask, never more;
+  Word file, `day-NN.docx`, which is made for them. Subjects: 2 (3 only when they ask, never more;
   subjects = CSE 111 · C (113+114) · CSE 116 · EEE (121+122) · MAT 133 · MAT 135). The dashboard reads `title:`, the `**Today: …**` text and
   the "By tonight you can" row, so keep them. Look at the built PDF before handing it over. Pick the subjects that are furthest behind their weekly
   share (§2), and fold in spaced reviews. Give no session times. Verify the page numbers you cite.
 - **Negotiation:** when they ask "what will I accomplish?", answer concretely. When they say more or less, re-cut the file and its PDF.
   The core must feel like a real accomplishment that is still finishable.
 - **Inbox (standing instruction, 2026-12-14; Word since 2026-12-27):** the student writes in **Microsoft Word** and drops the `.docx`, plus code as
-  source files, into `inbox/` (git-ignored, local) and types `/inbox`. `tools/docx2md.py` reads the Word file. The head agent runs `.claude/skills/inbox/SKILL.md`: route, then `clerk` files,
-  then `tutor` gives feedback, then the head reviews, gives the attendance verdict and commits, then a short `inbox/REVIEW.md` lists what to check.
+  source files, into `inbox/` (git-ignored, local) and says they are done (or types `/inbox`). `tools/docx2md.py` reads the Word file. The head agent runs `.claude/skills/inbox/SKILL.md`: route, then `clerk` files,
+  then `tutor` gives feedback, then the head reviews, signs the attendance, commits and prepares the next day, then reports in a few lines of chat.
   Never ask the student to move or name files. `clerk` keeps the student's explanations word for word (graded work)
   and replaces the Windows user and PC names with `<you>` and `<host>` (public repo). `tutor` writes formative feedback (no marks,
   no viva answers) to `<COURSE>/sessions/YYYY-MM-DD-feedback.md` and adds error-log rows.
 - **Attendance = a verdict on the report (SYLLABUS §5).** Present: the mini-goal was reached, or there was sustained, honest effort on it with
   evidence. Partial: real work clearly below the goal without a reason that holds, or missing evidence. Absent: no report, token effort,
-  or a breather. Check the check-question answers yourself. If the case is thin, ask a follow-up question or two (the student wants
+  or a breather. Check the check-question answers yourself. Only if the verdict would be below Present, ask a follow-up question or two (the student wants
   to argue it), then write the status and a one-line reason in `ATTENDANCE.md`; the stopwatch sittings go in its Focus log.
   A disagreement goes in a footnote with both views, and the verdict stands. One Day per calendar day; rest days and the
   Eid holiday (2027-03-05 → 03-13) are not counted.

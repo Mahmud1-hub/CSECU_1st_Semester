@@ -74,7 +74,7 @@ $0.0068\ \text{W}$, $15\,000\ \text{V}$. **[0.5]**
 ---
 
 ## Submission
-Write your answers in one Word file named `pset-eee.docx`. Photographs of handwritten working may be pasted into it. Begin it with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop everything in the `inbox` folder and type `/inbox`.
+Write your answers in Word; the day's file will do. Photographs of handwritten working may be pasted into it. Leave it in the `inbox` folder, under any name, and tell Claude you are done. Handing it in states that the work is your own; mention any hint you used.
 
 ## Reading
 Floyd 10e: 2-2 to 2-6, 3-1 to 3-4, chapter 4, and 5-1 to 5-6. Boylestad 14e: 4.2 to 4.5 and 5.6 for exam-style figures.

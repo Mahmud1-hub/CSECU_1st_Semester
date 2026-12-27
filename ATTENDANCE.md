@@ -3,7 +3,7 @@
 Rules: [`SYLLABUS.md` §5](SYLLABUS.md#5-attendance-tracked-not-graded-but-enforced) (v1.2). The count starts fresh on
 Mon 2026-12-28. The December record is kept in `archive/attempt-1/ATTENDANCE.md` and does not count here.
 
-Attendance is **report-based**: each evening you report the day (Word file and code in `inbox/`, then `/inbox`), at the
+Attendance is **report-based**: each evening you report the day (work left in `inbox/`, and a word to Claude that you are done), at the
 latest before asking for the next day's plan. Claude judges it:
 - **Present (1)**: the day's goal reached, or sustained honest effort on it, with evidence.
 - **Partial (0.5)**: real work, but clearly below the agreed goal without a reason that holds, or evidence missing.

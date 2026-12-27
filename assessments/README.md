@@ -31,12 +31,8 @@ The whole programme is in `schedule/calendar.pdf`.
 ## How to take a timed paper
 1. When you are ready (within the week), say **"release Week N quiz"** (or "release CT 1 MAT 135", etc.). The paper is written then.
 2. Time it with your stopwatch. Closed book, no calculator unless the paper says so.
-3. Save the Word file (or photos of handwritten work) in `inbox/`, type `/inbox`, then say **"grade it"**.
+3. Leave the Word file (or photos of handwritten work) in `inbox/` and tell Claude you are done. It is graded in the same run.
 4. Grading goes in `grading.md` and `GRADEBOOK.md`; weak spots go in `PROGRESS.md`.
 
-## Submission header (paste at the top of every submission)
-```
-I worked on this myself, within the stated rules.
-Hints used: none | Q3 (asked for a hint on …)
-Time taken: …
-```
+## Submission header (Claude writes it)
+Handing work in states: *I worked on this myself, within the stated rules.* Claude records the hints and the time when they are known.

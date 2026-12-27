@@ -370,7 +370,8 @@ Rules:
 
 ### 4.6 How assessments run
 - **Papers** (psets, lab sheets, quizzes, tests, finals) are PDFs set like a CU question paper.
-- **Answers** are written in Word (`pset-mat135.docx`, …) and code is submitted as `.c` files, all through `inbox/`.
+- **Answers** are written in Word (the day's file will do) and code is submitted as `.c` files, all left in `inbox/` under any name. Claude sorts
+  them, and grades a problem set or lab as soon as every question is in.
 - **Problem sets** are released at the start of each programme week in `assessments/Wnn/` and are due on
   the week's last day at 23:59. Solutions are released only after you submit.
 - **Quizzes, CTs, the Midterm and Finals** are released **on demand**. Ask for a subject's quiz once you have finished
@@ -379,16 +380,16 @@ Rules:
   Claude grades with written feedback and writes your weak spots into `PROGRESS.md`.
 - **Lab tasks** are submitted as code, or as a simulator report in Word, together with the self-viva answers in Word.
 - **Late work**: up to 24 h late costs 20%. After that it gets 0, unless a declared breather moved the deadline.
-- **Honour code**: every submission starts with *"I worked on this myself, within the stated rules."*
+- **Honour code**: handing work in states *"I worked on this myself, within the stated rules."* There is nothing to write each time.
   On psets, using books and notes is allowed; copying a worked solution is not. Asking Claude for a hint is allowed but
-  is noted in the submission ("hint used on Q3"). Hints are never penalised; hiding them breaks the code.
+  is noted: Claude records the hints it gave, and you mention any from elsewhere ("hint used on Q3"). Hints are never penalised; hiding them breaks the code.
 
 ---
 
 ## 5. Attendance (tracked, not graded, but enforced)
 
 **Attendance is earned by a report, not by a clock** (student's rule). Each evening, or before you ask for the
-next day's plate at the latest, you report the day: drop your work and your report into `inbox/` and type `/inbox`.
+next day's plate at the latest, you report the day: leave your work in `inbox/` and tell Claude you are done. Claude signs the attendance.
 The report answers the **"Tonight"** section of the day's sheet. Claude reads the case,
 may push back with questions (the argument), then gives a verdict with a one-line reason in [`ATTENDANCE.md`](ATTENDANCE.md).
 
@@ -399,7 +400,7 @@ may push back with questions (the argument), then gives a verdict with a one-lin
 | **Absent** | No report, token effort, or a breather | 0 |
 | Assessment | Present if a quiz, CT or test was taken that day, and it counts toward that day's case | 1 |
 
-What makes a case convincing: the output files themselves; the stopwatch log (sittings and minutes); a closed-book
+What makes a case convincing: the output files themselves; your stopwatch times, if you mention them; a closed-book
 recall (what you learned, in your own words); the day's check questions answered **before** looking anything up; and an
 honest line on what slipped. A thin day with honest, sustained effort beats a long day with no evidence.
 If you disagree with a verdict, both views go in a footnote; the verdict stays.
@@ -458,8 +459,8 @@ Recognitions appear on the transcript in `GRADEBOOK.md`.
 source (book, section, PDF pages, video), plus the graded items (psets, lab tasks, quizzes).
 Ticks show what is done. Finish the list by the due date, at your own pace.
 
-**The day is planned in the morning.** Ask Claude **"what's on today's plate?"** and you get
-a one-day sheet, `schedule/day-NN.pdf`:
+**The day's sheet is ready before you start.** Claude prepares it, with a ready Word file in `inbox/`, when it closes the day before
+(or whenever you ask **"what's on today's plate?"**). It is a one-day sheet, `schedule/day-NN.pdf`:
 1. **Today's mini-goal**: one or two sentences on what you will be able to do by tonight, and why it matters.
 2. **Two subjects** picked from what is left of the week; the subjects that are furthest behind come first. Three if you ask; never more.
    Subjects: CSE 111 · C (CSE 113 + 114) · CSE 116 · EEE (121 + 122) · MAT 133 · MAT 135.
@@ -480,8 +481,8 @@ take a real break, note the minutes, and go again. There is no set number of sit
 - **Interleaving:** two subjects a day, rotating through the week.
 - An **error log** per course in `<COURSE>/sessions/error-log.md`.
 
-**Evening:** drop the Word file and the code into `inbox/` and type `/inbox`. Claude files everything, gives tutor
-feedback and the attendance verdict, commits and pushes, then lists what to check in `inbox/REVIEW.md`.
+**Evening:** leave the work in `inbox/` and tell Claude you are done. Claude files everything, gives tutor feedback, signs the
+attendance, updates the records, backs up and prepares the next day. You have no paperwork.
 
 ---
 
@@ -514,4 +515,4 @@ E:\1st_Semester\
 | v1.0.1 | 2026-12-04 | Whole calendar moved +2 days (Day 1 = Sat 2026-12-05), because the Block 1 schedule was not ready by the original start date. Structure, weights and rules are unchanged. CSE 116 quiz source clarified. §3 course content filled from the six source maps; §6 recommended projects named |
 | v1.0.2 | 2026-12-05 | §7: carry-over and subject-balance rule (late start on Day 1: P2–P7 moved to Day 2) |
 | v1.1 | 2026-12-14 | **Self-paced redesign (student's request).** Fixed daily pomodoros removed: work is paced by the week, and each day gets a morning plan with a mini-goal in 2 subjects (3 on request, never more). Stopwatch, not timer. Attendance is earned by a daily report that Claude judges (§5). 2026-12-09 → 12-13 overlooked; Day 5 = 2026-12-14; W01 extended to Sun 12-20; calendar +9 days (finals Sun 02-21 → Thu 02-25). Diagnostic pre-test made optional. Weights, content and assessments unchanged |
-| v1.2 | 2026-12-27 | **Fresh start (student's request).** Day 1 = Mon 2026-12-28, Week 1 from the beginning; three even blocks of 21 days (63 in all, 48 needed); finals after Eid al-Fitr (Sun 03-14 → Thu 03-18). Daily sheets, week lists, problem sets and lab sheets are PDFs in the style of CU question papers (sources in `src/` folders). Written work is submitted in Word (.docx), code as source files, all through `inbox/`. Content, weights and questions unchanged |
+| v1.2 | 2026-12-27 | **Fresh start (student's request).** Day 1 = Mon 2026-12-28, Week 1 from the beginning; three even blocks of 21 days (63 in all, 48 needed); finals after Eid al-Fitr (Sun 03-14 → Thu 03-18). Daily sheets, week lists, problem sets and lab sheets are PDFs in the style of CU question papers (sources in `src/` folders). Written work is submitted in Word (.docx), code as source files, all through `inbox/`. Content, weights and questions unchanged. All paperwork moved to Claude: you leave the work in `inbox/` and say you are done |

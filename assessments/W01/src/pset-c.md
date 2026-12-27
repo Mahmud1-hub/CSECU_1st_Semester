@@ -141,7 +141,7 @@ instead?
 ---
 
 ## Submission
-Write your answers in one Word file named `pset-c.docx`, and put `change.c` and `idcode.c` beside it. Begin it with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop everything in the `inbox` folder and type `/inbox`.
+Write your answers in Word; the day's file will do, and put `change.c` and `idcode.c` beside it. Leave it in the `inbox` folder, under any name, and tell Claude you are done. Handing it in states that the work is your own; mention any hint you used.
 All outputs are for this PC: 64-bit Windows, where `int` is 4 bytes and `double` is 8. Compile with `gcc -Wall -Wextra -std=c17 -o name name.c`; warnings lose marks.
 
 ## Reading

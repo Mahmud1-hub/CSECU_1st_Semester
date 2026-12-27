@@ -104,7 +104,7 @@ V8. Where will you meet the $I$–$V$ characteristic again? Think of diodes, tra
 ---
 
 ## Submission
-One Word file, `lab-eee.docx`, with the eight sections, the two screenshots and the graph pasted in. Begin it with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop it in the `inbox` folder and type `/inbox`.
+Your Word file, with the eight sections, the two screenshots and the graph pasted in. Leave it in the `inbox` folder, under any name, and tell Claude you are done. Handing it in states that the work is your own; mention any hint you used.
 
 ## Reading
 Floyd 10e: 2-7 (circuit measurements), 3-1 to 3-4, and 4-3 (power ratings). Boylestad 14e: 4.2 to 4.5.
