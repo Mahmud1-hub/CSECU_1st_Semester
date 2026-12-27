@@ -1,35 +1,12 @@
-# W01 Problem Set: CSE 111 Introduction to Computer Science
-
-| | |
-|---|---|
-| Programme week | W01 (Days 1–11) |
-| Released | Day 1, Sat 2026-12-05 |
-| **Due** | **Sun 2026-12-20, 23:59** (re-dated 2026-12-14, syllabus v1.1) |
-| Units | I-1.1 central ideas · I-1.2 device classes and generations · I-1.3 computational thinking, flowchart, pseudocode · I-1.4 number systems and conversions |
-| Marks | 20 (counts toward the CSE 111 problem-set component, 25% of the course) |
-| Expected time | about 60–75 minutes |
-
-**When to work on it:** see `schedule/week-01.md` (you pace the days within the week); finish by the due date.
-
-## Rules
-- **Open book, open notes.** You may use your notes, the books in `library/` and a calculator for checking.
-- **Own work.** Do not copy a worked solution (solutions manual, website, AI-generated answer) for these questions.
-- **Hints:** asking Claude for a hint is allowed and never penalised, but it must be written in the header.
-- **Show your working.** As in CU finals, method earns marks. A bare answer to a conversion gets at most half marks.
-- **Late work:** up to 24 h late costs 20%; after that the score is 0 (unless a declared breather moved the deadline).
-- **Submit** typed answers as `assessments/W01/submissions/pset-cse111.md`, or photos named `pset-cse111-p1.jpg`, `pset-cse111-p2.jpg`, …
-
-Paste this at the top of your submission:
-```
-I worked on this myself, within the stated rules.
-Hints used: none | Q3 (asked for a hint on …)
-Time taken: …
-```
-
-**Basis tags.** Every question says where it comes from. `[CU 2025 Final Q2(c)(i), original]` means the University of
-Chittagong question is used unchanged; `adapted` means the numbers or the scenario were changed but the method and level
-were kept. Mix in this set: CU style 12 marks (60%), top-university style 5 marks (25%), textbook 3 marks (15%).
-
+---
+layout: paper
+top: First Semester B.Sc. Engineering, Rebuild Programme
+title: CSE 111 (Introduction to Computer Science)
+left: Problem Set 1
+right: Marks: 20
+left2: Due: Sunday, 3 January 2027
+right2: Time: about 75 minutes
+instructions: Answer all seven questions. Open book. Show every step of a conversion: as in the semester final, the method earns the marks. Figures in the right-hand margin indicate full marks.
 ---
 
 ## Q1. Data, code and information (2 marks) `[CU 2026 Final Q1(a) and CU 2025 Final Q1(a), adapted]`
@@ -81,7 +58,7 @@ Show every step (repeated division or multiplication, grouping of bits, or expan
 (iii) $(243)_7 = (\ ?\ )_4 = (\ ?\ )_2$ **[1]** `[CU 2026 Final Q4(b)(ii), adapted]`
 
 ## Q6. Bits, counting and estimating (5 marks) `[Princeton COS 109 text: Kernighan, *Understanding the Digital World* §2.3, adapted]`
-Kernighan's §2.3 (library: `CSE_111_Intro_CS/Kernighan …`, PDF pages 48–54) is the source for this question's ideas.
+Kernighan's section 2.3 (PDF pages 48–54) is the source for this question's ideas.
 
 (a) Kernighan asks how high you can count on your fingers if each finger is one binary digit. Suppose you keep both
 thumbs folded and use only the other **8 fingers**. What is the range of values you can show? Which fingers are raised
@@ -110,9 +87,11 @@ six-digit decimal integer can be written in binary. Show the reasoning (powers o
 
 ---
 
-### Further reading
-- Fz ch. 2 §2.2 (PDF 38–54): positional systems and every conversion used above; problems PDF 58–62.
-- Fr §1.1 (PDF 20–29) for Q1; Fz §1.4 (PDF 29–31) and K §3.4 (PDF 65–67) for Q2; Fr §2.1 (PDF 50–62) and
-  Fz §8.3 (PDF 236–240) for Q3.
-- Where this is used later: number bases return in C (`%o`, `%x`, bitwise operators in Block 3), in MAT 133 (bit
-  strings) and in every computer architecture and networking course (addresses, masks, colour and file formats).
+## Submission
+Write your answers in one Word file named `pset-cse111.docx`. Photographs of handwritten working may be pasted into it. Begin it with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop everything in the `inbox` folder and type `/inbox`.
+
+## Reading
+Forouzan 5e: 1.4, 2.2 and 8.3. Franchitti: 1.1 and 2.1. Kernighan: 2.3 and 3.4.
+
+## Where this leads
+Number bases return in C (bitwise operators), in MAT 133 (bit strings), and in computer architecture and networking.

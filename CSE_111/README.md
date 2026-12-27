@@ -3,7 +3,7 @@
 Theory, 3 credits. Learning budget ~25 × 25 min of study (Block 1 = 8, Block 2 = 9, Block 3 = 8).
 Source map: [`research/source-map.md`](research/source-map.md). Resources: [`../RESOURCES.md`](../RESOURCES.md).
 
-**Status: Block 1 starts Sat 2026-12-05.**
+**Status: Block 1 starts Mon 2026-12-28.**
 
 ## Course learning outcomes (OBE outline)
 1. Foundational principles: abstraction, modularity, algorithms, data representation.

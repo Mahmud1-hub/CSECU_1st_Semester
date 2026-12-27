@@ -3,7 +3,7 @@
 Theory, 3 credits. Learning budget ~50 × 25 min of study (17 / 17 / 16).
 Source map: [`research/source-map.md`](research/source-map.md). Resources: [`../RESOURCES.md`](../RESOURCES.md).
 
-**Status: Block 1 starts Sat 2026-12-05.**
+**Status: Block 1 starts Mon 2026-12-28.**
 
 ## Course learning outcomes (OBE outline)
 1. Foundational real analysis, limits, continuity and differentiability.

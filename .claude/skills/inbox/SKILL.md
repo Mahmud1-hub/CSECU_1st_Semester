@@ -10,17 +10,20 @@ and later verify it. **Your job:** everything in between. Never ask them to move
 Student-facing guide: `inbox/README.md`.
 
 ## 0. Look
-- List `inbox/` and skip `README.md`, `REVIEW.md(.pdf)`, `_filed/`, `desktop.ini` and `.folder-icon.ico` (the folder's icon). If nothing is left, say so in one line and stop.
+- List `inbox/` and skip `README.md`, `README.pdf`, `REVIEW.md(.pdf)`, `_filed/`, `desktop.ini`, `.folder-icon*.ico`, `*.exe` and Word's lock files (`~$*.docx`;
+  one of these means the document is still open: ask the student to save and close it). If nothing is left, say so in one line and stop.
 - Read every item in full: text and code with Read, and photos with Read (look at them).
-- Fix the date. Day numbers (SYLLABUS v1.1 §1.1): Days 1–4 = 2026-12-05 → 12-08; 12-09 → 12-13 overlooked; from Day 5 = 2026-12-14,
-  one Day per calendar day (rest days not counted). Use file modification times when an item says nothing about when it was done.
-- Load the plan. The day's `schedule/day-NN.txt` (mini-goal, core/stretch items, "Your case for today") and the
-  current `schedule/week-NN.md` (every item with its **Output** path) say what was due and where it goes.
+- **Word files (.docx) are the student's normal format.** Convert each one into the scratchpad first:
+  `python -I tools/docx2md.py <in.docx> <scratchpad>/<name>.md` (text word for word, equations as LaTeX, pictures in `img/`). Look at every
+  picture. If it reports parts not converted, or `[?]` appears, open those places in the .docx XML and flag them in REVIEW.md.
+- Fix the date. Day numbers are in `ATTENDANCE.md` (Day 1 = Mon 2026-12-28; rest days and the Eid holiday are not counted). Use file modification times when an item says nothing about when it was done.
+- Load the plan. The day's `schedule/src/day-NN.md` (goal, steps, "Tonight") and the current `schedule/src/week-NN.md` (every item; its HTML
+  comment gives the routing) say what was due and where it goes.
 
 ## 1. Route (head does this: it needs judgement)
 Write a routing table with one row per piece: original → course, kind, unit, week item → destination.
 If one file holds several things, split it into pieces. First rule: **if a piece is the work of a week-list item,
-it goes to that item's Output path**, and the item gets its ✅ in `week-NN.md`. Otherwise:
+it follows that week's routing comment**, and the item gets its ✅ in `week-NN.md`. In general:
 
 | Piece looks like | Destination |
 |---|---|
@@ -28,17 +31,16 @@ it goes to that item's Output path**, and the item gets its ✅ in `week-NN.md`.
 | Shell / Git / Vim session | `CSE_116/code/Wnn/transcript.md`, under the matching Part and item (same layout as Part A) |
 | Topic notes | `<COURSE>/notes/NN-topic.md` |
 | Practice problems (book exercises) | `<COURSE>/practice/Wnn-<unit>.md` |
-| Pset answers (Q numbers from `assessments/Wnn/pset-*.md`) | `assessments/Wnn/submissions/pset-<tag>.md` |
-| Lab work | the work files where `assessments/Wnn/README.md` "Where to submit" says, + cover note `submissions/lab-<tag>.md` |
+| Pset answers (Q numbers from `assessments/Wnn/src/pset-*.md`) | `assessments/Wnn/submissions/pset-<tag>.md`, with the original `.docx` copied beside it (local only) |
+| Lab work | where `assessments/Wnn/src/README.md` ("Filed to") says, + `submissions/lab-<tag>.md` and its `.docx` |
 | Quiz answers | `assessments/Wnn/submissions/quiz-<tag>.md` |
 | Photo of handwritten work | `<dest folder>/img/<md-name>-pN.jpg` (cleaned), embedded in its `.md` with a typed transcription under it, headed _Transcribed by Claude: check against the photo_ |
 | A mistake they noticed | a row in `<COURSE>/sessions/error-log.md` |
 | A `?` question / doubt | answered by the tutor in the feedback file |
-| Day report ("Your case for today": stopwatch log, recall, check answers, what slipped) | attendance verdict (step 4); `ATTENDANCE.md` row + Focus log |
+| Day report (the "Tonight" section, usually inside `day-NN.docx`: stopwatch log, recall, check answers, what slipped) | attendance verdict (step 4); `ATTENDANCE.md` row + Focus log |
 | Can't place it | leave it in `inbox/` and ask in REVIEW.md |
 
-`Wnn` = the week that holds the day the work was done (Block 1: W01 = Days 1–9, W02 = Days 10–15, W03 = Days 16–21;
-later blocks: the date ranges in `assessments/Wnn/README.md`). Tags: `c`, `cse111`, `cse116`, `eee`, `mat133`, `mat135`.
+`Wnn` = the week that holds the day the work was done (7 days each: W01 = Days 1–7, W02 = Days 8–14, … W09 = Days 57–63). Tags: `c`, `cse111`, `cse116`, `eee`, `mat133`, `mat135`.
 If the destination already exists, **merge into it** (e.g. Part B goes under Part A) and never overwrite earlier work.
 Ask the student (AskUserQuestion) only when a wrong guess would misfile graded work. Otherwise pick the likely spot and flag it in REVIEW.md.
 
@@ -52,10 +54,10 @@ Send one brief with the full routing table. For one or two tiny items you may fi
   with `whoami` and `hostname`, and never write them into any tracked file or brief. Remove e-mails, phone numbers and other people's names.
 - **Photos.** Run `python -I tools/clean_photo.py <in> <out.jpg>`, which strips EXIF/GPS, fixes the rotation and caps the size at 2000 px.
   If a photo shows a face, an ID or other people's details, do not file it: report it instead.
-- **Submissions** start with the honour-code header (`assessments/Wnn/README.md`). If hints or time are not stated,
+- **Submissions** start with the honour-code header (`assessments/README.md`). If hints or time are not stated,
   write `?` there and report it.
 - **Records.** Update the code-folder `README.md` index, the course `README.md` status, `PROGRESS.md`, `ATTENDANCE.md`
-  (the real count; a status the student chose → footnote it as their decision) and the ✅ ticks in `schedule/week-NN.md`.
+  (the real count; a status the student chose → footnote it as their decision) and the ✅ ticks in `schedule/src/week-NN.md`.
 - Rebuild the PDF twin of every `.md` it touched: `node tools/md2pdf/md2pdf.mjs <files…>`.
 - Move each processed original into `inbox/_filed/YYYY-MM-DD/`. **Never delete.** If it made a new folder, run
   `python -I tools/folder-icons/make_icons.py` so that folder gets its icon.
@@ -89,14 +91,15 @@ Run `git status`: no `.exe`, no PDFs, nothing from `library/` or `inbox/`. Then
 ## Check these (open each)
 | ✓ | File | What it is | What to check |
 |---|---|---|---|
-| [ ] | MAT_135/practice/W01-M1.0.md | 6 inverse/domain problems (from 2 photos) | the transcription matches your paper |
+| [ ] | MAT_135/practice/W01-M1.0.pdf | 6 inverse/domain problems (from 2 photos) | the transcription matches your paper |
 ## I need from you
 - pset-mat135: hints used? time taken?
 ## Feedback to read
-- MAT_135/sessions/2026-12-14-feedback.md (2 new error-log rows)
+- MAT_135/sessions/2026-12-28-feedback.pdf (2 new error-log rows)
 ## Next
-- Tomorrow: ask "what's on today's plate?" (leftovers stay on schedule/week-NN.md)
+- Tomorrow: ask "what's on today's plate?" (leftovers stay on the week list)
 ```
+Name the PDFs, not the Markdown files, in what the student is asked to open.
 End with: *Reply "ok", or tell me what's wrong.* Overwrite REVIEW.md on each run. It is local only.
 
 ## 7. Close the day (only when a day was reported and judged)

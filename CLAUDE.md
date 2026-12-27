@@ -36,10 +36,10 @@ Do not move or rename library files unless the student asks.
 ## The programme (the student's rebuilt semester)
 The root holds the programme documents, which are tracked in Git and pushed to
 https://github.com/Mahmud1-hub/CSECU_1st_Semester (public):
-`README.md` (home), `SYLLABUS.md` (living syllabus, v1.1; versioned after each 3-week block),
+`README.md` (home), `SYLLABUS.md` (living syllabus, v1.2; versioned after each 3-week block),
 `RESOURCES.md` (Primary/Supplement/Reference list), `PROGRESS.md`, `ATTENDANCE.md`,
-`GRADEBOOK.md`, `schedule/` (`week-NN.md` task lists, `day-NN.txt` morning plans, `block-N.md` content lists), `assessments/` (quizzes, psets,
-CTs, exams, submissions, grading), `projects/` (one project per subject pair), `inbox/` (the student's drop folder, local)
+`GRADEBOOK.md`, `schedule/` (`calendar.pdf`, `week-NN.pdf`, `day-NN.pdf`; sources in `schedule/src/`), `assessments/` (papers as PDF, sources in
+`Wnn/src/`, submissions, grading), `archive/` (the December attempt; reference only, never counted), `projects/` (one project per subject pair), `inbox/` (the student's drop folder, local)
 and `PURPOSE.md` (planned: the student's why, shown on the morning flyout).
 Commit and push after every meaningful change. The repo-local git identity uses the GitHub noreply
 email, so never put the student's real email in the repo.
@@ -72,27 +72,27 @@ All agents run on the latest Opus; effort is set in each agent file's frontmatte
 6. **Talk to the student directly** for quick answers; use `tutor` for longer
    teaching sessions or when a topic needs a structured walkthrough.
 
-## Daily running (student's standing instructions, 2026-12-05; redesigned 2026-12-14, SYLLABUS v1.1)
+## Daily running (student's standing instructions, 2026-12-05; self-paced 2026-12-14; restarted with PDF papers 2026-12-27, SYLLABUS v1.2)
+- **Fresh start:** Day 1 = Mon 2026-12-28, 63 counted days (three blocks of 21). `archive/attempt-1/` holds the December attempt.
+- **The student is given PDFs, never .txt or .md** (2026-12-27): day sheets, week lists, problem sets, lab sheets, quizzes, tests, grading.
+  Keep the Markdown source in a `src/` folder; md2pdf prints it one level up. Point the student to the PDF only.
 - **No pomodoros, no timers.** The student works with a stopwatch and breaks when their mind wanders (often 40–50 min).
-  Work is paced by the **week**: `schedule/week-NN.md` lists every topic, source, output and graded item, with ticks.
-  `schedule/block-N.md` is only the content list it was cut from.
-- **Morning: "what's on today's plate?"** Write `schedule/day-NN.txt` (Markdown-flavoured plain text) and build its PDF
-  with `node tools/md2pdf/md2pdf.mjs schedule/day-NN.txt`. **Use the exact layout of `schedule/day-05.txt`** (student's
-  standing instruction 2026-12-14: well sorted, so it is obvious what to do), with the same numbered sections in the same order:
-  title `# Day N · Weekday D Month YYYY`, then a line `**Week N**, due … · **Today: X, then Y** · stopwatch` →
-  **1 Today at a glance** (table: one column per subject; rows Topic / By tonight you can… / Graded work it closes /
-  Main source / Rough size) → **2 Why today matters** → **3 Before you start** (`- [ ]` git pull, stopwatch, recall prompts) →
-  **4 Part A** and **5 Part B** (Part C only on a 3-subject day): ordered `- [ ] **A1 · …**` steps, each with Read / Do /
-  How / Check / Drop in inbox sub-bullets → **6 More or less?** (table: one row for more, one for short) → **7 Tonight: your case
-  for today** (`- [ ]` the work, the stopwatch log, a closed-book recall, 3–6 check questions, an honest line; then what Present
-  means) → **8 Books used today** (keys and paths). Subjects: 2 (3 only when they ask, never more;
-  subjects = CSE 111 · C (113+114) · CSE 116 · EEE (121+122) · MAT 133 · MAT 135). The dashboard reads the `**Today: …**` line and
-  the "By tonight you can" row, so keep both. Check the PDF's layout after building it. Pick the subjects that are furthest behind their weekly
+  Work is paced by the **week**: `schedule/src/week-NN.md` lists every topic, source and graded item, with ⬜/✅ ticks (an HTML comment
+  holds the routing). `schedule/src/block-N.md` is only the content list it is cut from.
+- **Morning: "what's on today's plate?"** Write `schedule/src/day-NN.md` and build it. **Copy the layout of `schedule/src/day-01.md`**:
+  front matter (`layout: sheet`, `ticks: yes`, title `Day N`, left = date, right = `Week N`, left2 = `**Today: X, then Y**`), then
+  **1 Today at a glance** (table: one column per subject; rows Topic / By tonight you can… / Graded work / Rough size) →
+  **2 Why today matters** → **3 Before you start** → **4 Part A**, **5 Part B** (Part C only on a 3-subject day): steps written `A1. **Verb** …`,
+  each one to three short sentences → **6 More or less** → **7 Tonight** (stopwatch log, recall, 3–6 check questions, an honest line; what
+  Present means) → **8 Books used today**. At most three airy pages: cut words before adding any. Everything written that day goes into one
+  Word file, `day-NN.docx`. Subjects: 2 (3 only when they ask, never more;
+  subjects = CSE 111 · C (113+114) · CSE 116 · EEE (121+122) · MAT 133 · MAT 135). The dashboard reads `title:`, the `**Today: …**` text and
+  the "By tonight you can" row, so keep them. Look at the built PDF before handing it over. Pick the subjects that are furthest behind their weekly
   share (§2), and fold in spaced reviews. Give no session times. Verify the page numbers you cite.
 - **Negotiation:** when they ask "what will I accomplish?", answer concretely. When they say more or less, re-cut the file and its PDF.
   The core must feel like a real accomplishment that is still finishable.
-- **Inbox (standing instruction, 2026-12-14):** the student dumps rough work and the day's report into `inbox/`
-  (git-ignored, local) and types `/inbox`. The head agent runs `.claude/skills/inbox/SKILL.md`: route, then `clerk` files,
+- **Inbox (standing instruction, 2026-12-14; Word since 2026-12-27):** the student writes in **Microsoft Word** and drops the `.docx`, plus code as
+  source files, into `inbox/` (git-ignored, local) and types `/inbox`. `tools/docx2md.py` reads the Word file. The head agent runs `.claude/skills/inbox/SKILL.md`: route, then `clerk` files,
   then `tutor` gives feedback, then the head reviews, gives the attendance verdict and commits, then a short `inbox/REVIEW.md` lists what to check.
   Never ask the student to move or name files. `clerk` keeps the student's explanations word for word (graded work)
   and replaces the Windows user and PC names with `<you>` and `<host>` (public repo). `tutor` writes formative feedback (no marks,
@@ -101,8 +101,8 @@ All agents run on the latest Opus; effort is set in each agent file's frontmatte
   evidence. Partial: real work clearly below the goal without a reason that holds, or missing evidence. Absent: no report, token effort,
   or a breather. Check the check-question answers yourself. If the case is thin, ask a follow-up question or two (the student wants
   to argue it), then write the status and a one-line reason in `ATTENDANCE.md`; the stopwatch sittings go in its Focus log.
-  A disagreement goes in a footnote with both views, and the verdict stands. 2026-12-09 → 12-13 is overlooked. Day 5 = 2026-12-14,
-  one Day per calendar day, rest days not counted.
+  A disagreement goes in a footnote with both views, and the verdict stands. One Day per calendar day; rest days and the
+  Eid holiday (2027-03-05 → 03-13) are not counted.
 - **Balance:** unfinished items stay on the week list. If a subject falls behind its share, it gets priority on the next days.
 
 ## Folder conventions (per course folder)
@@ -140,27 +140,33 @@ Root-level: `PROGRESS.md` (overall tracker, clerk-owned).
 - Dashboard (`tools/dashboard/`, native WPF, built with `build.ps1`; `bin/` is git-ignored): a morning flyout the first time
   each day the folder is opened (Explorer watcher started at logon by `install.ps1`, plus a SessionStart hook), an evening
   flyout (`Dashboard.exe --detach --evening`, step 7 of the inbox run) and `stats.html` (`--stats`). It only reads ATTENDANCE.md,
-  `schedule/week-NN.md` (✅/⬜), SYLLABUS §3, the error logs, GRADEBOOK.md and the day plan, so keep those formats. The focus cell
+  `schedule/src/week-NN.md` (✅/⬜, `duedate:`), SYLLABUS §3, the error logs, GRADEBOOK.md and the day plan, so keep those formats. The focus cell
   should read like `45+40+30 min` or `1h 55m`. Quotes are in `tools/dashboard/quotes.txt`; a `> ` line in `PURPOSE.md` shows as "your why".
 - Phone photos for the repo: `python -I tools/clean_photo.py <in> <out.jpg>` (strips EXIF/GPS, fixes rotation, max 2000 px).
 - Output tools: Node.js, `ffmpeg`, Python (numpy, Pillow). PDF = HTML printed by the approved Edge in
   headless mode (`--print-to-pdf`). No LaTeX, pandoc or matplotlib.
-- Working files (psets, logs, the student's own notes) are Markdown with LaTeX maths (`$...$`).
+- Records, notes and paper sources are Markdown with LaTeX maths (`$...$`); the student's own writing arrives as Word files.
   The student reads them in **MD Reader** (`tools/md-reader/`, native WPF, built with `build.ps1`; `bin/` is git-ignored).
   Its maths engine (WpfMath) covers less than KaTeX: after writing maths, check unusual commands with
   `tools/md-reader/bin/MdReader.exe --tex-check <one-formula-per-line.txt> <out.txt>` (0 failures expected).
 
-## Markdown + PDF twins (student's standing instruction, 2026-12-04)
-Every study-facing Markdown file gets an **academic-style PDF beside it** (same name, `.pdf`). The `.md` is for
-editing; the PDF is for reading and checking. "Study-facing" = everything except `CLAUDE.md`, `.claude/`, `tools/`
-and `library/`.
-- Build: `node tools/md2pdf/md2pdf.mjs` (only the stale ones) · `--all` (rebuild all) · `<file.md> ...` (just these).
-  First run on a fresh clone: `npm install` inside `tools/md2pdf/`. It prints any maths error per file: fix the
-  Markdown until there are none.
-- After creating or editing any `.md`, rebuild its PDF in the same step, before reporting the work as done.
-- Style lives in `tools/md2pdf/academic.css` (Computer Modern text and KaTeX maths, A4, booktabs tables, running
-  header, "Page X of Y"). Change the look there, never per file.
-- PDFs stay **local only** (`*.pdf` is git-ignored); they are regenerable from the Markdown.
+## Papers and PDFs (student's standing instructions, 2026-12-04 and 2026-12-27)
+**Papers and sheets must look like a real university question paper, not like something an AI made.** The model is the CU CSE finals of 2025–26 in
+`library/01_Past_Papers/`. `tools/md2pdf/paper.css` holds the look: Computer Modern, black on white, boxed small-caps heading, one italic instruction
+paragraph, `Q1  a)  … marks in the right margin`, 12 pt with generous spacing. When writing one:
+- Front matter: `layout: paper` (psets, quizzes, CTs, finals) or `layout: sheet` (day, week, lab, calendar), then `top`, `title`, `left`, `right`, `left2`,
+  `right2`, `instructions`. Copy an existing file. `pdf: no` = source only. `grid: no` = do not rule tables that have blank cells.
+- Questions: `## Q1. Working title (3 marks) `[basis]`` (title is not printed; the basis goes to the Sources paragraph), parts `(a) …  **[1.5]**`, after a
+  final `---` the notes (Submission, Reading, Where this leads). Steps: `A1. …`; viva questions: `V1. …`.
+- No emoji, colour, icons, coloured boxes, monospace file paths in headings, "at a glance" decoration, chatty tone or strings of bold. Circuits and figures are drawn
+  as `.svg` files in the paper's font, never ASCII art. Keep it airy: move words out rather than shrink the type.
+- Never label a paper as an official University of Chittagong examination; the heading says "Rebuild Programme".
+
+Reference documents (SYLLABUS, READMEs, notes, feedback, …) stay Markdown with an academic PDF beside them (`academic.css`).
+- Build: `node tools/md2pdf/md2pdf.mjs` (only the stale ones) · `--all` · `<file.md> ...`. First run on a fresh clone: `npm install` in `tools/md2pdf/`.
+  Rebuild after every edit, before reporting the work as done. Fix the Markdown until it prints no maths errors.
+- To look at a page: `/e/InkScape/bin/inkscape.exe --pdf-poppler --pages=1 --export-type=png --export-dpi=80 --export-filename=x.png file.pdf`.
+- PDFs stay **local only** (`*.pdf` is git-ignored), and so do `.docx` files (they carry the author's name); the Markdown is what is pushed.
 - In Markdown tables, write $\lvert x\rvert$, never `|x|`, inside maths (a bare `|` splits the cell). Fenced code
   inside a list item is indented to the item's text, not deeper (deeper turns it into plain text).
 

@@ -3,7 +3,7 @@
 Lab, 2 credits. Paired with the theory course [`../CSE_113/`](../CSE_113/README.md); the budget is shared (113 + 114 = ~65 × 25 min of study).
 Source map: [`../CSE_113/research/source-map.md`](../CSE_113/research/source-map.md). Resources: [`../RESOURCES.md`](../RESOURCES.md).
 
-**Status: Block 1 starts Sat 2026-12-05.**
+**Status: Block 1 starts Mon 2026-12-28.**
 
 ## Lab outcomes (OBE outline, week plan)
 1. Basic programs with variables, conditionals and loops: patterns, series, prime test, digit sum.

@@ -1,36 +1,12 @@
-# W01 Problem Set: EEE 121 Electrical Engineering
-
-| | |
-|---|---|
-| Programme week | W01 (Days 1–11) |
-| Released | Day 1, Sat 2026-12-05 |
-| **Due** | **Sun 2026-12-20, 23:59** (re-dated 2026-12-14, syllabus v1.1) |
-| Units | E-1.1 quantities, SI units, prefixes · E-1.2 Ohm's law, power, energy, power rating · E-1.3 (first part) series circuits and KVL |
-| Marks | 20 (EEE 121 problem-set component, 25% of the course). The simulator lab is separate: see `lab-eee.md` (EEE 122) |
-| Expected time | about 60–75 minutes |
-
-**When to work on it:** see `schedule/week-01.md` (you pace the days within the week); finish by the due date.
-
-**Scope note.** The voltage-divider rule and the subscript/ground notation ($V_{ab}$, $V_b$) are taught in Week 2. Nothing here needs them: every voltage can be found with Ohm's law and KVL.
-
-## Rules
-- **Open book, open notes, calculator allowed.** Draw the circuit for every circuit question and mark the current
-  direction and the $+/-$ polarity of every voltage you use.
-- **Own work.** Do not copy a worked solution. Hints from Claude are allowed and never penalised, but must be declared.
-- **Units and significant figures.** Every answer needs a unit. Give 3 significant figures unless a value is exact.
-- **Late work:** up to 24 h late costs 20%; after that 0 (unless a declared breather moved the deadline).
-- **Submit** typed answers as `assessments/W01/submissions/pset-eee.md`, or photos `pset-eee-p1.jpg`, …
-
-Paste this at the top of your submission:
-```
-I worked on this myself, within the stated rules.
-Hints used: none | Q3 (asked for a hint on …)
-Time taken: …
-```
-
-**Basis tags.** `original` = the CU question unchanged; `adapted` = values or context changed, same method and level.
-Mix in this set: CU style 12 marks (60%), top-university style 5 marks (25%), textbook 3 marks (15%).
-
+---
+layout: paper
+top: First Semester B.Sc. Engineering, Rebuild Programme
+title: EEE 121 (Electrical Engineering)
+left: Problem Set 1
+right: Marks: 20
+left2: Due: Sunday, 3 January 2027
+right2: Time: about 75 minutes
+instructions: Answer all five questions. Open book; a calculator is allowed. Draw every circuit and mark current directions and polarities. Give units, and three significant figures unless a value is exact. Figures in the right-hand margin indicate full marks.
 ---
 
 ## Q1. Basic quantities (4 marks) `[CU 2026 Final Q1(a) and Q1(d), adapted]`
@@ -44,17 +20,7 @@ across it. **[2]**
 A $54\ \text{V}$ battery $E$ drives three resistors in series, $R_1 = 10\ \Omega$, $R_2 = 18\ \Omega$ and
 $R_3 = 8\ \Omega$. The negative terminal of the battery is connected to ground.
 
-```
-        +   R1 = 10 Ω        R2 = 18 Ω
-   ┌────────/\/\/────────────/\/\/────────┐
-   │                                      │
-  ─┴─  E = 54 V                           /
-  ───                                     \  R3 = 8 Ω
-   │ -                                    /
-   │                                      │
-   └──────────────────┬───────────────────┘
-                     ─┴─  ground
-```
+![Series circuit for Question 2](fig-series.svg)
 
 (a) Find the total resistance $R_T$ and the source current $I_s$. **[1]**
 
@@ -107,9 +73,11 @@ $0.0068\ \text{W}$, $15\,000\ \text{V}$. **[0.5]**
 
 ---
 
-### Further reading
-- Floyd 10e: Ch 2 §2-2 to §2-6 (PDF 43–69), Ch 3 §3-1 to §3-4 (PDF 94–104), Ch 4 (PDF 120–129), Ch 5 §5-1 to §5-6
-  (PDF 143–161). Odd answers at PDF 1006–1011.
-- Boylestad 14e for exam-style figures: Ch 4 §4.2–4.5 (PDF 129–140), Ch 5 §5.6 KVL (PDF 168).
-- Where this is used later: KVL and power balance are the base of mesh/nodal analysis (Block 1, Week 3), of every
-  electronics course, and of digital-logic power and fan-out calculations.
+## Submission
+Write your answers in one Word file named `pset-eee.docx`. Photographs of handwritten working may be pasted into it. Begin it with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop everything in the `inbox` folder and type `/inbox`.
+
+## Reading
+Floyd 10e: 2-2 to 2-6, 3-1 to 3-4, chapter 4, and 5-1 to 5-6. Boylestad 14e: 4.2 to 4.5 and 5.6 for exam-style figures.
+
+## Where this leads
+Kirchhoff's voltage law and power balance are the base of mesh and nodal analysis in Week 3, and of every electronics course.

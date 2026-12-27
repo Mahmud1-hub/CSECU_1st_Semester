@@ -20,8 +20,8 @@ powershell -ExecutionPolicy Bypass -File tools\dashboard\install.ps1   # starts 
 Esc or × closes a flyout, and you can drag it anywhere.
 
 ## Where the numbers come from
-It only **reads** the programme files: `ATTENDANCE.md` (verdicts, focus minutes), `schedule/week-NN.md` (✅/⬜ ticks),
-`SYLLABUS.md` §3 (units), `<COURSE>/sessions/error-log.md`, `GRADEBOOK.md`, `schedule/day-NN.txt` (today's plate) and,
+It only **reads** the programme files: `ATTENDANCE.md` (verdicts, focus minutes), `schedule/src/week-NN.md` (`duedate:`, ✅/⬜ ticks),
+`SYLLABUS.md` §3 (units), `<COURSE>/sessions/error-log.md`, `GRADEBOOK.md`, `schedule/src/day-NN.md` (today's sheet; the button opens `schedule/day-NN.pdf`) and,
 if you write one, `PURPOSE.md` (its first `> ` line shows as "your why"). A study day runs 04:00 → 03:59.
 Streak = consecutive days judged Present or Partial (today does not break it until the day is over).
 

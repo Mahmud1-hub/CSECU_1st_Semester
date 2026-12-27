@@ -1,5 +1,5 @@
 # CSE CU — 1st Semester, Rebuilt
-**Living syllabus · v1.1 · issued 2026-12-14 · next revision: after Block 1 (2027-01-04)**
+**Living syllabus · v1.2 · issued 2026-12-27 · next revision: after Block 1 (2027-01-18)**
 
 This is a re-engineered version of the University of Chittagong B.Sc. (Engg.) CSE
 1st semester (OBE curriculum, 2024–26 sessions). The **content** stays faithful to the
@@ -17,8 +17,8 @@ model of MIT and Harvard courses, for one student studying alongside their 4th s
 | | |
 |---|---|
 | Courses | CSE 111, CSE 113, CSE 114, CSE 116, EEE 121, EEE 122, MAT 133, MAT 135 (20 credits) |
-| Duration | 9 self-paced weeks in 3 blocks (67 counted days), plus rest days and a final-exam week |
-| Start / end | Sat 2026-12-05 → Thu 2027-02-25 (Dec 9–13 overlooked; see §1.1) |
+| Duration | 9 self-paced weeks in 3 blocks (63 counted days), plus rest days, the Eid holiday and a final-exam week |
+| Start / end | Mon 2026-12-28 → Thu 2027-03-18 (restarted from Day 1; see §1.1) |
 | How work is paced | **By the week, not the day.** Each week has a task list and a due date; you spread it over the days as you like, some days more, some less (§7) |
 | A day | A **mini-goal** in **2 subjects** (3 if you ask, never more). Work with a stopwatch and break when your mind starts to wander (often 40–50 min). No timers |
 | Load | About **16 h of focus a week** on average (≈ 146 h over the programme), shared by subject as in §2 |
@@ -27,34 +27,33 @@ model of MIT and Harvard courses, for one student studying alongside their 4th s
 
 ### 1.1 Calendar
 
-| Phase | Study days | Dates | Notes |
-|---|---|---|---|
 | Phase | Week | Days | Dates | Notes |
 |---|---|---|---|---|
-| **Block 1** | W01 | 1–11 | Sat 2026-12-05 → Tue 12-08, then **Mon 12-14 → Sun 12-20** | Foundations. Restarted on Day 5 (v1.1) |
-| | W02 | 12–18 | Mon 12-21 → Sun 12-27 | |
-| | W03 | 19–25 | Mon 12-28 → Sun 2027-01-03 | **CT 1 + Lab Test 1** (on demand, by Sun 01-03) |
-| Rest | — | — | Mon 01-04 → Tue 01-05 | Full rest. Syllabus v1.2 issued |
-| **Block 2** | W04 | 26–32 | Wed 01-06 → Tue 01-12 | Core build. Projects start |
-| | W05 | 33–39 | Wed 01-13 → Tue 01-19 | |
-| | W06 | 40–46 | Wed 01-20 → Tue 01-26 | **Midterm + Lab Test 2** (by Tue 01-26) |
-| Rest | — | — | Wed 01-27 → Thu 01-28 | Full rest. Syllabus v1.3 issued |
-| **Block 3** | W07 | 47–53 | Fri 01-29 → Thu 02-04 | Completion and integration |
-| | W08 | 54–60 | Fri 02-05 → Thu 02-11 | |
-| | W09 | 61–67 | Fri 02-12 → Thu 02-18 | **CT 2** (by Thu 02-18) |
-| Rest / prep | — | — | Fri 02-19 → Sat 02-20 | Light revision only (optional), project polish |
-| **Finals week** | — | F1–F5 | Sun 2027-02-21 → Thu 02-25 | 5 theory finals, 3 lab finals. **Projects due Thu 02-25, 23:59** |
-| Results | — | — | Fri 2027-02-26 | Final grades, project bonuses, recognitions. Syllabus v2.0 (archive) |
+| **Block 1** | W01 | 1–7 | Mon 2026-12-28 → Sun 2027-01-03 | Foundations |
+| | W02 | 8–14 | Mon 01-04 → Sun 01-10 | |
+| | W03 | 15–21 | Mon 01-11 → Sun 01-17 | **CT 1 + Lab Test 1** (on demand, by Sun 01-17) |
+| Rest | — | — | Mon 01-18 → Tue 01-19 | Full rest. Syllabus v1.3 issued |
+| **Block 2** | W04 | 22–28 | Wed 01-20 → Tue 01-26 | Core build. Projects start |
+| | W05 | 29–35 | Wed 01-27 → Tue 02-02 | |
+| | W06 | 36–42 | Wed 02-03 → Tue 02-09 | **Midterm + Lab Test 2** (by Tue 02-09) |
+| Rest | — | — | Wed 02-10 → Thu 02-11 | Full rest. Syllabus v1.4 issued |
+| **Block 3** | W07 | 43–49 | Fri 02-12 → Thu 02-18 | Completion and integration |
+| | W08 | 50–56 | Fri 02-19 → Thu 02-25 | |
+| | W09 | 57–63 | Fri 02-26 → Thu 03-04 | **CT 2** (by Thu 03-04) |
+| Eid holiday | — | — | Fri 03-05 → Sat 03-13 | Eid al-Fitr is expected about 03-10. Light revision only if you wish; project polish |
+| **Finals week** | — | F1–F5 | Sun 2027-03-14 → Thu 03-18 | 5 theory finals, 3 lab finals. **Projects due Thu 03-18, 23:59** |
+| Results | — | — | Fri 2027-03-19 | Final grades, project bonuses, recognitions. Syllabus v2.0 (archive) |
 
-**Days are counted, not scheduled.** Day numbers exist for attendance only: Day 5 = Mon 2026-12-14, and from
-there one day per calendar day (rest days are not counted). **2026-12-09 → 12-13 is overlooked**: the old
-timetable was a misplan, so those days are not counted at all (student's decision, 2026-12-14).
+**Fresh start (student's decision, 2026-12-27).** Day 1 is Mon 2026-12-28 and everything begins again from Week 1. The
+December attempt (Days 1–5 of the old count) is kept in `archive/attempt-1/` and counts for nothing here.
+**Days are counted, not scheduled.** One day per calendar day; rest days and the holiday are not counted.
 **Each week ends at 23:59 on its last day**: psets, lab tasks and that week's quizzes are due then.
-What each week covers is in `schedule/week-NN.md`; how a day is planned is in §7.
+The printable calendar with the topics of every week is `schedule/calendar.pdf`; the current week's list is
+`schedule/week-NN.pdf`; how a day is planned is in §7.
 
 ### 1.2 Breathers
 You may call a breather whenever you need one. Tell Claude in advance when you can.
-A breather day counts as **absent** (see §5); the 75% rule leaves room for about 16 of them in the programme.
+A breather day counts as **absent** (see §5); the 75% rule leaves room for about 15 of them in the programme.
 Because weeks are self-paced, a breather does not move any work; only a deadline that falls on the breather day
 moves by +1 day without penalty.
 
@@ -315,9 +314,9 @@ weekly work is worth the most.
 |---|---|---|
 | Problem sets | **25%** | 9 weekly psets (W1–W9). Open book, own work. Lowest one dropped |
 | Weekly quizzes | **10%** | 6 quizzes (W1, W2, W4, W5, W7, W8), 12–15 min each, closed book. Lowest one dropped |
-| CT 1 | **10%** | End of Block 1 (in W03, by Sun 2027-01-03). 35 min. Block 1 content |
-| Midterm | **15%** | End of Block 2 (in W06, by Tue 2027-01-26). 50 min. Blocks 1–2 |
-| CT 2 | **10%** | End of Block 3 (in W09, by Thu 2027-02-18). 35 min. Block 3 content |
+| CT 1 | **10%** | End of Block 1 (in W03, by Sun 2027-01-17). 35 min. Block 1 content |
+| Midterm | **15%** | End of Block 2 (in W06, by Tue 2027-02-09). 50 min. Blocks 1–2 |
+| CT 2 | **10%** | End of Block 3 (in W09, by Thu 2027-03-04). 35 min. Block 3 content |
 | Final exam | **30%** | Finals week. 2 h. Cumulative, weighted toward Blocks 2–3 |
 
 **Final-replacement rule** (as in Harvard Math 21a): if your Final percentage is higher than
@@ -370,14 +369,15 @@ Rules:
 - A question that turns out to be ambiguous or out of syllabus is voided and the paper is rescaled.
 
 ### 4.6 How assessments run
+- **Papers** (psets, lab sheets, quizzes, tests, finals) are PDFs set like a CU question paper.
+- **Answers** are written in Word (`pset-mat135.docx`, …) and code is submitted as `.c` files, all through `inbox/`.
 - **Problem sets** are released at the start of each programme week in `assessments/Wnn/` and are due on
   the week's last day at 23:59. Solutions are released only after you submit.
 - **Quizzes, CTs, the Midterm and Finals** are released **on demand**. Ask for a subject's quiz once you have finished
   that subject's week (at the latest by the due date), and for a CT in its week; say "release Week N quiz C" (or CT 1, etc.). Claude writes the paper then, so there is nothing to peek at.
-  Work timed and closed book, then submit typed answers or photos of handwritten work.
+  Work timed and closed book, then submit a Word file or photos of handwritten work.
   Claude grades with written feedback and writes your weak spots into `PROGRESS.md`.
-- **Lab tasks** are submitted as code in `<COURSE>/code/` or as a simulator report in `EEE_122/`,
-  together with the self-viva write-up.
+- **Lab tasks** are submitted as code, or as a simulator report in Word, together with the self-viva answers in Word.
 - **Late work**: up to 24 h late costs 20%. After that it gets 0, unless a declared breather moved the deadline.
 - **Honour code**: every submission starts with *"I worked on this myself, within the stated rules."*
   On psets, using books and notes is allowed; copying a worked solution is not. Asking Claude for a hint is allowed but
@@ -387,9 +387,9 @@ Rules:
 
 ## 5. Attendance (tracked, not graded, but enforced)
 
-**Attendance is earned by a report, not by a clock** (v1.1, student's rule). Each evening, or before you ask for the
+**Attendance is earned by a report, not by a clock** (student's rule). Each evening, or before you ask for the
 next day's plate at the latest, you report the day: drop your work and your report into `inbox/` and type `/inbox`.
-The report answers the **"Your case for today"** list at the bottom of the day's plan. Claude reads the case,
+The report answers the **"Tonight"** section of the day's sheet. Claude reads the case,
 may push back with questions (the argument), then gives a verdict with a one-line reason in [`ATTENDANCE.md`](ATTENDANCE.md).
 
 | Status | The report shows… | Counts as |
@@ -404,12 +404,12 @@ recall (what you learned, in your own words); the day's check questions answered
 honest line on what slipped. A thin day with honest, sustained effort beats a long day with no evidence.
 If you disagree with a verdict, both views go in a footnote; the verdict stays.
 
-- **Block rule:** below **75%** of a block's counted days (Block 1: 19 of 25; Blocks 2–3: 16 of 21) → **Block Retake**. Before the next
+- **Block rule:** below **75%** of a block's counted days (16 of 21) → **Block Retake**. Before the next
   block starts, you redo the missed days' content and the block's CT/test (taking the rest days and,
   if needed, pushing the calendar back). The original score is replaced by the retake score, capped at 80%.
-- **Programme rule:** below **75% overall (51 of 67 days)** → every course is marked
+- **Programme rule:** below **75% overall (48 of 63 days)** → every course is marked
   **E (Attendance)** and the programme must be retaken from the first block that broke the rule.
-- Rest days, finals week and the overlooked days (2026-12-09 → 12-13) are not counted in the denominator.
+- Rest days, the Eid holiday and finals week are not counted in the denominator.
 
 ---
 
@@ -425,7 +425,7 @@ If you disagree with a verdict, both views go in a footnote; the verdict stays.
 | P6 | MAT 135 | Recommended: **Euler vs RK4 ODE solver** in C for exponential, logistic and SIR models |
 
 Full specifications, milestones and rubrics are in [`projects/README.md`](projects/README.md).
-All projects are due **Thu 2027-02-25, 23:59**, the last day of finals.
+All projects are due **Thu 2027-03-18, 23:59**, the last day of finals.
 
 ### 6.1 Bonus rule
 Each project is scored 0–100 against its rubric (correctness, design, documentation, demo/viva).
@@ -454,18 +454,18 @@ Recognitions appear on the transcript in `GRADEBOOK.md`.
 
 ## 7. How a week and a day work
 
-**The week is the unit.** `schedule/week-NN.md` lists everything the week covers, by subject: every topic with its
-source (book, section, PDF pages, video) and its output file, plus the graded items (psets, lab tasks, quizzes).
+**The week is the unit.** `schedule/week-NN.pdf` lists everything the week covers, by subject: every topic with its
+source (book, section, PDF pages, video), plus the graded items (psets, lab tasks, quizzes).
 Ticks show what is done. Finish the list by the due date, at your own pace.
 
 **The day is planned in the morning.** Ask Claude **"what's on today's plate?"** and you get
-`schedule/day-NN.txt` with a PDF beside it:
+a one-day sheet, `schedule/day-NN.pdf`:
 1. **Today's mini-goal**: one or two sentences on what you will be able to do by tonight, and why it matters.
 2. **Two subjects** picked from what is left of the week; the subjects that are furthest behind come first. Three if you ask; never more.
    Subjects: CSE 111 · C (CSE 113 + 114) · CSE 116 · EEE (121 + 122) · MAT 133 · MAT 135.
-3. **For each subject**: the content (what to learn), where (exact source), how (the strategy), and the output file.
+3. **For each subject**: the content (what to learn), where (exact source), and how (the strategy).
 4. **Stretch** (if you want more) and **lighter** (if the day is short): what to add or drop.
-5. **Your case for today**: what to report tonight to earn the attendance (§5).
+5. **Tonight**: what to report to earn the attendance (§5).
 
 Then talk it over. Ask *"what will I actually be able to do after this?"*; say **more** or **less**, and the plan is
 re-cut until it feels like a real accomplishment that you can still finish. Claude keeps the week's subject shares (§2) in
@@ -480,7 +480,7 @@ take a real break, note the minutes, and go again. There is no set number of sit
 - **Interleaving:** two subjects a day, rotating through the week.
 - An **error log** per course in `<COURSE>/sessions/error-log.md`.
 
-**Evening:** drop the work and the report into `inbox/` and type `/inbox`. Claude files everything, gives tutor
+**Evening:** drop the Word file and the code into `inbox/` and type `/inbox`. Claude files everything, gives tutor
 feedback and the attendance verdict, commits and pushes, then lists what to check in `inbox/REVIEW.md`.
 
 ---
@@ -495,8 +495,9 @@ E:\1st_Semester\
   PROGRESS.md          topic status, weak spots, next actions
   ATTENDANCE.md        daily verdicts on your reports (the 75% rule)
   GRADEBOOK.md         every score, running grades, transcript
-  schedule/            week-NN.md (each week's task list), day-NN.txt + .pdf (each day's plate), block-N.md (content by block)
-  assessments/         W01..W09 psets, quizzes, CTs, midterm, finals, with submissions and grading
+  schedule/            calendar.pdf, week-NN.pdf (each week's list), day-NN.pdf (each day's sheet); src/ = their Markdown sources
+  assessments/         W01..W09 papers as PDF (sources in Wnn/src/), CTs, midterm, finals, with submissions and grading
+  archive/             the December attempt, for reference only
   projects/            README (specs + rubrics) and one folder per project
   CSE_111 … MAT_135/   per course: README, research/, notes/, practice/, code/, sessions/
   tools/               helper scripts
@@ -513,3 +514,4 @@ E:\1st_Semester\
 | v1.0.1 | 2026-12-04 | Whole calendar moved +2 days (Day 1 = Sat 2026-12-05), because the Block 1 schedule was not ready by the original start date. Structure, weights and rules are unchanged. CSE 116 quiz source clarified. §3 course content filled from the six source maps; §6 recommended projects named |
 | v1.0.2 | 2026-12-05 | §7: carry-over and subject-balance rule (late start on Day 1: P2–P7 moved to Day 2) |
 | v1.1 | 2026-12-14 | **Self-paced redesign (student's request).** Fixed daily pomodoros removed: work is paced by the week, and each day gets a morning plan with a mini-goal in 2 subjects (3 on request, never more). Stopwatch, not timer. Attendance is earned by a daily report that Claude judges (§5). 2026-12-09 → 12-13 overlooked; Day 5 = 2026-12-14; W01 extended to Sun 12-20; calendar +9 days (finals Sun 02-21 → Thu 02-25). Diagnostic pre-test made optional. Weights, content and assessments unchanged |
+| v1.2 | 2026-12-27 | **Fresh start (student's request).** Day 1 = Mon 2026-12-28, Week 1 from the beginning; three even blocks of 21 days (63 in all, 48 needed); finals after Eid al-Fitr (Sun 03-14 → Thu 03-18). Daily sheets, week lists, problem sets and lab sheets are PDFs in the style of CU question papers (sources in `src/` folders). Written work is submitted in Word (.docx), code as source files, all through `inbox/`. Content, weights and questions unchanged |

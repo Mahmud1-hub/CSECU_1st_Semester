@@ -2,23 +2,23 @@
 
 A self-run, re-engineered version of the University of Chittagong B.Sc. (Engg.) CSE
 1st semester (OBE curriculum, 2024–26 sessions): eight courses relearned properly, with
-MIT/Harvard-style pacing and assessment, over 67 counted study days in three blocks (25 + 21 + 21 days), run as self-paced weeks.
+MIT/Harvard-style pacing and assessment, over 63 counted study days in three blocks of 21 days, run as self-paced weeks.
 
-**Day 1: Sat 2026-12-05 · Finals: Sun 2027-02-21 → Thu 2027-02-25 · Results: Fri 2027-02-26**
+**Day 1: Mon 2026-12-28 · Finals: Sun 2027-03-14 → Thu 2027-03-18 · Results: Fri 2027-03-19**
 
 ## Start here
 | I want to… | Open |
 |---|---|
-| See today's plan | [`schedule/`](schedule/): today's `day-NN.txt` (+ PDF) and the week's task list `week-NN.md` |
-| Hand in work (any rough form) | drop it in [`inbox/`](inbox/), then type `/inbox` |
+| See today's plan | [`schedule/`](schedule/): `day-NN.pdf`, `week-NN.pdf` and `calendar.pdf` |
+| Hand in work | save the Word file and any code in [`inbox/`](inbox/), then type `/inbox` |
 | Understand the rules, weights and calendar | [`SYLLABUS.md`](SYLLABUS.md) |
 | Know which book or video to use | [`RESOURCES.md`](RESOURCES.md) |
 | See where I stand | [`PROGRESS.md`](PROGRESS.md) · [`GRADEBOOK.md`](GRADEBOOK.md) · [`ATTENDANCE.md`](ATTENDANCE.md) |
 | See my stats and streak | `stats.html` (local), or the **Detailed stats** button on the morning/evening flyout ([`tools/dashboard/`](tools/dashboard/)) |
-| Do this week's problem set / submit work | [`assessments/`](assessments/) |
+| Do this week's problem sets and lab sheets | [`assessments/`](assessments/): `Wnn/*.pdf` |
 | Work on a project | [`projects/`](projects/) |
 | Read these files comfortably (maths, tables, search) | [`tools/md-reader/`](tools/md-reader/): a light native Markdown reader |
-| Print or read any file as a typeset PDF | every `.md` has a `.pdf` beside it (local only), made by [`tools/md2pdf/`](tools/md2pdf/) |
+| Print or read any file as a typeset PDF | every `.md` has a `.pdf` (local only), made by [`tools/md2pdf/`](tools/md2pdf/). Files in a `src/` folder print one level up |
 
 ## Courses
 | Course | Title | Credits | Folder |
@@ -36,10 +36,10 @@ Each course folder has `README.md`, `research/` (source maps), `notes/`, `practi
 `code/` (CSE) and `sessions/` (tutor logs and the error log).
 
 ## Daily routine
-1. **Morning:** ask Claude "what's on today's plate?". You get `schedule/day-NN.txt` + PDF: a mini-goal, 2 subjects,
+1. **Morning:** ask Claude "what's on today's plate?". You get `schedule/day-NN.pdf`: a goal for the day, 2 subjects,
    content, sources and strategy. Ask for more or less if it does not fit the day.
 2. **Work** with a stopwatch; take a break when your mind wanders. Log the sittings.
-3. **Evening:** drop your work and your report ("Your case for today", at the bottom of the day file) into
+3. **Evening:** save your Word file (the work and the "Tonight" section of the sheet) and your code in
    [`inbox/`](inbox/) and type **`/inbox`**. Claude files it and gives the day's attendance verdict.
 4. Open `inbox/REVIEW.md`, check the files it lists, and reply "ok".
 

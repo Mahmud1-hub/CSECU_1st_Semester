@@ -1,0 +1,103 @@
+/* Question-paper style for md2pdf (layout: paper | sheet).
+   Modelled on the CU CSE semester-final papers of 2025 and 2026 (library/01_Past_Papers): a boxed small-caps
+   heading, an italic instruction line, Q1 / a) / i. hanging labels, marks in the right-hand margin, black on white.
+   Sizes follow common university exam guidance: 12 pt text, generous leading, clear space between questions. */
+
+@page {
+  size: A4;
+  margin: 23mm 24mm 24mm 24mm;
+  @bottom-center { content: counter(page) " / " counter(pages); font: 10pt "KaTeX_Main", "Times New Roman", serif;
+                   vertical-align: top; padding-top: 7mm; }
+}
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  margin: 0; color: #000; background: #fff;
+  font-family: "KaTeX_Main", "Times New Roman", serif; font-size: 11.8pt; line-height: 1.5;
+  text-align: justify; hyphens: auto; font-kerning: normal; orphans: 2; widows: 2;
+}
+
+/* ---------- heading ---------- */
+.head { border: 0.8pt solid #000; padding: 3mm 5mm 3.2mm; text-align: center; font-variant: small-caps; line-height: 1.42; hyphens: manual; }
+.head .top { font-size: 12.5pt; }
+.head .main { font-size: 14pt; }
+.head .row { display: flex; justify-content: space-between; gap: 8mm; font-size: 12pt; }
+.head .row.center { justify-content: center; }
+.instr { font-style: italic; text-align: center; margin: 4.5mm 6mm 8mm; line-height: 1.42; hyphens: manual; }
+
+/* ---------- questions: number | label | text | marks ---------- */
+.q { margin: 0 0 8.5mm; }
+.r { display: grid; grid-template-columns: 11mm 8mm minmax(0, 1fr) 13mm; margin: 0 0 2.6mm; align-items: baseline; }
+.r > .n { grid-column: 1; font-weight: bold; }
+.r > .l { grid-column: 2; }
+.r > .t { grid-column: 3; min-width: 0; }
+.r.stem > .t { grid-column: 2 / 4; }
+.r > .m { grid-column: 4; text-align: right; }
+.r.short { break-inside: avoid; }
+.r.stem.short { break-after: avoid; }
+/* Long rows may run over a page break (Chromium never splits a grid row). */
+.r:not(.short) { display: block; position: relative; padding: 0 13mm 0 19mm; }
+.r.stem:not(.short) { padding-left: 11mm; }
+.r:not(.short) > .n { position: absolute; left: 0; }
+.r:not(.short) > .l { position: absolute; left: 11mm; }
+.r:not(.short) > .m { position: absolute; right: 0; top: 0; }
+.t > :first-child { margin-top: 0; }
+.t > :last-child { margin-bottom: 0; }
+
+/* ---------- steps on a day sheet or lab sheet: label | text | box or marks ---------- */
+.s { display: grid; grid-template-columns: 13mm minmax(0, 1fr) 11mm; margin: 0 0 4mm; align-items: baseline; }
+.s.short { break-inside: avoid; }
+/* A long step may run over a page break; Chromium only splits it when it is not a grid. */
+.s:not(.short) { display: block; position: relative; padding: 0 11mm 0 13mm; }
+.s:not(.short) > .l { position: absolute; left: 0; }
+.s:not(.short) > .m { position: absolute; right: 0; top: 0; }
+.s > .l { grid-column: 1; }
+.s > .t { grid-column: 2; min-width: 0; }
+.s > .m { grid-column: 3; text-align: right; }
+.tick { display: inline-block; width: 3.3mm; height: 3.3mm; border: 0.6pt solid #000; vertical-align: -0.4mm; }
+.tick.done { background: linear-gradient(45deg, transparent 46%, #000 46%, #000 54%, transparent 54%), linear-gradient(-45deg, transparent 46%, #000 46%, #000 54%, transparent 54%); }
+td.tk { width: 5mm; }
+td:first-child, th:first-child, td.tk + td { white-space: nowrap; }
+
+/* ---------- running text ---------- */
+p { margin: 0 0 2.6mm; }
+h2 { font-size: 12.6pt; font-weight: bold; margin: 8mm 0 2.8mm; text-align: left; line-height: 1.3; break-after: avoid; hyphens: manual; }
+h3 { font-size: 11.8pt; font-weight: bold; font-style: italic; margin: 5mm 0 1.8mm; text-align: left; break-after: avoid; }
+a { color: #000; text-decoration: none; }
+ul, ol { margin: 0 0 2.6mm; padding-left: 7mm; }
+li { margin: 0 0 1mm; }
+li.task { list-style: none; margin-left: -7mm; display: grid; grid-template-columns: 7mm minmax(0, 1fr); }
+.q ol, .s ol { list-style: lower-roman; }
+hr { display: none; }
+img, svg { max-width: 100%; }
+figure.fig { margin: 3mm auto 4mm; text-align: center; break-inside: avoid; }
+
+/* ---------- code: typewriter, no boxes or colours ---------- */
+@font-face { font-family: "StraightQuotes"; src: local("Courier New"); unicode-range: U+22, U+27, U+60; }  /* 'A' must stay straight in C */
+code.nb { white-space: nowrap; }
+code { font-family: "StraightQuotes", "KaTeX_Typewriter", "Courier New", monospace; font-size: 1em; hyphens: none; font-variant-ligatures: none; }
+figure.code { margin: 2mm 0 3.5mm 5mm; break-inside: avoid; }
+figure.code .lang { display: none; }
+figure.code pre { margin: 0; white-space: pre-wrap; text-align: left; line-height: 1.32; }
+figure.code code { font-size: 10.6pt; }
+.q figure.code { margin-left: 0; margin-right: -12mm; }
+.q figure.code code { font-size: 10pt; }
+
+/* ---------- tables ---------- */
+table { border-collapse: collapse; margin: 2.5mm 0 5mm; width: 100%; font-size: 11pt; line-height: 1.4; text-align: left; hyphens: manual;
+        border-top: 0.9pt solid #000; border-bottom: 0.9pt solid #000; }
+th { font-weight: bold; vertical-align: bottom; border-bottom: 0.5pt solid #000; }
+th, td { padding: 1.5mm 3mm 1.5mm 0; vertical-align: top; }
+td:last-child, th:last-child { padding-right: 0; }
+tr { break-inside: avoid; }
+.q table { width: auto; min-width: 80%; }
+.q table td, .q table th, table.grid td, table.grid th { border: 0.5pt solid #000; padding: 1.5mm 2.5mm; height: 5mm; }
+
+/* ---------- notes after the last question ---------- */
+.after { border-top: 0.5pt solid #000; margin-top: 9mm; padding-top: 3.5mm; font-size: 10.6pt; line-height: 1.42; }
+.after h2 { font-size: 10.8pt; margin: 3mm 0 1mm; }
+.after p { margin-bottom: 1.8mm; }
+
+.katex { font-size: 1em; white-space: nowrap; }   /* short formulas never break across lines */
+.katex-display { margin: 3mm 0 3.5mm; break-inside: avoid; }
+.katex-error { color: #b00020; }

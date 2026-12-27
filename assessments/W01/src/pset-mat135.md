@@ -1,38 +1,12 @@
-# W01 Problem Set: MAT 135 Calculus and Analytic Geometry
-
-| | |
-|---|---|
-| Programme week | W01 (Days 1–11) |
-| Released | Day 1, Sat 2026-12-05 |
-| **Due** | **Sun 2026-12-20, 23:59** (re-dated 2026-12-14, syllabus v1.1) |
-| Units | M-1.0 refresher (functions, inverses, domain/range, limit laws, derivative rules incl. chain, implicit and logarithmic differentiation) · M-1.2 limits and continuity ($\varepsilon$–$\delta$ basics, one-sided limits, continuity and differentiability of piecewise functions) · M-1.4 (first part) rates of change, velocity, acceleration |
-| Marks | 20 (MAT 135 problem-set component, 25% of the course) |
-| Expected time | about 60–75 minutes |
-
-**When to work on it:** see `schedule/week-01.md` (you pace the days within the week); finish by the due date.
-
-**Scope note.** No question needs the Mean Value Theorem, extrema tests, L'Hôpital or series (Week 2 onwards).
-
-## Rules
-- **Open book, open notes.** A calculator is allowed for arithmetic checks only; every derivative and limit must be
-  worked by hand.
-- **Own work.** Do not copy from the answer keys of Thomas or OpenStax for the adapted items below. Hints from Claude are
-  allowed and never penalised, but must be declared.
-- **Show the work.** For limits and derivatives at a point, write the limit you are computing, not just its value.
-- **Late work:** up to 24 h late costs 20%; after that 0 (unless a declared breather moved the deadline).
-- **Submit** typed answers (Markdown with LaTeX) as `assessments/W01/submissions/pset-mat135.md`, or photos
-  `pset-mat135-p1.jpg`, …
-
-Paste this at the top of your submission:
-```
-I worked on this myself, within the stated rules.
-Hints used: none | Q3 (asked for a hint on …)
-Time taken: …
-```
-
-**Basis tags.** `original` = the CU question unchanged; `adapted` = function or numbers changed, same method and level.
-Mix in this set: CU style 12 marks (60%), top-university style 5 marks (25%), textbook 3 marks (15%).
-
+---
+layout: paper
+top: First Semester B.Sc. Engineering, Rebuild Programme
+title: MAT 135 (Calculus and Analytic Geometry)
+left: Problem Set 1
+right: Marks: 20
+left2: Due: Sunday, 3 January 2027
+right2: Time: about 75 minutes
+instructions: Answer all seven questions. Open book; a calculator may be used only to check arithmetic. Work every limit and derivative by hand and show the steps. Figures in the right-hand margin indicate full marks.
 ---
 
 ## Q1. Functions, inverses, domain and range (3 marks) `[CU 2025 Final Q1(a), Q1(b), adapted]`
@@ -110,10 +84,11 @@ quantity does $-10$ represent? **[0.5]**
 
 ---
 
-### Further reading
-- OpenStax Calculus Vol 1: §1.4 (PDF 86–103) for Q1; §3.8 (PDF 317–326) for Q2; §2.4–2.5 (PDF 187–220) for Q3–Q5.
-- Thomas 13e: §2.3 precise limits (PDF 91–99), §2.4 one-sided limits (PDF 100–106), §2.5 continuity (PDF 107–117),
-  §3.2 one-sided derivatives (PDF 142–149), §3.4 rates of change (PDF 160–169). Odd answers PDF 1099 ff.
-- Where this is used later: $\varepsilon$–$\delta$ thinking returns in real analysis and numerical methods (error
-  bounds); piecewise functions and one-sided derivatives in signals (switching circuits, EEE 121 transients); velocity
-  and acceleration in physics simulation, robotics and graphics.
+## Submission
+Write your answers in one Word file named `pset-mat135.docx`. Photographs of handwritten working may be pasted into it. Begin it with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop everything in the `inbox` folder and type `/inbox`.
+
+## Reading
+Strang and Herman, *Calculus* vol. 1: 1.4 for Q1; 3.8 for Q2; 2.4 and 2.5 for Q3 to Q5. Thomas 13e: 2.3 to 2.5, 3.2 and 3.4 for Q3 to Q7.
+
+## Where this leads
+Epsilon and delta return as error bounds in numerical methods; one-sided derivatives return in EEE 121 switching circuits; velocity and acceleration return in simulation, robotics and graphics.

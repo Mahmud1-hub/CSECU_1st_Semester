@@ -33,6 +33,10 @@ for last-night cramming.
 - Problem sets and solutions: `<COURSE>/practice/`
 - Code: `<COURSE>/code/<topic>/` (source and a README with how to build and run)
 
+## Papers and sheets
+Problem sets, quizzes, tests and lab sheets are Markdown sources in `assessments/Wnn/src/`, printed as PDFs that look like a CU question paper.
+Copy the front matter and conventions of `assessments/W01/src/pset-mat135.md` or `lab-c.md`, and follow CLAUDE.md "Papers and PDFs".
+
 ## Study materials (student's standing instruction, 2026-12-04)
 Materials are made **only when the student asks**, in the **style and format the student names
 for that request**: a PDF, an interactive HTML+CSS+JS page, or a video. Each one **combines**

@@ -1,39 +1,12 @@
-# W01 Problem Set: MAT 133 Discrete Mathematics
-
-| | |
-|---|---|
-| Programme week | W01 (Days 1–11) |
-| Released | Day 1, Sat 2026-12-05 |
-| **Due** | **Sun 2026-12-20, 23:59** (re-dated 2026-12-14, syllabus v1.1) |
-| Units | D-1.1 propositions, truth tables, conditionals · D-1.2 logical equivalence, laws, tautology, satisfiability · D-1.3 (first part) predicates and single quantifiers |
-| Marks | 20 (MAT 133 problem-set component, 25% of the course) |
-| Expected time | about 60–75 minutes |
-
-**When to work on it:** see `schedule/week-01.md` (you pace the days within the week); finish by the due date.
-
-**Scope note.** Only single quantifiers ($\forall x$, $\exists x$ on their own) are needed. Nested quantifiers and
-negating quantified statements come in Week 2.
-
-## Rules
-- **Open book, open notes.** Rosen 8e and MCS are allowed.
-- **Own work.** Do not copy from RosenSol or any other worked solution for the adapted questions below. Hints from
-  Claude are allowed and never penalised, but must be declared.
-- **Show the work.** For an equivalence "using the laws", name the law at each step (e.g. *De Morgan*, *distributive*).
-  A truth table is accepted only where the question allows it.
-- **Late work:** up to 24 h late costs 20%; after that 0 (unless a declared breather moved the deadline).
-- **Submit** typed answers (Markdown with LaTeX is fine) as `assessments/W01/submissions/pset-mat133.md`, or photos
-  `pset-mat133-p1.jpg`, …
-
-Paste this at the top of your submission:
-```
-I worked on this myself, within the stated rules.
-Hints used: none | Q3 (asked for a hint on …)
-Time taken: …
-```
-
-**Basis tags.** `original` = the CU question unchanged; `adapted` = wording or formulas changed, same method and level.
-Mix in this set: CU style 12 marks (60%), top-university style 5 marks (25%), textbook 3 marks (15%).
-
+---
+layout: paper
+top: First Semester B.Sc. Engineering, Rebuild Programme
+title: MAT 133 (Discrete Mathematics)
+left: Problem Set 1
+right: Marks: 20
+left2: Due: Sunday, 3 January 2027
+right2: Time: about 75 minutes
+instructions: Answer all seven questions. Open book. When a proof must use the laws of logic, name the law at each step. A truth table is accepted only where the question allows one. Figures in the right-hand margin indicate full marks.
 ---
 
 ## Q1. Propositions (2 marks) `[CU 2026 Final Q2(a) (= Rosen §1.1 Ex 2 style), adapted]`
@@ -48,15 +21,13 @@ each of the others is not.
 6. What is your roll number?
 
 ## Q2. Converse, contrapositive, inverse (3 marks) `[CU 2024 Final Q1(c) and CU 2023 Final Q1(a) (= Rosen §1.1 Ex 29), adapted]`
-For each statement, first write it in the form "if $p$, then $q$" (name $p$ and $q$). Then state its **converse**,
-**contrapositive** and **inverse** in English.
+For each statement, first write it in the form “if $p$, then $q$” (name $p$ and $q$). Then state its **converse**,
+**contrapositive** and **inverse** in English. Finally, say which of the three new statements is logically equivalent
+to the original, and which two are equivalent to each other.
 
 (i) *"A triangle is equilateral only if all three of its angles are $60^\circ$."*
 
 (ii) *"The match is cancelled whenever it rains."*
-
-Finally, say which of the three new statements is logically equivalent to the original, and which two are equivalent
-to each other. **[1.5 + 1.5]**
 
 ## Q3. Truth table (2 marks) `[CU 2023 Final Q1(b), adapted]`
 Construct the truth table of
@@ -111,11 +82,11 @@ give a one-line reason (a truth table is allowed but not required). ($\oplus$ is
 6. $\neg\big(P \rightarrow (Q \rightarrow P)\big)$
 
 ## Q7. Predicates and single quantifiers (3 marks) `[Rosen 8e §1.4 Ex 12 and Ex 25, adapted]`
-(a) Let $Q(x)$ be the statement "$x + 2 > 3x$", where the domain is all integers. Find the truth values of
+(a) Let $Q(x)$ be the statement “$x + 2 > 3x$”, where the domain is all integers. Find the truth values of
 $Q(0)$, $Q(1)$, $Q(-2)$, $\exists x\, Q(x)$ and $\forall x\, Q(x)$. For the two quantified statements, give a witness
 or a counterexample. **[1.5]**
 
-(b) Let $S(x)$ be "$x$ is a student in your batch", $P(x)$ be "$x$ is punctual" and $B(x)$ be "$x$ rides a bicycle",
+(b) Let $S(x)$ be “$x$ is a student in your batch”, $P(x)$ be “$x$ is punctual” and $B(x)$ be “$x$ rides a bicycle”,
 with the domain all people. Translate into logical expressions: **[1.5]**
 1. No student in your batch is punctual.
 2. Not every student in your batch is punctual.
@@ -123,8 +94,11 @@ with the domain all people. Translate into logical expressions: **[1.5]**
 
 ---
 
-### Further reading
-- Rosen 8e §1.1 (PDF 24–39), §1.3 (PDF 49–62), §1.4 (PDF 63–82). Even-numbered answers in RosenSol.
-- MCS §3.1–3.5 (PDF 56–71) for the "valid / satisfiable" view used in Q5–Q6.
-- Where this is used later: conditions in C `if` statements (Week 2), De Morgan in program logic, Boolean algebra and
-  logic gates in CSE 111, SAT solvers and program verification in algorithms and theory courses.
+## Submission
+Write your answers in one Word file named `pset-mat133.docx`. Photographs of handwritten working may be pasted into it. Begin it with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop everything in the `inbox` folder and type `/inbox`.
+
+## Reading
+Rosen 8e: 1.1, 1.3 and 1.4. *Mathematics for Computer Science* (2018): 3.1 to 3.5 for Q5 and Q6.
+
+## Where this leads
+Conditions in C, logic gates in CSE 111, and program verification in the algorithms courses.

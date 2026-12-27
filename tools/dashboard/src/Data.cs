@@ -152,7 +152,7 @@ namespace Dashboard
                 r.Date = dm.Value;
                 DateTime dt = DateTime.ParseExact(r.Date, "yyyy-MM-dd", CultureInfo.InvariantCulture);
                 r.Weekday = dt.ToString("ddd", CultureInfo.InvariantCulture);
-                r.Block = day <= 25 ? 1 : day <= 46 ? 2 : 3;
+                r.Block = day <= 21 ? 1 : day <= 42 ? 2 : 3;
                 r.Subjects = Get(cells, map, "subj");
                 r.Goal = Get(cells, map, "goal");
                 r.Why = Get(cells, map, "why");
@@ -192,7 +192,7 @@ namespace Dashboard
         // ---------- schedule/week-NN.md ----------
         void ReadWeeks()
         {
-            string dir = Path.Combine(Root, "schedule");
+            string dir = Path.Combine(Root, "schedule", "src");
             if (!Directory.Exists(dir)) return;
             foreach (var f in Directory.GetFiles(dir, "week-*.md").OrderBy(x => x))
             {
@@ -203,7 +203,7 @@ namespace Dashboard
                 w.Name = "Week " + w.Number;
                 string text = File.ReadAllText(f, Encoding.UTF8).Replace("\r", "");
                 var lines = text.Split('\n');
-                var due = Regex.Match(lines[0], @"due \w+ (\d{4}-\d{2}-\d{2})");
+                var due = Regex.Match(text, @"^duedate:\s*(\d{4}-\d{2}-\d{2})", RegexOptions.Multiline);
                 w.Due = due.Success ? due.Groups[1].Value : "";
                 Weeks.Add(w);
             }
@@ -304,13 +304,15 @@ namespace Dashboard
         void ReadPlan()
         {
             if (TodayRec == null) return;
-            string rel = Path.Combine("schedule", string.Format("day-{0:00}.txt", TodayRec.Day));
+            string rel = Path.Combine("schedule", "src", string.Format("day-{0:00}.md", TodayRec.Day));
             string text = Read(rel);
             if (text == "") return;
-            string pdf = Path.Combine(Root, Path.ChangeExtension(rel, ".pdf"));
+            string pdf = Path.Combine(Root, "schedule", string.Format("day-{0:00}.pdf", TodayRec.Day));
             PlanPdf = File.Exists(pdf) ? pdf : Path.Combine(Root, rel);
             var lines = text.Replace("\r", "").Split('\n');
-            PlanTitle = lines[0].TrimStart('#', ' ');
+            var ttl = Regex.Match(text, @"^title:\s*(.+)$", RegexOptions.Multiline);
+            var when = Regex.Match(text, @"^left:\s*(.+)$", RegexOptions.Multiline);
+            PlanTitle = ttl.Success ? ttl.Groups[1].Value.Trim() + (when.Success ? " · " + when.Groups[1].Value.Trim() : "") : lines[0].TrimStart('#', ' ');
             // Layout since 2026-12-14: "**Today: C, then MAT 135**" and an "At a glance" table whose
             // "By tonight you can" row holds one goal per subject column.
             var today = Regex.Match(text, @"\*\*Today:\s*(.+?)\*\*");

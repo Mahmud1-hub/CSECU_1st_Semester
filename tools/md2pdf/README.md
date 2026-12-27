@@ -13,6 +13,12 @@ node tools/md2pdf/md2pdf.mjs --html x.md        # also keep x.html next to it, t
 
 First run on a fresh clone: `cd tools/md2pdf && npm install`.
 
+## Two looks
+- **Papers and sheets** (`paper.css`): files whose front matter says `layout: paper` or `layout: sheet` are set like a CU semester-final
+  question paper: boxed small-caps heading, italic instructions, Q1 / a) / i. labels, marks in the right-hand margin. They live in `src/`
+  folders and print one level up, so `schedule/` and `assessments/Wnn/` show only PDFs. Conventions: CLAUDE.md, "Papers and PDFs".
+- **Everything else** (`academic.css`): an article-style page beside the `.md`. `pdf: no` in the front matter means never printed.
+
 ## What it does
 1. Parses GitHub-flavoured Markdown with `marked`; `$...$` and `$$...$$` maths with KaTeX;
    code blocks are highlighted with `highlight.js` (muted print colours).

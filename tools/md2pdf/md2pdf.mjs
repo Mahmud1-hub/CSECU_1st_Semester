@@ -7,6 +7,13 @@
 //   add --html to keep the intermediate HTML next to the PDF (for debugging the layout)
 //
 // The PDF is written next to the .md with the same name. PDFs are git-ignored (regenerable).
+// A source kept in a folder called src/ prints one level up (schedule/src/day-01.md -> schedule/day-01.pdf), so the
+// student's folder shows only PDFs.
+//
+// Front matter chooses the look:   layout: paper   question paper (Q1, a), marks in the margin)
+//                                  layout: sheet   day plan, week plan, lab sheet (steps "A1. ..." with a tick box or marks)
+//                                  pdf: no         source only, never printed
+// Without front matter a file is typeset as an article (academic.css).
 import { Marked } from "marked";
 import markedKatex from "marked-katex-extension";
 import hljs from "highlight.js";
@@ -24,7 +31,7 @@ const EDGE_CANDIDATES = [
 ];
 
 // Files that are configuration for agents/tools, not reading material.
-const EXCLUDE = [/^CLAUDE\.md$/i, /^\.claude\//, /^tools\//, /^library\//];
+const EXCLUDE = [/^CLAUDE\.md$/i, /^\.claude\//, /^tools\//, /^library\//, /^archive\//];
 
 const COURSES = {
   CSE_111: "CSE 111 · Introduction to Computer Science",
@@ -58,6 +65,23 @@ function slugify(text) {
   return text.toLowerCase().replace(/<[^>]+>/g, "").replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
 }
 
+// schedule/src/day-01.md -> schedule/day-01.pdf; anything else -> the same folder.
+function pdfPathFor(md) {
+  const dir = path.dirname(md);
+  return path.join(path.basename(dir) === "src" ? path.dirname(dir) : dir, path.parse(md).name + ".pdf");
+}
+
+function frontMatter(src) {
+  const m = src.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/);
+  const meta = {};
+  if (!m) return { meta, text: src };
+  for (const ln of m[1].split(/\r?\n/)) {
+    const kv = ln.match(/^(\w+):\s*(.*)$/);
+    if (kv) meta[kv[1]] = kv[2].trim();
+  }
+  return { meta, text: src.slice(m[0].length) };
+}
+
 // ---------- Markdown -> HTML ----------
 function renderMarkdown(src, mdDir) {
   const headings = [];
@@ -69,7 +93,7 @@ function renderMarkdown(src, mdDir) {
     walkTokens(token) {
       if (token.type === "text" && !token.tokens && typeof token.text === "string") {
         token.text = token.text
-          .replace(/(^|[\s(\[{—–-])"/g, "$1“").replace(/"/g, "”")
+          .replace(/(^|[\s(\[{—–-])"(?=\S)(?!\s*[(),.;:])/g, "$1“").replace(/"/g, "”")
           .replace(/(^|[\s(\[{—–-])'/g, "$1‘").replace(/'/g, "’");
       }
     },
@@ -114,8 +138,123 @@ function renderMarkdown(src, mdDir) {
   return { html, headings };
 }
 
+// ---------- question papers and sheets (paper.css) ----------
+const PART = /^\((i{1,3}|iv|v|vi{0,3}|[a-h])\)\s+/;      // (a) ... or (i) ... at the start of a line
+const STEP = /^([A-HV]\d+)\.\s+/;                       // A1. ... or V3. ...
+const MARK = /\s*\*\*\[([\d.+ ]+)\]\*\*/;               // **[1.5]**
+const TAG = /\s*`\[([^`]+)\]`/;                          // `[CU 2025 Final Q1(a), adapted]`
+
+function buildPaper(mdPath, meta, text) {
+  const md = (t) => renderMarkdown(t.trim() + "\n", path.dirname(mdPath)).html;
+  const inline = (t) => md(t || "").replace(/^<p>|<\/p>\s*$/g, "");
+  const basis = [];
+  const isPaper = meta.layout === "paper";
+
+  // Split into blocks: question headings, other headings, parts, steps, running text. Code fences are never split.
+  const blocks = [];
+  let cur = { kind: "text", lines: [] }, fence = false, inAfter = false;
+  const start = (b) => { blocks.push(cur); cur = Object.assign({ lines: [], after: inAfter }, b); };
+  for (const ln of text.replace(/\r/g, "").split("\n")) {
+    if (/^\s*```/.test(ln)) { fence = !fence; cur.lines.push(ln); continue; }
+    if (fence) { cur.lines.push(ln); continue; }
+    if (/^---\s*$/.test(ln)) { inAfter = true; start({ kind: "text" }); continue; }
+    const q = isPaper && !inAfter && ln.match(/^## Q(\d+)\.\s*(.*)$/);
+    if (q) {
+      const tag = q[2].match(TAG), marks = q[2].match(/\((\d+(?:\.\d+)?) marks?\)/);
+      if (tag) basis.push(["Q" + q[1], tag[1].replace(/\*/g, "")]);
+      start({ kind: "q", n: q[1], marks: marks ? marks[1] : "" });
+      continue;
+    }
+    if (/^#{2,3} /.test(ln)) { start({ kind: "h" }); cur.lines.push(ln); start({ kind: "text" }); continue; }
+    const p = isPaper && !inAfter && ln.match(PART);
+    if (p) { start({ kind: "part", label: p[1] }); cur.lines.push(ln.slice(p[0].length)); continue; }
+    const s = !inAfter && ln.match(STEP);
+    if (s) { start({ kind: "step", label: s[1] }); cur.lines.push(ln.slice(s[0].length)); continue; }
+    cur.lines.push(ln);
+  }
+  blocks.push(cur);
+
+  let main = "", after = "", open = false, qn = null;
+  const row = (cls, n, l, t, m) => `<div class="r ${cls}">${n ? `<div class="n">Q${n}</div>` : ""}` +
+    `${l ? `<div class="l">${l}</div>` : ""}<div class="t">${t}</div>${m ? `<div class="m">${esc(m)}</div>` : ""}</div>\n`;
+  const closeQ = () => { if (open) { main += "</div>\n"; open = false; } };
+  for (let i = 0; i < blocks.length; i++) {
+    const b = blocks[i];
+    let t = b.lines.join("\n").trim();
+    if (b.after) { after += t ? md(t) : ""; continue; }
+    if (b.kind === "q") {
+      closeQ(); open = true; main += `<div class="q">`;
+      // Marks go beside each part when the parts carry them, otherwise beside the question.
+      let partMarks = MARK.test(t);
+      for (let j = i + 1; j < blocks.length && blocks[j].kind === "part"; j++) partMarks = partMarks || MARK.test(blocks[j].lines.join("\n"));
+      const own = t.match(MARK);
+      t = t.replace(MARK, "");
+      qn = { n: b.n, printed: false };
+      if (t) { main += row(t.length < 450 ? "stem short" : "stem", b.n, "", md(t), own ? own[1].replace(/ /g, "") : partMarks ? "" : b.marks); qn.printed = true; }
+      else if (!partMarks) qn.total = b.marks;
+      continue;
+    }
+    if (b.kind === "part") {
+      const m = t.match(MARK), tag = t.match(/\s*`\[((?:CU|MIT|King|Rosen|Floyd|Thomas)[^`]+)\]`/);
+      if (tag) basis.push([`Q${qn.n}(${b.label})`, tag[1].replace(/\*/g, "")]);
+      t = t.replace(MARK, "").replace(tag ? tag[0] : "\u0000", "");
+      const label = /^[ivx]+$/.test(b.label) ? b.label + "." : b.label + ")";
+      main += row(t.length < 600 ? "short" : "", qn.printed ? "" : qn.n, label, md(t), m ? m[1].replace(/ /g, "") : qn.printed ? "" : qn.total || "");
+      qn.printed = true;
+      continue;
+    }
+    if (b.kind === "step") {
+      const m = t.match(MARK);
+      t = t.replace(MARK, "");
+      main += `<div class="s${t.length < 450 ? " short" : ""}"><div class="l">${b.label}.</div><div class="t">${md(t)}</div>` +
+        `<div class="m">${m ? esc(m[1]) : meta.ticks === "yes" && !b.label.startsWith("V") ? '<span class="tick"></span>' : ""}</div></div>\n`;
+      continue;
+    }
+    if (b.kind === "h") closeQ();
+    if (t) main += md(t);
+  }
+  closeQ();
+  main = main.replace(/<span class="box">[☑☐]<\/span>/g, '<span><span class="tick"></span></span>')
+             .replace(/(<li class="task"><span><span class="tick"><\/span><\/span>)([\s\S]*?)<\/li>/g, "$1<div>$2</div></li>");
+  if (basis.length) {
+    after += `<h2>Sources</h2><p>${basis.map(([q, b]) => `${esc(q)}: ${esc(b).replace(/&quot;(.*?)&quot;/g, "“$1”")}`).join("; ")}.</p>`;
+  }
+  // Local SVG figures are inlined so their labels use the paper's font.
+  main = main.replace(/<p><img src="([^"]+\.svg)"[^>]*><\/p>/g, (_, f) =>
+    `<figure class="fig">${fs.readFileSync(path.join(path.dirname(mdPath), f), "utf8")}</figure>`);
+
+  // Week lists tick items with ✅ / ⬜; tables with blank cells are for filling in, so they get ruled cells;
+  // short code never breaks across lines.
+  const finish = (h) => h.replace(/<td>⬜<\/td>/g, '<td class="tk"><span class="tick"></span></td>')
+    .replace(/<td>✅<\/td>/g, '<td class="tk"><span class="tick done"></span></td>')
+    .replace(/<li>⬜ ?/g, '<li class="task"><span><span class="tick"></span></span><span>').replace(/<li>✅ ?/g, '<li class="task"><span><span class="tick done"></span></span><span>')
+    .replace(/<table>(?=(?:(?!<\/table>)[\s\S])*<td><\/td>)/g, meta.grid === "no" ? "<table>" : '<table class="grid">')
+    .replace(/<code>([^<]{1,26})<\/code>/g, '<code class="nb">$1</code>');
+  main = finish(main);
+  const pair = (a, b) => a || b ? `<div class="row${a && b ? "" : " center"}">${a ? `<span>${inline(a)}</span>` : ""}${b ? `<span>${inline(b)}</span>` : ""}</div>` : "";
+  const css = (...p) => `<link rel="stylesheet" href="${pathToFileURL(path.join(HERE, ...p)).href}">`;
+  return `<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>${esc(meta.title || path.parse(mdPath).name)}</title>
+<base href="${pathToFileURL(path.dirname(mdPath) + path.sep).href}">
+${css("node_modules", "katex", "dist", "katex.min.css")}
+${css("paper.css")}
+</head><body>
+<header class="head">
+  ${meta.top ? `<div class="top">${inline(meta.top)}</div>` : ""}
+  <div class="main">${inline(meta.title)}</div>
+  ${pair(meta.left, meta.right)}
+  ${pair(meta.left2, meta.right2)}
+</header>
+${meta.instructions ? `<div class="instr">${inline(meta.instructions)}</div>` : '<div style="height:6mm"></div>'}
+<main>${main}</main>
+${after ? `<section class="after">${after}</section>` : ""}
+</body></html>`;
+}
+
 function buildHtml(mdPath) {
-  const src = fs.readFileSync(mdPath, "utf8");
+  const { meta, text: src } = frontMatter(fs.readFileSync(mdPath, "utf8"));
+  if (meta.layout) return buildPaper(mdPath, meta, src);
   const relPath = rel(mdPath);
   const { html: bodyRaw, headings } = renderMarkdown(src, path.dirname(mdPath));
 
@@ -210,11 +349,11 @@ function printPdf(edge, htmlPath, pdfPath, profileDir) {
 
 // ---------- file selection ----------
 function studyMarkdownFiles() {
-  // Markdown files, plus the day plans (schedule/day-NN.txt), which are written as Markdown-flavoured plain text
-  const out = execFileSync("git", ["ls-files", "--cached", "--others", "--exclude-standard", "*.md", "schedule/day-*.txt"], { cwd: ROOT, encoding: "utf8" });
+  const out = execFileSync("git", ["ls-files", "--cached", "--others", "--exclude-standard", "*.md"], { cwd: ROOT, encoding: "utf8" });
   return out.split(/\r?\n/).filter(Boolean)
     .filter((f) => !EXCLUDE.some((re) => re.test(f)))
-    .map((f) => path.join(ROOT, f));
+    .map((f) => path.join(ROOT, f))
+    .filter((f) => fs.existsSync(f) && frontMatter(fs.readFileSync(f, "utf8")).meta.pdf !== "no");
 }
 
 function main() {
@@ -226,9 +365,10 @@ function main() {
   let files = explicit.length ? explicit : studyMarkdownFiles();
   if (!explicit.length && !all) {
     files = files.filter((f) => {
-      const pdf = f.replace(/\.(md|txt)$/i, ".pdf");
+      const pdf = pdfPathFor(f);
       return !fs.existsSync(pdf) || fs.statSync(pdf).mtimeMs < Math.max(fs.statSync(f).mtimeMs,
-        fs.statSync(path.join(HERE, "academic.css")).mtimeMs, fs.statSync(fileURLToPath(import.meta.url)).mtimeMs);
+        fs.statSync(path.join(HERE, "academic.css")).mtimeMs,
+        fs.statSync(path.join(HERE, "paper.css")).mtimeMs, fs.statSync(fileURLToPath(import.meta.url)).mtimeMs);
     });
   }
   if (!files.length) { console.log("All PDFs are up to date."); return; }
@@ -238,9 +378,9 @@ function main() {
   const profile = path.join(work, "profile");
   let ok = 0, failed = 0;
   for (const md of files) {
-    const pdf = md.replace(/\.(md|txt)$/i, ".pdf");
+    const pdf = pdfPathFor(md);
     try {
-      if (pdf === md) throw new Error("only .md and .txt files can be converted");
+      if (!/\.(md|txt)$/i.test(md)) throw new Error("only .md and .txt files can be converted");
       const html = buildHtml(md);
       const mathErrors = (html.match(/class="katex-error"[^>]*title="([^"]*)"/g) || []);
       const htmlPath = keepHtml ? md.replace(/\.(md|txt)$/i, ".html") : path.join(work, path.parse(md).name + ".html");

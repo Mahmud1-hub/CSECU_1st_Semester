@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 190" width="105mm" fill="none" stroke="#000" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M50 82V30H95l4-8 8 16 8-16 8 16 8-16 8 16 4-8H215l4-8 8 16 8-16 8 16 8-16 8 16 4-8H320V68l-8 4 16 8-16 8 16 8-16 8 16 8-8 4V160H50V96"/>
+<path d="M32 82H68M40 96H60"/>
+<path d="M185 160v10M173 170h24M178 175h14M182 180h6"/>
+<g fill="#000" stroke="none" font-family="KaTeX_Main, 'Times New Roman', serif" font-size="13">
+<text x="22" y="76">+</text><text x="24" y="108">−</text>
+<text x="74" y="94"><tspan font-style="italic">E</tspan> = 54 V</text>
+<text x="121" y="14" text-anchor="middle"><tspan font-style="italic">R</tspan><tspan font-size="9" dy="3">1</tspan><tspan dy="-3"> = 10 Ω</tspan></text>
+<text x="241" y="14" text-anchor="middle"><tspan font-style="italic">R</tspan><tspan font-size="9" dy="3">2</tspan><tspan dy="-3"> = 18 Ω</tspan></text>
+<text x="306" y="96" text-anchor="end"><tspan font-style="italic">R</tspan><tspan font-size="9" dy="3">3</tspan><tspan dy="-3"> = 8 Ω</tspan></text>
+</g></svg>

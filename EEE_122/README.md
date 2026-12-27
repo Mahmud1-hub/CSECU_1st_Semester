@@ -3,7 +3,7 @@
 Lab, 1 credit. Run on simulators (Falstad CircuitJS, LTspice, Tinkercad). Paired with [`../EEE_121/`](../EEE_121/README.md); lab time is inside the EEE budget of about 45 × 25 min.
 Source map and lab plan: [`../EEE_121/research/source-map.md`](../EEE_121/research/source-map.md) §6. Report template: [`lab-report-template.md`](lab-report-template.md).
 
-**Status: Block 1 starts Sat 2026-12-05.**
+**Status: Block 1 starts Mon 2026-12-28.**
 
 ## Lab outcomes (OBE outline, week plan)
 1. Measure V, I, R and verify Ohm's law.

@@ -1,44 +1,12 @@
-# W01 Problem Set: C Programming (counts for CSE 113)
-
-| | |
-|---|---|
-| Programme week | W01 (Days 1–11) |
-| Released | Day 1, Sat 2026-12-05 |
-| **Due** | **Sun 2026-12-20, 23:59** (re-dated 2026-12-14, syllabus v1.1) |
-| Units | C-1.1 toolchain and compile cycle · C-1.2 identifiers, types, constants, `sizeof` · C-1.3 `printf`/`scanf` · C-1.4 (first part) arithmetic operators, `/` and `%` on integers, simple assignment |
-| Marks | 20 (CSE 113 problem-set component, 25% of the course). The lab programs are separate: see `lab-c.md` (CSE 114) |
-| Expected time | about 60–75 minutes |
-
-**When to work on it:** see `schedule/week-01.md` (you pace the days within the week); finish by the due date.
-
-**Only Week 1 C is needed.** No question needs `if`, loops, `++`/`--`, logical operators, `?:` or casts. Do not use
-them in your programs either: the point is to see how far `/`, `%` and assignment can take you.
-
-## Rules
-- **Open book, open notes, compiler allowed.** For the "predict the output" questions (Q2–Q5), **write your prediction
-  first, by hand, with a short trace**, then run the code to check. If the run disagrees, keep your original prediction
-  in the submission, add the real output, and explain the difference. Honest corrections earn method marks; a prediction
-  silently copied from the run does not.
-- **Own work.** Do not copy a worked solution (solutions sites, AI-generated code). Hints from Claude are allowed and
-  never penalised, but must be declared.
-- **Programs (Q6, Q7):** compile with `gcc -Wall -Wextra -std=c17 -o name name.c` in Git Bash. A program that does not
-  compile, or compiles with warnings, loses marks. Put the source code **and** the terminal output of the listed test
-  runs into your submission.
-- **Late work:** up to 24 h late costs 20%; after that 0 (unless a declared breather moved the deadline).
-- **Submit** as `assessments/W01/submissions/pset-c.md`. You may also keep the `.c` files in
-  `assessments/W01/submissions/pset-c/` (never commit `.exe` files; `.gitignore` already blocks them).
-
-Paste this at the top of your submission:
-```
-I worked on this myself, within the stated rules.
-Hints used: none | Q3 (asked for a hint on …)
-Time taken: …
-```
-
-**Basis tags.** `original` = the CU question unchanged; `adapted` = values or context changed, same method and level.
-Mix in this set: CU style 12 marks (60%), top-university style 5 marks (25%), textbook 3 marks (15%).
-All outputs are for our toolchain: LLVM-MinGW `gcc` (clang) on 64-bit Windows, where `int` is 4 bytes and `double` is 8.
-
+---
+layout: paper
+top: First Semester B.Sc. Engineering, Rebuild Programme
+title: CSE 113 (Structured Programming)
+left: Problem Set 1
+right: Marks: 20
+left2: Due: Sunday, 3 January 2027
+right2: Time: about 75 minutes
+instructions: Answer all seven questions. Open book; the compiler is allowed. In Q2 to Q5 write your prediction by hand first, then run the code and explain any difference. Use no `if`, loop, cast or `?:` anywhere in this set. Figures in the right-hand margin indicate full marks.
 ---
 
 ## Q1. Theory one-liners (5 marks) `[CU 2020 Final Q1(a), Q1(b), Q1(d); CU previous-year paper Q4(b), adapted]`
@@ -172,9 +140,12 @@ instead?
 
 ---
 
-### Further reading
-- King Ch 2 (PDF 38–57) for Q1; Ch 3 (PDF 66–81) for Q3; Ch 4 §4.1–4.2 (PDF 82–92) for Q2, Q4, Q6, Q7;
-  Ch 7 §7.1–7.3 and §7.6 (PDF 154–171, 180) for types, ranges and `sizeof`.
-- Balagurusamy Ch 2–4 (PDF 34–123) for more drill in the CU style.
-- Where this is used later: `/` and `%` drive digit problems, base conversion and hashing (MAT 133 number theory,
-  Data Structures); integer vs floating-point behaviour matters in every numerical course and in Computer Architecture.
+## Submission
+Write your answers in one Word file named `pset-c.docx`, and put `change.c` and `idcode.c` beside it. Begin it with three lines: *I worked on this myself, within the stated rules. Hints used: … Time taken: …* Drop everything in the `inbox` folder and type `/inbox`.
+All outputs are for this PC: 64-bit Windows, where `int` is 4 bytes and `double` is 8. Compile with `gcc -Wall -Wextra -std=c17 -o name name.c`; warnings lose marks.
+
+## Reading
+King 2e: chapter 2 for Q1; chapter 3 for Q3; 4.1 and 4.2 for Q2, Q4, Q6 and Q7; 7.1 to 7.3 and 7.6 for types and `sizeof`.
+
+## Where this leads
+The operators `/` and `%` drive digit problems, base conversion and hashing; integer and floating-point behaviour matters in every numerical course.
