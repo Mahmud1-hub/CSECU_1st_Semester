@@ -1,11 +1,12 @@
 ---
+pdf: no
 layout: sheet
 ticks: yes
 top: First Semester B.Sc. Engineering, Rebuild Programme
 title: EEE 122 (Electrical Engineering Lab)
 left: Lab Sheet 1 (L-1.1)
 right: Marks: 20
-left2: Due: Friday, 1 January 2027
+left2: Due: (set when taken)
 right2: Ohm's Law
 instructions: Complete Parts A to D in the simulators and write one report. Record every reading with its unit, to three significant figures. Marks: correctness 9, design 4, style 2, viva answers 5.
 ---

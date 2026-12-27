@@ -1,12 +1,12 @@
 ---
 layout: sheet
 duedate: 2027-01-01
-sets: C 1, MAT 135 1, MAT 133 1, EEE 1
+sets: C 1, MAT 135 1, MAT 133 1, CSE 111 1
 top: First Semester B.Sc. Engineering, Rebuild Programme
 title: Week 1
 left: Monday 28 December to Friday 1 January
 right: Days 1 to 5
-instructions: Four courses, two a day, about 16 hours in all. Do as much each day as you wish; hand in the graded items by Friday at 23:59. Numbers in brackets are page numbers of the PDF file.
+instructions: Four courses, two a day, about 14 hours in all. Do as much each day as you wish; hand in the graded items by Friday at 23:59. Numbers in brackets are page numbers of the PDF file.
 ---
 
 <!-- Routing for /inbox (not printed): C code -> CSE_113/code/W01/ ; exercises -> <COURSE>/practice/W01-<unit>.md ;
@@ -19,9 +19,9 @@ Dashboard reads: duedate above, the "| ⬜ |" / "| ✅ |" rows, and headings tha
 | Day | Subjects |
 |---|---|
 | 1, Monday | C and MAT 135 |
-| 2, Tuesday | MAT 133 and EEE |
+| 2, Tuesday | MAT 133 and CSE 111 |
 | 3, Wednesday | C and MAT 135 |
-| 4, Thursday | MAT 133 and EEE |
+| 4, Thursday | MAT 133 and CSE 111 |
 | 5, Friday | C and MAT 135; hand in the week |
 
 Any two courses on any day will do. Items marked * may move to a later week; nothing graded depends on them.
@@ -36,7 +36,7 @@ Watch a lecture before or after its reading, and pause to try things yourself.
 | MAT 135 | [Lecture 3: Inverse Functions](https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/resources/lecture-3-inverse-functions/) (40 min) | Herbert Gross, MIT |
 | MAT 135 | [Lecture 4: Derivatives and Limits](https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/resources/lecture-4-derivatives-and-limits/); [Lecture 5: A More Rigorous Approach to Limits](https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/resources/lecture-5-a-more-rigorous-approach-to-limits/) | Herbert Gross, MIT |
 | MAT 133 | [Discrete Math I (Rosen)](https://www.youtube.com/playlist?list=PLl-gb0E4MII28GykmtuBXNUNoej-vY5Rz), the videos for 1.1, 1.3 and 1.4 | SawFin Mathematics |
-| EEE | [Circuits and Electronics, Lecture 1](https://www.youtube.com/watch?v=AfQxyVuLeCs) | Anant Agarwal, MIT |
+| CSE 111 | [CS50x, Lecture 0](https://www.youtube.com/watch?v=UuIEbpQms8o), from 0:16 to 1:09: binary, text, images, algorithms | David Malan, Harvard |
 
 ## C (CSE 113 and 114)
 
@@ -75,16 +75,14 @@ Watch a lecture before or after its reading, and pause to try things yourself.
 | ⬜ | D-1.3 | Predicates and single quantifiers | Rosen 1.4 (63–70) |
 | ⬜ | graded | Problem Set 1 | `pset-mat133.pdf` |
 
-## EEE (EEE 121 and 122)
+## CSE 111 (Introduction to Computer Science)
 
 | | Unit | Work | Source |
 |---|---|---|---|
-| ⬜ | E-1.1 | Charge, voltage, current, resistance; six problems* | Floyd 2-2 to 2-6 (43–69); problems (86–90) |
-| ⬜ | E-1.2 | Ohm's law; problems 1–27, odd | Floyd 3-1 to 3-4 (94–104); problems (112–116) |
-| ⬜ | E-1.2 | Power, energy, rating; problems 1–25, odd | Floyd 4 (120–129); problems (138–139) |
-| ⬜ | E-1.3 | Series circuits, KVL; 1–14 and 32–40, odd | Floyd 5-1 to 5-4 (143–154), 5-6 (158–161); problems (185–192) |
-| ⬜ | L-1.1 | Lab Sheet 1: Ohm's law in the simulators (graded) | `lab-eee.pdf` |
-| ⬜ | graded | Problem Set 1 | `pset-eee.pdf` |
+| ⬜ | I-1.1, I-1.2 | Data, information, code; abstraction; generations | Franchitti 1.1 (20–29); Forouzan 1.4 (29–31); Kernighan 3.4 (65–67) |
+| ⬜ | I-1.3 | Computational thinking; flowchart and pseudocode for a prime test | Franchitti 2.1 (50–62); Forouzan 8.3 (236–240) |
+| ⬜ | I-1.4 | Number systems; ten of P2-1 to P2-27 | Forouzan 2.2 (38–54); problems (58–62) |
+| ⬜ | graded | Problem Set 1 | `pset-cse111.pdf` |
 
 ## Closing the week
 
