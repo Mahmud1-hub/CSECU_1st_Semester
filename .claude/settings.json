@@ -9,6 +9,11 @@
             "type": "command",
             "command": "\"$CLAUDE_PROJECT_DIR/tools/dashboard/bin/Dashboard.exe\" --detach --morning --once 2>/dev/null || true",
             "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "python -I \"$CLAUDE_PROJECT_DIR/tools/progress.py\" --hook 2>/dev/null || true",
+            "timeout": 10
           }
         ]
       }

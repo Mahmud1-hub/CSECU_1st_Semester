@@ -1,11 +1,12 @@
 ---
 layout: sheet
-duedate: 2027-01-03
+duedate: 2027-01-01
+sets: C 1, MAT 135 1, MAT 133 1, EEE 1
 top: First Semester B.Sc. Engineering, Rebuild Programme
 title: Week 1
-left: Monday 28 December to Sunday 3 January
-right: Days 1 to 7
-instructions: Finish the list by Sunday at 23:59, in any order. It is about 21 hours of work, or three hours a day. Numbers in brackets are page numbers of the PDF file.
+left: Monday 28 December to Friday 1 January
+right: Days 1 to 5
+instructions: Four courses, two a day, about 16 hours in all. Do as much each day as you wish; hand in the graded items by Friday at 23:59. Numbers in brackets are page numbers of the PDF file.
 ---
 
 <!-- Routing for /inbox (not printed): C code -> CSE_113/code/W01/ ; exercises -> <COURSE>/practice/W01-<unit>.md ;
@@ -19,13 +20,23 @@ Dashboard reads: duedate above, the "| ⬜ |" / "| ✅ |" rows, and headings tha
 |---|---|
 | 1, Monday | C and MAT 135 |
 | 2, Tuesday | MAT 133 and EEE |
-| 3, Wednesday | C and CSE 111 |
-| 4, Thursday | MAT 135 and CSE 116 |
-| 5, Friday | MAT 133 and EEE |
-| 6, Saturday | C and MAT 135 |
-| 7, Sunday | CSE 111 and CSE 116; quizzes |
+| 3, Wednesday | C and MAT 135 |
+| 4, Thursday | MAT 133 and EEE |
+| 5, Friday | C and MAT 135; hand in the week |
 
-If the week runs heavy, the items marked * may move to Week 2. Nothing graded depends on them.
+Any two courses on any day will do. Items marked * may move to a later week; nothing graded depends on them.
+
+## Lectures for the week
+
+Watch a lecture before or after its reading, and pause to try things yourself.
+
+| | Lecture | Teacher |
+|---|---|---|
+| C | [CS50x, Lecture 1: C](https://www.youtube.com/watch?v=SlqjA04_dpk) (2 h 30 min, in parts) | David Malan, Harvard |
+| MAT 135 | [Lecture 3: Inverse Functions](https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/resources/lecture-3-inverse-functions/) (40 min) | Herbert Gross, MIT |
+| MAT 135 | [Lecture 4: Derivatives and Limits](https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/resources/lecture-4-derivatives-and-limits/); [Lecture 5: A More Rigorous Approach to Limits](https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/resources/lecture-5-a-more-rigorous-approach-to-limits/) | Herbert Gross, MIT |
+| MAT 133 | [Discrete Math I (Rosen)](https://www.youtube.com/playlist?list=PLl-gb0E4MII28GykmtuBXNUNoej-vY5Rz), the videos for 1.1, 1.3 and 1.4 | SawFin Mathematics |
+| EEE | [Circuits and Electronics, Lecture 1](https://www.youtube.com/watch?v=AfQxyVuLeCs) | Anant Agarwal, MIT |
 
 ## C (CSE 113 and 114)
 
@@ -75,26 +86,9 @@ If the week runs heavy, the items marked * may move to Week 2. Nothing graded de
 | ⬜ | L-1.1 | Lab Sheet 1: Ohm's law in the simulators (graded) | `lab-eee.pdf` |
 | ⬜ | graded | Problem Set 1 | `pset-eee.pdf` |
 
-## CSE 111 (Introduction to Computer Science)
-
-| | Unit | Work | Source |
-|---|---|---|---|
-| ⬜ | I-1.1, I-1.2 | Data, information, code; abstraction; generations | Franchitti 1.1 (20–29); Forouzan 1.4 (29–31); Kernighan 3.4 (65–67) |
-| ⬜ | I-1.3 | Computational thinking; flowchart and pseudocode for a prime test | Franchitti 2.1 (50–62); Forouzan 8.3 (236–240) |
-| ⬜ | I-1.4 | Number systems; ten of P2-1 to P2-27 | Forouzan 2.2 (38–54); problems (58–62) |
-| ⬜ | graded | Problem Set 1 | `pset-cse111.pdf` |
-
-## CSE 116 (Software Tools Lab)
-
-| | Unit | Work | Source |
-|---|---|---|---|
-| ⬜ | T-1.5 | Part A: moving around the filesystem | Kernighan and Pike 1.2–1.3 (23–38) |
-| ⬜ | T-1.8 | Part B: Git in a throwaway repository | *Pro Git* 1.1–1.7, 2.1–2.2 |
-| ⬜ | T-1.8 | Parts C and D: the programme repository; the shell | *Pro Git* 2.5; Missing Semester, lecture 1 |
-| ⬜ | graded | Lab Sheet 1, viva V1–V10 | `lab-cse116.pdf` |
-
 ## Closing the week
 
-- ⬜ Six quizzes of 12 to 15 minutes, closed book. Ask for each one when its subject is finished: "release Week 1 quiz MAT 135".
-- ⬜ Redo the week's mistakes from memory, from the error logs.
-- ⬜ When everything is in, say "grade Week 1".
+- ⬜ Four quizzes of 12 to 15 minutes, closed book, each when its course is finished. Ask: "release the C quiz".
+- ⬜ Redo the week's mistakes from memory.
+
+On Saturday, 2 January, Claude marks the week, shows how every course stands, and asks which courses you want next.

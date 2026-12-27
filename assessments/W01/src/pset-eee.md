@@ -4,7 +4,7 @@ top: First Semester B.Sc. Engineering, Rebuild Programme
 title: EEE 121 (Electrical Engineering)
 left: Problem Set 1
 right: Marks: 20
-left2: Due: Sunday, 3 January 2027
+left2: Due: Friday, 1 January 2027
 right2: Time: about 75 minutes
 instructions: Answer all five questions. Open book; a calculator is allowed. Draw every circuit and mark current directions and polarities. Give units, and three significant figures unless a value is exact. Figures in the right-hand margin indicate full marks.
 ---

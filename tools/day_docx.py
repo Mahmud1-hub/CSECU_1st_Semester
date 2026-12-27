@@ -2,7 +2,7 @@
 
     python -I tools/day_docx.py schedule/src/day-01.md [out.docx]
 
-Writes inbox/day-NN.docx: a title, one heading for every step that asks for writing, and the "Tonight" headings,
+Writes inbox/day-NN.docx: a title, one heading for every step that asks for writing (not Read or Watch), and the "Tonight" headings,
 each with an empty line under it. Never overwrites a file. Standard library only.
 `--check file.docx day.md` prints "untouched" if nothing has been written in it yet, otherwise "written".
 """
@@ -29,7 +29,7 @@ def outline(md):
     for part, body in re.findall(r"^## \d+\. (Part [A-C]\. .+)\n([\s\S]*?)(?=^## )", text, re.M):
         out.append((1, plain(part)))
         for tag, step in re.findall(r"^([A-C]\d+)\. (.+)$", body, re.M):
-            if not step.startswith("**Read"):
+            if not step.startswith(("**Read", "**Watch")):
                 out.append((2, f"{tag}. " + plain(re.split(r"(?<=[a-z0-9)*`])[.:](?= |$)", step)[0]).rstrip(".,")))
     out += [(1, "Tonight"), (2, "What I learned today, from memory")]
     tonight = re.search(r"^## \d+\. Tonight\n([\s\S]*?)(?=^## |\Z)", text, re.M)

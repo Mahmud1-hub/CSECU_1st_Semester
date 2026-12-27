@@ -5,33 +5,36 @@ top: First Semester B.Sc. Engineering, Rebuild Programme
 title: Programme Calendar
 left: Begins: Monday, 28 December 2026
 right: Ends: Thursday, 18 March 2027
-instructions: Nine weeks of study in three blocks, then the final examinations. Each week's work is due on its last day at 23:59.
+instructions: Ten weeks of study, then the final examinations. Weeks run from Saturday to Friday. Each Saturday you choose the courses for the week; their work is due on Friday at 23:59.
 ---
 
 ## Dates
 
-| | Dates | Assessment |
+| | Dates | Tests, by the usual pace |
 |---|---|---|
-| Week 1 | Mon 28 December to Sun 3 January | Quizzes |
-| Week 2 | Mon 4 to Sun 10 January | Quizzes |
-| Week 3 | Mon 11 to Sun 17 January | Class Test 1 and Lab Test 1 |
-| *Rest* | Mon 18 and Tue 19 January | |
-| Week 4 | Wed 20 to Tue 26 January | Quizzes; projects begin |
-| Week 5 | Wed 27 January to Tue 2 February | Quizzes |
-| Week 6 | Wed 3 to Tue 9 February | Midterm and Lab Test 2 |
-| *Rest* | Wed 10 and Thu 11 February | |
-| Week 7 | Fri 12 to Thu 18 February | Quizzes |
-| Week 8 | Fri 19 to Thu 25 February | Quizzes |
-| Week 9 | Fri 26 February to Thu 4 March | Class Test 2 |
+| Week 1 | Mon 28 December to Fri 1 January | |
+| Week 2 | Sat 2 to Fri 8 January | |
+| Week 3 | Sat 9 to Fri 15 January | Class Test 1, Lab Test 1 |
+| Week 4 | Sat 16 to Fri 22 January | Rest on Mon 18 and Tue 19; projects begin |
+| Week 5 | Sat 23 to Fri 29 January | |
+| Week 6 | Sat 30 January to Fri 5 February | Midterm, Lab Test 2 |
+| Week 7 | Sat 6 to Fri 12 February | Rest on Wed 10 and Thu 11 |
+| Week 8 | Sat 13 to Fri 19 February | |
+| Week 9 | Sat 20 to Fri 26 February | |
+| Week 10 | Sat 27 February to Thu 4 March | Class Test 2; catching up |
 | *Eid holiday* | Fri 5 to Sat 13 March | |
 | Finals | Sun 14 to Thu 18 March | All papers; projects due Thu 18 March |
 | Results | Fri 19 March | |
 
-Every week also has five problem sets and three lab sheets. Study days are numbered 1 to 63; rest days, the holiday and finals week are not counted. Attendance needs 75 per cent: 16 of the 21 days in each block, and 48 of the 63 overall.
+You choose the week of each class test; only the finals are fixed. Study days are numbered 1 to 63; rest days, the holiday and finals week are not counted. Attendance needs 75 per cent: 16 of every 21 days, and 48 of the 63 overall.
 
-## Block 1. Foundations
+## How the courses are divided
 
-| | Week 1 | Week 2 | Week 3 |
+Every course is nine sets of work, one set being about a week. A set waits until you choose its course. All six courses together make 54 sets, so the ten weeks need five or six sets a week.
+
+## Sets 1 to 3. Foundations
+
+| | Set 1 | Set 2 | Set 3 |
 |---|---|---|---|
 | C | Compiling, types, input and output, `/` and `%` | Operators, selection, loops | Functions, scope, recursion |
 | MAT 135 | Functions, limits, continuity, rates of change | Extrema, mean value theorem, L'Hôpital, Leibniz, real numbers | Sequences, series, Taylor series |
@@ -40,9 +43,9 @@ Every week also has five problem sets and three lab sheets. Study days are numbe
 | CSE 111 | Central ideas, computational thinking, number systems | Complements, floating point, text codes | Images and sound, Boolean algebra |
 | CSE 116 | Filesystem, Git basics | Unix history, terminals, manuals, sources | Viewing files, redirection, pipes |
 
-## Block 2. Core
+## Sets 4 to 6. Core
 
-| | Week 4 | Week 5 | Week 6 |
+| | Set 4 | Set 5 | Set 6 |
 |---|---|---|---|
 | C | Arrays, sorting, searching | Pointers, strings | Strings, structures, unions |
 | MAT 135 | Substitution, definite integral, by parts | Integration techniques, reduction formulas, area | Arc length, polar curves, multiple integrals |
@@ -51,9 +54,9 @@ Every week also has five problem sets and three lab sheets. Study days are numbe
 | CSE 111 | Machine organisation, memory | Storage, input and output, operating systems | Virtualisation, file systems, programming systems |
 | CSE 116 | Toolchain, Vim | Core utilities, regular expressions, `grep` | `sed`, `awk`, pipelines, archives |
 
-## Block 3. Completion
+## Sets 7 to 9. Completion
 
-| | Week 7 | Week 8 | Week 9 |
+| | Set 7 | Set 8 | Set 9 |
 |---|---|---|---|
 | C | Dynamic memory, linked lists | Files, bitwise operators | Preprocessor, multi-file programs, rehearsal |
 | MAT 135 | Differential equations of the first order | Stability, systems, conics | Lines, planes and surfaces in space, review |
@@ -62,4 +65,4 @@ Every week also has five problem sets and three lab sheets. Study days are numbe
 | CSE 111 | Paradigms, algorithms | Networks, security | Files, compression, mock final |
 | CSE 116 | Debugging, `make` | Git branches and conflicts | Remotes, shell scripts |
 
-The list for each new week is cut from your real progress, so topics may move by a few days. The Eid dates depend on the moon.
+The Eid dates depend on the moon.

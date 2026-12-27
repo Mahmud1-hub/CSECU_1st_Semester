@@ -4,7 +4,7 @@ top: First Semester B.Sc. Engineering, Rebuild Programme
 title: CSE 113 (Structured Programming)
 left: Problem Set 1
 right: Marks: 20
-left2: Due: Sunday, 3 January 2027
+left2: Due: Friday, 1 January 2027
 right2: Time: about 75 minutes
 instructions: Answer all seven questions. Open book; the compiler is allowed. In Q2 to Q5 write your prediction by hand first, then run the code and explain any difference. Use no `if`, loop, cast or `?:` anywhere in this set. Figures in the right-hand margin indicate full marks.
 ---

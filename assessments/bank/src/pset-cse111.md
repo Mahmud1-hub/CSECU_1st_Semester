@@ -1,10 +1,11 @@
 ---
+pdf: no
 layout: paper
 top: First Semester B.Sc. Engineering, Rebuild Programme
 title: CSE 111 (Introduction to Computer Science)
 left: Problem Set 1
 right: Marks: 20
-left2: Due: Sunday, 3 January 2027
+left2: Due: (set when taken)
 right2: Time: about 75 minutes
 instructions: Answer all seven questions. Open book. Show every step of a conversion: as in the semester final, the method earns the marks. Figures in the right-hand margin indicate full marks.
 ---

@@ -1,5 +1,5 @@
 # CSE CU — 1st Semester, Rebuilt
-**Living syllabus · v1.2 · issued 2026-12-27 · next revision: after Block 1 (2027-01-18)**
+**Living syllabus · v1.3 · issued 2026-12-27 · next revision: after Block 1 (2027-01-18)**
 
 This is a re-engineered version of the University of Chittagong B.Sc. (Engg.) CSE
 1st semester (OBE curriculum, 2024–26 sessions). The **content** stays faithful to the
@@ -17,9 +17,9 @@ model of MIT and Harvard courses, for one student studying alongside their 4th s
 | | |
 |---|---|
 | Courses | CSE 111, CSE 113, CSE 114, CSE 116, EEE 121, EEE 122, MAT 133, MAT 135 (20 credits) |
-| Duration | 9 self-paced weeks in 3 blocks (63 counted days), plus rest days, the Eid holiday and a final-exam week |
+| Duration | 10 weeks, Saturday to Friday (63 counted study days), plus rest days, the Eid holiday and a final-exam week |
 | Start / end | Mon 2026-12-28 → Thu 2027-03-18 (restarted from Day 1; see §1.1) |
-| How work is paced | **By the week, not the day.** Each week has a task list and a due date; you spread it over the days as you like, some days more, some less (§7) |
+| How work is paced | **By the week, not the day.** Each Saturday you choose the courses for the week (at least two); their work is handed in by Friday. How much you do on a day is up to you (§7) |
 | A day | A **mini-goal** in **2 subjects** (3 if you ask, never more). Work with a stopwatch and break when your mind starts to wander (often 40–50 min). No timers |
 | Load | About **16 h of focus a week** on average (≈ 146 h over the programme), shared by subject as in §2 |
 | Environment | Windows. C: LLVM-MinGW `gcc`, `lldb`, `mingw32-make`. Shell: Git Bash. Circuits: simulators |
@@ -27,27 +27,30 @@ model of MIT and Harvard courses, for one student studying alongside their 4th s
 
 ### 1.1 Calendar
 
-| Phase | Week | Days | Dates | Notes |
-|---|---|---|---|---|
-| **Block 1** | W01 | 1–7 | Mon 2026-12-28 → Sun 2027-01-03 | Foundations |
-| | W02 | 8–14 | Mon 01-04 → Sun 01-10 | |
-| | W03 | 15–21 | Mon 01-11 → Sun 01-17 | **CT 1 + Lab Test 1** (on demand, by Sun 01-17) |
-| Rest | — | — | Mon 01-18 → Tue 01-19 | Full rest. Syllabus v1.3 issued |
-| **Block 2** | W04 | 22–28 | Wed 01-20 → Tue 01-26 | Core build. Projects start |
-| | W05 | 29–35 | Wed 01-27 → Tue 02-02 | |
-| | W06 | 36–42 | Wed 02-03 → Tue 02-09 | **Midterm + Lab Test 2** (by Tue 02-09) |
-| Rest | — | — | Wed 02-10 → Thu 02-11 | Full rest. Syllabus v1.4 issued |
-| **Block 3** | W07 | 43–49 | Fri 02-12 → Thu 02-18 | Completion and integration |
-| | W08 | 50–56 | Fri 02-19 → Thu 02-25 | |
-| | W09 | 57–63 | Fri 02-26 → Thu 03-04 | **CT 2** (by Thu 03-04) |
-| Eid holiday | — | — | Fri 03-05 → Sat 03-13 | Eid al-Fitr is expected about 03-10. Light revision only if you wish; project polish |
-| **Finals week** | — | F1–F5 | Sun 2027-03-14 → Thu 03-18 | 5 theory finals, 3 lab finals. **Projects due Thu 03-18, 23:59** |
-| Results | — | — | Fri 2027-03-19 | Final grades, project bonuses, recognitions. Syllabus v2.0 (archive) |
+| Week | Days | Dates | Notes |
+|---|---|---|---|
+| W01 | 1–5 | Mon 2026-12-28 → Fri 2027-01-01 | Short first week |
+| W02 | 6–12 | Sat 01-02 → Fri 01-08 | |
+| W03 | 13–19 | Sat 01-09 → Fri 01-15 | CT 1 and Lab Test 1, by the usual pace |
+| W04 | 20–24 | Sat 01-16 → Fri 01-22 | Rest Mon 01-18 and Tue 01-19 (syllabus v1.4). Projects start |
+| W05 | 25–31 | Sat 01-23 → Fri 01-29 | |
+| W06 | 32–38 | Sat 01-30 → Fri 02-05 | Midterm and Lab Test 2, by the usual pace |
+| W07 | 39–43 | Sat 02-06 → Fri 02-12 | Rest Wed 02-10 and Thu 02-11 (syllabus v1.5) |
+| W08 | 44–50 | Sat 02-13 → Fri 02-19 | |
+| W09 | 51–57 | Sat 02-20 → Fri 02-26 | |
+| W10 | 58–63 | Sat 02-27 → Thu 03-04 | CT 2; catching up. Last day for sets and tests: Thu 03-04 |
+| Eid holiday | — | Fri 03-05 → Sat 03-13 | Eid al-Fitr is expected about 03-10. Light revision only if you wish; project polish |
+| **Finals week** | F1–F5 | Sun 2027-03-14 → Thu 03-18 | **Fixed.** 5 theory finals, 3 lab finals. **Projects due Thu 03-18, 23:59** |
+| Results | — | Fri 2027-03-19 | Final grades, project bonuses, recognitions. Syllabus v2.0 (archive) |
+
+**Sets.** Every course is nine sets of work (topics: `schedule/calendar.pdf`; units: §3, where Block 1 = Sets 1–3, Block 2 = Sets 4–6,
+Block 3 = Sets 7–9). A course moves to its next set in a week when you choose it; the others wait, without penalty.
+For attendance, the three blocks are Days 1–21, 22–42 and 43–63 (§5).
 
 **Fresh start (student's decision, 2026-12-27).** Day 1 is Mon 2026-12-28 and everything begins again from Week 1. The
 December attempt (Days 1–5 of the old count) is kept in `archive/attempt-1/` and counts for nothing here.
 **Days are counted, not scheduled.** One day per calendar day; rest days and the holiday are not counted.
-**Each week ends at 23:59 on its last day**: psets, lab tasks and that week's quizzes are due then.
+**Each week ends on Friday at 23:59**: the problem sets, lab tasks and quizzes of the courses you chose are due then.
 The printable calendar with the topics of every week is `schedule/calendar.pdf`; the current week's list is
 `schedule/week-NN.pdf`; how a day is planned is in §7.
 
@@ -312,11 +315,11 @@ weekly work is worth the most.
 
 | Component | Weight | Details |
 |---|---|---|
-| Problem sets | **25%** | 9 weekly psets (W1–W9). Open book, own work. Lowest one dropped |
-| Weekly quizzes | **10%** | 6 quizzes (W1, W2, W4, W5, W7, W8), 12–15 min each, closed book. Lowest one dropped |
-| CT 1 | **10%** | End of Block 1 (in W03, by Sun 2027-01-17). 35 min. Block 1 content |
-| Midterm | **15%** | End of Block 2 (in W06, by Tue 2027-02-09). 50 min. Blocks 1–2 |
-| CT 2 | **10%** | End of Block 3 (in W09, by Thu 2027-03-04). 35 min. Block 3 content |
+| Problem sets | **25%** | 9 psets (Sets 1–9), each due in the week you take it. Open book, own work. Lowest one dropped |
+| Weekly quizzes | **10%** | 6 quizzes (with Sets 1, 2, 4, 5, 7, 8), 12–15 min each, closed book. Lowest one dropped |
+| CT 1 | **10%** | Once Set 3 is done, in a week you choose (usual pace: by Fri 2027-01-15). 35 min. Sets 1–3 |
+| Midterm | **15%** | Once Set 6 is done, in a week you choose (usual pace: by Fri 2027-02-05). 50 min. Sets 1–6 |
+| CT 2 | **10%** | Once Set 9 is done, by Thu 2027-03-04. 35 min. Sets 7–9 |
 | Final exam | **30%** | Finals week. 2 h. Cumulative, weighted toward Blocks 2–3 |
 
 **Final-replacement rule** (as in Harvard Math 21a): if your Final percentage is higher than
@@ -327,10 +330,10 @@ can be fixed by learning the material by the end.
 
 | Component | Weight | Details |
 |---|---|---|
-| Weekly lab tasks | **45%** | 9 tasks (one per week). Graded on correctness, design and style (CS50 axes), plus a short self-viva write-up: "explain how it works and why". Lowest one dropped |
+| Weekly lab tasks | **45%** | 9 tasks (one per set). Graded on correctness, design and style (CS50 axes), plus a short self-viva write-up: "explain how it works and why". Lowest one dropped |
 | Weekly quizzes | **10%** | The subject pair's weekly quiz (the C quiz counts for CSE 113 and 114; the EEE quiz counts for 121 and 122; CSE 116 has its own Tools quiz) |
-| Lab Test 1 | **10%** | End of Block 1. 30 min timed practical |
-| Lab Test 2 | **10%** | End of Block 2. 30 min timed practical |
+| Lab Test 1 | **10%** | After Set 3, in a week you choose. 30 min timed practical |
+| Lab Test 2 | **10%** | After Set 6, in a week you choose. 30 min timed practical |
 | Lab final | **25%** | Finals week. Timed practical (1–1.5 h) + 10-min oral viva with Claude |
 
 ### 4.4 Grading scale (Harvard letter grades and 4.0 grade points; common US cutoffs)
@@ -370,12 +373,14 @@ Rules:
 
 ### 4.6 How assessments run
 - **Papers** (psets, lab sheets, quizzes, tests, finals) are PDFs set like a CU question paper.
-- **Answers** are written in Word (the day's file will do) and code is submitted as `.c` files, all left in `inbox/` under any name. Claude sorts
-  them, and grades a problem set or lab as soon as every question is in.
-- **Problem sets** are released at the start of each programme week in `assessments/Wnn/` and are due on
-  the week's last day at 23:59. Solutions are released only after you submit.
+- **Answers** are written in Word (the day's file will do) and code is submitted as `.c` files, all left in `inbox/` under any name. Claude sorts them.
+- **Problem sets and lab sheets** are made for the courses you choose, handed out that Saturday in `assessments/Wnn/`, and due on
+  Friday at 23:59. Solutions are released only after you submit.
+- **Graded work is weekly, never daily.** Answers may come in on any day and can be changed until Friday; they are marked once, at the
+  Saturday check-in.
+- **Sets and tests not taken** have no mark while they wait. Those still open after Thu 2027-03-04 count as 0 (the lowest pset, lab task and quiz are dropped as usual).
 - **Quizzes, CTs, the Midterm and Finals** are released **on demand**. Ask for a subject's quiz once you have finished
-  that subject's week (at the latest by the due date), and for a CT in its week; say "release Week N quiz C" (or CT 1, etc.). Claude writes the paper then, so there is nothing to peek at.
+  its set, and for a CT or lab test in the week you chose for it; say "release Week N quiz C" (or CT 1, etc.). Claude writes the paper then, so there is nothing to peek at.
   Work timed and closed book, then submit a Word file or photos of handwritten work.
   Claude grades with written feedback and writes your weak spots into `PROGRESS.md`.
 - **Lab tasks** are submitted as code, or as a simulator report in Word, together with the self-viva answers in Word.
@@ -455,22 +460,30 @@ Recognitions appear on the transcript in `GRADEBOOK.md`.
 
 ## 7. How a week and a day work
 
-**The week is the unit.** `schedule/week-NN.pdf` lists everything the week covers, by subject: every topic with its
-source (book, section, PDF pages, video), plus the graded items (psets, lab tasks, quizzes).
-Ticks show what is done. Finish the list by the due date, at your own pace.
+**Saturday: you choose.** Claude shows how every course stands: which is furthest along, which has not been taken for a long time, and which
+needs attention to be ready for the finals. Then you say which courses to take this week (at least two) and whether to sit a test. A general
+answer is enough. The same day Claude makes those courses' tasks and hands them out: the list `schedule/week-NN.pdf` and the papers in
+`assessments/Wnn/`. You can add, drop or swap a course later.
+
+**The daily part is yours.** A day counts for attendance only (§5); how much you finish is your own wish. What matters is that the week's graded
+work is in by Friday.
 
 **The day's sheet is ready before you start.** Claude prepares it, with a ready Word file in `inbox/`, when it closes the day before
 (or whenever you ask **"what's on today's plate?"**). It is a one-day sheet, `schedule/day-NN.pdf`:
 1. **Today's mini-goal**: one or two sentences on what you will be able to do by tonight, and why it matters.
-2. **Two subjects** picked from what is left of the week; the subjects that are furthest behind come first. Three if you ask; never more.
+2. **Two subjects** (the minimum) from the week's courses. Claude suggests which, from what is least complete and longest untouched, and says why;
+   you can always take others, or ask for a third.
    Subjects: CSE 111 · C (CSE 113 + 114) · CSE 116 · EEE (121 + 122) · MAT 133 · MAT 135.
 3. **For each subject**: the content (what to learn), where (exact source), and how (the strategy).
 4. **Stretch** (if you want more) and **lighter** (if the day is short): what to add or drop.
 5. **Tonight**: what to report to earn the attendance (§5).
 
+**You learn from people.** Study is based on real books, papers, recorded courses and YouTube teachers: each topic names a book section and,
+where there is a good one, a lecture by a named teacher. Claude's sheets point to them and ask the questions; they do not replace them.
+
 Then talk it over. Ask *"what will I actually be able to do after this?"*; say **more** or **less**, and the plan is
-re-cut until it feels like a real accomplishment that you can still finish. Claude keeps the week's subject shares (§2) in
-balance over the following days.
+re-cut until it feels like a real accomplishment that you can still finish. The shares in §2 guide
+what Claude suggests; the choice is yours.
 
 **While working:** start a stopwatch (not a timer) and work until your mind starts to wander, often 40–50 min. Then
 take a real break, note the minutes, and go again. There is no set number of sittings.
@@ -516,3 +529,4 @@ E:\1st_Semester\
 | v1.0.2 | 2026-12-05 | §7: carry-over and subject-balance rule (late start on Day 1: P2–P7 moved to Day 2) |
 | v1.1 | 2026-12-14 | **Self-paced redesign (student's request).** Fixed daily pomodoros removed: work is paced by the week, and each day gets a morning plan with a mini-goal in 2 subjects (3 on request, never more). Stopwatch, not timer. Attendance is earned by a daily report that Claude judges (§5). 2026-12-09 → 12-13 overlooked; Day 5 = 2026-12-14; W01 extended to Sun 12-20; calendar +9 days (finals Sun 02-21 → Thu 02-25). Diagnostic pre-test made optional. Weights, content and assessments unchanged |
 | v1.2 | 2026-12-27 | **Fresh start (student's request).** Day 1 = Mon 2026-12-28, Week 1 from the beginning; three even blocks of 21 days (63 in all, 48 needed); finals after Eid al-Fitr (Sun 03-14 → Thu 03-18). Daily sheets, week lists, problem sets and lab sheets are PDFs in the style of CU question papers (sources in `src/` folders). Written work is submitted in Word (.docx), code as source files, all through `inbox/`. Content, weights and questions unchanged. All paperwork moved to Claude: you leave the work in `inbox/` and say you are done |
+| v1.3 | 2026-12-27 | **You set the intake (student's request).** Weeks run Saturday to Friday (W01 is short; W10 added; finals, day count and attendance rule unchanged). Each Saturday: a progress report, then you choose the courses (at least two) and tests. Every course is nine sets that wait until chosen; open until 2027-03-04. Graded work is weekly, marked once; days are for attendance only. Two subjects a day, suggested by Claude, yours to override. Real human sources first |

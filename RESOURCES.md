@@ -5,7 +5,8 @@ One list per subject pair, compiled from the source maps in `<COURSE>/research/s
 **(official text)** = named in the CU OBE syllabus outline (`library/00_Official/`).
 Books live locally in `library/` (git-ignored, never pushed). "PDF = printed + N" gives the page offset; maps hold exact pages per unit.
 
-**When:** Block 1 weeks are W1 (Days 1–7), W2 (8–14), W3 (15–21). Blocks 2–3 weeks are set when their schedules are written.
+**When:** "W1, W2, W3" below mean **Set 1, 2, 3** of a course (Block 1 = Sets 1–3, Block 2 = Sets 4–6, Block 3 = Sets 7–9); a set is taken in the week the student chooses it.
+**People first:** study from these books, courses and teachers; Claude's sheets only point to them.
 
 | Block 1 week | CSE 111 | CSE 113/114 | CSE 116 | EEE 121/122 | MAT 133 | MAT 135 |
 |---|---|---|---|---|---|---|
@@ -125,7 +126,7 @@ Books live locally in `library/` (git-ignored, never pushed). "PDF = printed + N
 | Lehman, Leighton, Meyer, *Mathematics for Computer Science* (MCS) (official text) | `library/MAT_133_Discrete_Math/Lehman, Leighton, Meyer - Mathematics for Computer Science (MIT, 2018).pdf`, PDF = printed + 8 | Supplement (Block 1); Primary for D-2.4, D-2.5, D-2.8 | all | Block 1 W1–W3 (second read); Blocks 2, 3 | Rigour after Rosen; element-wise set proofs (§4.1) |
 | Stein, Drysdale, Bogart (official text) | `library/MAT_133_Discrete_Math/` | Reference | counting, induction, number theory | Blocks 2, 3 | Not page-mapped |
 | Lovász, Pelikán, Vesztergombi (official text) | `library/MAT_133_Discrete_Math/` | Reference (Enrichment) | counting, graphs | Blocks 2, 3 | Not page-mapped |
-| Kimberly Brehm, "Discrete Math I (Rosen)" | https://www.youtube.com/playlist?list=PLl-gb0E4MII28GykmtuBXNUNoej-vY5Rz | Primary (video) | Blocks 1–3 | every week | Numbered by Rosen section: watch before reading that section |
+| Kimberly Brehm, "Discrete Math I (Rosen)" (channel shown as SawFin Mathematics, 2026-12-27) | https://www.youtube.com/playlist?list=PLl-gb0E4MII28GykmtuBXNUNoej-vY5Rz | Primary (video) | Blocks 1–3 | every week | Numbered by Rosen section: watch before reading that section |
 | Trefor Bazett, Discrete Math full course | https://www.youtube.com/playlist?list=PLHXZ9OQGMqxersk8fUxiUMSIx0DBqsKZS | Supplement | Blocks 1–2 units | Block 1; Block 2 | When a Brehm video does not click; video list not fetched |
 | MIT OCW 6.042J Fall 2010 videos | https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/ | Supplement | mapped lectures (map §3) | Blocks 2, 3 | After the Rosen drill, off-day slot |
 | MIT OCW 6.1200J Spring 2024 | https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/ | Supplement / Reference | D-2.4, D-2.5 | Block 2 | Warm-up problems and problem sets |
@@ -151,6 +152,7 @@ Books live locally in `library/` (git-ignored, never pushed). "PDF = printed + N
 | MIT OCW 18.01SC | https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/ | Primary (video) | M-1.0, M-1.4–M-1.8, M-2.1–M-2.6 | Block 1 W1–W3; Block 2 | One recitation video per unit, problem set as self-test |
 | MIT OCW 18.02SC Part 3A | https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/3.-double-integrals-and-line-integrals-in-the-plane/part-a-double-integrals | Supplement | M-2.7 | Block 2 | Sessions 47–50 only |
 | MIT OCW 18.03SC Unit I | https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/ | Primary (video) | M-3.1–M-3.3 | Block 3 | Unit I only |
+| Herbert Gross, *Calculus Revisited* (MIT RES.18-006), Part I | https://ocw.mit.edu/courses/res-18-006-calculus-revisited-single-variable-calculus-fall-2010/resources/lecture-3-inverse-functions/ | Primary (video) | M-1.0, M-1.2 | Set 1 | Lecture 3 inverses (one-to-one and restricting the domain by 21:00), 4 derivatives and limits, 5 rigorous limits. Opened 2026-12-27 |
 | 3Blue1Brown, *Essence of Calculus* | https://www.3blue1brown.com/topics/calculus | Supplement | M-1.0, M-1.4, M-1.8, M-2.2 | Block 1 W1, W3; Block 2 | Ch 1–4 on refresher day 1. Playlist not opened |
 | Paul's Online Math Notes | https://tutorial.math.lamar.edu/ | Supplement (drill) | all | all blocks | Best free worked-solution drill bank |
 | Trench, *Introduction to Real Analysis* | https://digitalcommons.trinity.edu/mono/7/ | Primary (M-1.1) | M-1.1 | Block 1 W2 | §1.1 and §1.3; no local book covers neighbourhoods/open sets. Content from memory, verify |

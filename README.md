@@ -2,7 +2,7 @@
 
 A self-run, re-engineered version of the University of Chittagong B.Sc. (Engg.) CSE
 1st semester (OBE curriculum, 2024–26 sessions): eight courses relearned properly, with
-MIT/Harvard-style pacing and assessment, over 63 counted study days in three blocks of 21 days, run as self-paced weeks.
+MIT/Harvard-style pacing and assessment, over 63 counted study days, run as self-paced weeks from Saturday to Friday.
 
 **Day 1: Mon 2026-12-28 · Finals: Sun 2027-03-14 → Thu 2027-03-18 · Results: Fri 2027-03-19**
 
@@ -34,6 +34,10 @@ MIT/Harvard-style pacing and assessment, over 63 counted study days in three blo
 
 Each course folder has `README.md`, `research/` (source maps), `notes/`, `practice/`,
 `code/` (CSE) and `sessions/` (tutor logs and the error log).
+
+## Weekly routine
+Every **Saturday** Claude shows how each course stands and asks which courses (at least two) and tests to take. Their tasks are made and
+handed out that day; graded work is due on **Friday** at 23:59. A single day counts for attendance only.
 
 ## Daily routine
 1. **Morning:** open `schedule/day-NN.pdf` (a goal for the day, 2 subjects, content, sources and strategy) and the ready

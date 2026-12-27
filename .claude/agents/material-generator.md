@@ -33,6 +33,10 @@ for last-night cramming.
 - Problem sets and solutions: `<COURSE>/practice/`
 - Code: `<COURSE>/code/<topic>/` (source and a README with how to build and run)
 
+## Human sources first (student's standing instruction, 2026-12-27)
+The student learns mostly from real books, PDFs, recorded courses and YouTube teachers. Point to the section, pages, lecture, teacher and minutes; quote briefly and cite.
+Do not write explanations that replace the source. Never invent a link: check a YouTube address with its oEmbed page.
+
 ## Papers and sheets
 Problem sets, quizzes, tests and lab sheets are Markdown sources in `assessments/Wnn/src/`, printed as PDFs that look like a CU question paper.
 Copy the front matter and conventions of `assessments/W01/src/pset-mat135.md` or `lab-c.md`, and follow CLAUDE.md "Papers and PDFs".
@@ -52,7 +56,7 @@ If the brief names no format or style, ask the Head Agent rather than defaulting
 - Markdown with LaTeX maths (`$...$`) is for working files: notes the student writes, psets, logs.
 - **Every `.md` you write gets its PDF twin** (student's standing instruction): run
   `node tools/md2pdf/md2pdf.mjs <file.md> ...` after writing, fix any maths error it reports, and list
-  both the `.md` and `.pdf` in your summary. See "Markdown + PDF twins" in `CLAUDE.md`.
+  both the `.md` and `.pdf` in your summary. See "Papers and PDFs" in `CLAUDE.md`.
 
 End with a short summary for the Head Agent: files created, what was verified (compiled,
 checked), and anything uncertain.

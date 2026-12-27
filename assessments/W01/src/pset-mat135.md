@@ -4,7 +4,7 @@ top: First Semester B.Sc. Engineering, Rebuild Programme
 title: MAT 135 (Calculus and Analytic Geometry)
 left: Problem Set 1
 right: Marks: 20
-left2: Due: Sunday, 3 January 2027
+left2: Due: Friday, 1 January 2027
 right2: Time: about 75 minutes
 instructions: Answer all seven questions. Open book; a calculator may be used only to check arithmetic. Work every limit and derivative by hand and show the steps. Figures in the right-hand margin indicate full marks.
 ---

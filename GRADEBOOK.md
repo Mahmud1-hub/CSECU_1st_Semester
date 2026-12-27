@@ -7,7 +7,7 @@ completed (so it always reads as a percentage).
 ## Theory courses
 Weights: Psets 25 · Quizzes 10 · CT 1 10 · Midterm 15 · CT 2 10 · Final 30
 
-| Course | Psets (W1–W9) | Quizzes | CT 1 | Midterm | CT 2 | Final | Running % | Letter |
+| Course | Psets (Sets 1–9) | Quizzes | CT 1 | Midterm | CT 2 | Final | Running % | Letter |
 |---|---|---|---|---|---|---|---|---|
 | CSE 111 | | | | | | | — | — |
 | CSE 113 | | | | | | | — | — |
@@ -18,7 +18,7 @@ Weights: Psets 25 · Quizzes 10 · CT 1 10 · Midterm 15 · CT 2 10 · Final 30
 ## Lab courses
 Weights: Lab tasks 45 · Quizzes 10 · Lab Test 1 10 · Lab Test 2 10 · Lab Final 25
 
-| Course | Lab tasks (W1–W9) | Quizzes | LT 1 | LT 2 | Lab Final | Running % | Letter |
+| Course | Lab tasks (Sets 1–9) | Quizzes | LT 1 | LT 2 | Lab Final | Running % | Letter |
 |---|---|---|---|---|---|---|---|
 | CSE 114 | | | | | | — | — |
 | CSE 116 | | | | | | — | — |

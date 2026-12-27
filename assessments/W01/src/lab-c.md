@@ -4,7 +4,7 @@ top: First Semester B.Sc. Engineering, Rebuild Programme
 title: CSE 114 (Structured Programming Lab)
 left: Lab Sheet 1
 right: Marks: 20
-left2: Due: Sunday, 3 January 2027
+left2: Due: Friday, 1 January 2027
 right2: Units: C-1.1 to C-1.4
 instructions: Complete all three tasks. Use only what Week 1 teaches: no `if`, loops, arrays, `++` or functions of your own. Marks: correctness 9, design 4, style 2, viva answers 5.
 ---

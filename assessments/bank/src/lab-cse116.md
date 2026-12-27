@@ -1,11 +1,12 @@
 ---
+pdf: no
 layout: sheet
 ticks: yes
 top: First Semester B.Sc. Engineering, Rebuild Programme
 title: CSE 116 (System and Software Tools Lab)
 left: Lab Sheet 1
 right: Marks: 20
-left2: Due: Sunday, 3 January 2027
+left2: Due: (set when taken)
 right2: Units: T-1.5 and T-1.8
 instructions: Complete Parts A to D in Git Bash. Copy each command with its real output into your Word file and add one line saying what it showed. Marks: correctness 9, design 4, style 2, viva answers 5.
 ---

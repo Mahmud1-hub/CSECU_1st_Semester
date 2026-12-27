@@ -4,12 +4,12 @@ Overall tracker (kept by the clerk). Status: ⬜ not started · 🟨 in progress
 Grades live in [`GRADEBOOK.md`](GRADEBOOK.md), attendance in [`ATTENDANCE.md`](ATTENDANCE.md).
 
 ## Programme status — 2026-12-27
-**Syllabus v1.2**: fresh start. Day 1 = Mon 2026-12-28; Week 1 due Sun 2027-01-03; finals Sun 2027-03-14 → Thu 03-18.
+**Syllabus v1.3**: fresh start. Day 1 = Mon 2026-12-28; Week 1 due Fri 2027-01-01; courses are chosen every Saturday; finals Sun 2027-03-14 → Thu 03-18.
 The December attempt is in `archive/attempt-1/`.
 
 | Item | Status | Note |
 |---|---|---|
-| Syllabus v1.2, calendar | ✅ | `schedule/calendar.pdf` |
+| Syllabus v1.3, calendar | ✅ | `schedule/calendar.pdf` |
 | Week 1 list, Day 1 sheet | ✅ | `schedule/week-01.pdf`, `schedule/day-01.pdf` |
 | Week 1 problem sets and lab sheets | ✅ | `assessments/W01/*.pdf`, set like CU question papers |
 | Source maps, `RESOURCES.md`, project specs, error logs | ✅ | Unchanged |
@@ -33,5 +33,6 @@ Unit-level status is filled in once each source map lists the units.
 
 ## Next actions
 - [ ] Day 1 (Mon 2026-12-28): `schedule/day-01.pdf`; in the evening leave the work in `inbox/` and tell Claude
-- [ ] Week 1: finish `schedule/week-01.pdf`; everything due **Sun 2027-01-03, 23:59**; quizzes on demand
+- [ ] Week 1: finish `schedule/week-01.pdf`; graded work due **Fri 2027-01-01, 23:59**; quizzes on demand
+- [ ] Sat 2027-01-02: check-in, choose the courses for Week 2
 - [ ] Topics with thin local coverage. Ask for materials (your format: PDF / HTML+CSS+JS / video) before the topic comes up: base-r complement subtraction, EBCDIC/BCD/Gray code and Leibniz's theorem (Week 2), Tower of Hanoi (Week 3)

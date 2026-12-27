@@ -36,7 +36,7 @@ Do not move or rename library files unless the student asks.
 ## The programme (the student's rebuilt semester)
 The root holds the programme documents, which are tracked in Git and pushed to
 https://github.com/Mahmud1-hub/CSECU_1st_Semester (public):
-`README.md` (home), `SYLLABUS.md` (living syllabus, v1.2; versioned after each 3-week block),
+`README.md` (home), `SYLLABUS.md` (living syllabus, v1.3; versioned after each 3-week block),
 `RESOURCES.md` (Primary/Supplement/Reference list), `PROGRESS.md`, `ATTENDANCE.md`,
 `GRADEBOOK.md`, `schedule/` (`calendar.pdf`, `week-NN.pdf`, `day-NN.pdf`; sources in `schedule/src/`), `assessments/` (papers as PDF, sources in
 `Wnn/src/`, submissions, grading), `archive/` (the December attempt; reference only, never counted), `projects/` (one project per subject pair), `inbox/` (the student's drop folder, local)
@@ -72,27 +72,34 @@ All agents run on the latest Opus; effort is set in each agent file's frontmatte
 6. **Talk to the student directly** for quick answers; use `tutor` for longer
    teaching sessions or when a topic needs a structured walkthrough.
 
-## Daily running (student's standing instructions, 2026-12-05; self-paced 2026-12-14; restarted with PDF papers 2026-12-27, SYLLABUS v1.2)
+## Daily running (student's standing instructions, 2026-12-05; self-paced 2026-12-14; restarted with PDF papers 2026-12-27; Saturday choice 2026-12-27, SYLLABUS v1.3)
 - **Fresh start:** Day 1 = Mon 2026-12-28, 63 counted days (three blocks of 21). `archive/attempt-1/` holds the December attempt.
 - **The student is given PDFs, never .txt or .md** (2026-12-27): day sheets, week lists, problem sets, lab sheets, quizzes, tests, grading.
   Keep the Markdown source in a `src/` folder; md2pdf prints it one level up. Point the student to the PDF only.
 - **No pomodoros, no timers.** The student works with a stopwatch and breaks when their mind wanders (often 40–50 min).
   Work is paced by the **week**: `schedule/src/week-NN.md` lists every topic, source and graded item, with ⬜/✅ ticks (an HTML comment
   holds the routing). `schedule/src/block-N.md` is only the content list it is cut from.
+- **Saturday check-in: the student sets the intake (2026-12-27).** Weeks run Saturday to Friday. Every Saturday run `.claude/skills/week/SKILL.md` (a SessionStart hook says
+  when it is due): report how each course stands with `tools/progress.py` (most complete, longest untouched, needed before the fixed finals), suggest, then **ask which courses
+  (at least two) and which CTs, quizzes or lab tests** they want this week. Make only those courses' tasks and hand them out the same day. They speak in general terms;
+  you fill in the specifics. Every course is nine sets that wait until chosen (`schedule/src/set-lists.md`, `assessments/bank/src/`).
+- **Graded work is weekly, never daily.** Due Friday 23:59, marked once at the check-in. A day is attendance plus the student's own wish.
+- **Real human sources first (2026-12-27).** Study is mostly from books, PDFs, recorded courses and YouTube teachers. Every topic names a book section with pages and, where there is
+  a good one, a lecture by a named person (link checked, minutes given). Your own sheets point to these and ask questions; they never teach in their place.
 - **Almost no administrative work for the student (standing instruction, 2026-12-27).** They leave work in `inbox/` and say they are done, in any words.
   Claude does the rest without being asked: sort, file, feedback, sign attendance, tick, grade, back up, prepare the next day. Never ask them to name, move,
   format, log, confirm or type a command, and never add a step for them to a sheet, paper or routine.
 - **The day sheet** is prepared at the end of the inbox run for the next day, with its Word file (`python -I tools/day_docx.py schedule/src/day-NN.md` → `inbox/day-NN.docx`),
   or on "what's on today's plate?" if it is missing or a day was skipped. Write `schedule/src/day-NN.md` and build it. **Copy the layout of `schedule/src/day-01.md`**:
   front matter (`layout: sheet`, `ticks: yes`, title `Day N`, left = date, right = `Week N`, left2 = `**Today: X, then Y**`), then
-  **1 Today at a glance** (table: one column per subject; rows Topic / By tonight you can… / Graded work / Rough size) →
+  **1 Today at a glance** (table: one column per subject; rows Topic / By tonight you can… / Your teachers / Toward Friday / Rough size) →
   **2 Why today matters** → **3 Before you start** → **4 Part A**, **5 Part B** (Part C only on a 3-subject day): steps written `A1. **Verb** …`,
   each one to three short sentences → **6 More or less** → **7 Tonight** (recall, 3–6 check questions, an honest line; what
   Present means) → **8 Books used today**. At most three airy pages: cut words before adding any. Everything written that day goes into one
-  Word file, `day-NN.docx`, which is made for them. Subjects: 2 (3 only when they ask, never more;
+  Word file, `day-NN.docx`, which is made for them. Subjects: 2, the minimum, from the week's courses: suggest which and why, they may override (3 only when they ask;
   subjects = CSE 111 · C (113+114) · CSE 116 · EEE (121+122) · MAT 133 · MAT 135). The dashboard reads `title:`, the `**Today: …**` text and
-  the "By tonight you can" row, so keep them. Look at the built PDF before handing it over. Pick the subjects that are furthest behind their weekly
-  share (§2), and fold in spaced reviews. Give no session times. Verify the page numbers you cite.
+  the "By tonight you can" row, so keep them. Look at the built PDF before handing it over. Suggest the subjects that are least complete and longest
+  untouched, and fold in spaced reviews. Give no session times. Verify the page numbers you cite.
 - **Negotiation:** when they ask "what will I accomplish?", answer concretely. When they say more or less, re-cut the file and its PDF.
   The core must feel like a real accomplishment that is still finishable.
 - **Inbox (standing instruction, 2026-12-14; Word since 2026-12-27):** the student writes in **Microsoft Word** and drops the `.docx`, plus code as
@@ -107,7 +114,7 @@ All agents run on the latest Opus; effort is set in each agent file's frontmatte
   to argue it), then write the status and a one-line reason in `ATTENDANCE.md`; the stopwatch sittings go in its Focus log.
   A disagreement goes in a footnote with both views, and the verdict stands. One Day per calendar day; rest days and the
   Eid holiday (2027-03-05 → 03-13) are not counted.
-- **Balance:** unfinished items stay on the week list. If a subject falls behind its share, it gets priority on the next days.
+- **Balance:** unfinished items stay on the list of that course's set. A course that falls behind is pointed out on Saturday; the student decides.
 
 ## Folder conventions (per course folder)
 ```

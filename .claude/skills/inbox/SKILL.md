@@ -47,7 +47,7 @@ it follows that week's routing comment**, and the item gets its ✅ in `week-NN.
 | Day report (the "Tonight" section, usually inside `day-NN.docx`: stopwatch log, recall, check answers, what slipped) | attendance verdict (step 4); `ATTENDANCE.md` row + Focus log |
 | Can't place it | `<likeliest COURSE>/practice/` (or leave it in `inbox/` if no course fits) and one line in REVIEW.md |
 
-`Wnn` = the week that holds the day the work was done (7 days each: W01 = Days 1–7, W02 = Days 8–14, … W09 = Days 57–63). Tags: `c`, `cse111`, `cse116`, `eee`, `mat133`, `mat135`.
+`Wnn` = the week that holds the day the work was done (Saturday to Friday: W01 = Days 1–5, W02 = 6–12, W03 = 13–19, W04 = 20–24, W05 = 25–31, W06 = 32–38, W07 = 39–43, W08 = 44–50, W09 = 51–57, W10 = 58–63). Tags: `c`, `cse111`, `cse116`, `eee`, `mat133`, `mat135`.
 If the destination already exists, **merge into it** (e.g. Part B goes under Part A) and never overwrite earlier work.
 Never stop to ask where something goes: pick the likely spot and flag it in REVIEW.md if you are unsure.
 
@@ -89,9 +89,13 @@ Send this after filing, one brief per course; run them in parallel when there ar
   recall against the mini-goal. If the evidence supports Present, sign it without
   asking anything. Only when the verdict would be below Present, ask one or two pointed questions first (they want to argue it), and finish all the other steps meanwhile.
   Write the status and a one-line reason in `ATTENDANCE.md`, with the totals.
-- **Complete problem sets and labs** (every question handed in) are graded in the same run: `grading.md`, `GRADEBOOK.md`, weak spots in `PROGRESS.md`. The student need not say "grade it".
+- **Graded work is weekly, never daily** (student, 2026-12-27). File answers to problem sets and labs as they come, give formative feedback without marks, and replace an
+  answer when a newer one arrives (keep the older one below it as _[clerk: earlier version]_). Mark them once, after Friday 23:59, in the Saturday check-in (`week` skill). Only a quiz or
+  test sat that day is marked in the same run. Attendance never depends on how much of the graded work is finished.
 - **Prepare the next day** so that nothing has to be asked for in the morning: write `schedule/src/day-NN.md` for the next counted day (CLAUDE.md "Daily running"; carry over
   what is unfinished), build and look at the PDF, then `python -I tools/day_docx.py schedule/src/day-NN.md` to put the ready Word file in `inbox/`. They can still say more or less.
+  Suggest two of the week's courses, the least complete and longest untouched first (`python -I tools/progress.py`), and say why in one line; they may override.
+  **On a Friday do not prepare Saturday:** the courses are not chosen yet. If graded work is still open, name it in one line, without pressure.
 
 ## 5. Commit and push
 Run `git status`: no `.exe`, no PDFs, nothing from `library/` or `inbox/`. Then
@@ -99,7 +103,7 @@ Run `git status`: no `.exe`, no PDFs, nothing from `library/` or `inbox/`. Then
 
 ## 6. Hand over (chat, at most about eight lines)
 Say, in this order: the attendance verdict and its reason · one thing done well and the one mistake most worth fixing · anything graded, with its mark ·
-tomorrow's sheet in one line (`schedule/day-NN.pdf`; the Word file is ready). Then stop. No "reply ok", no checklist, no list of files moved.
+tomorrow in one line: the two courses you suggest and why (`schedule/day-NN.pdf`; the Word file is ready), or on a Friday "tomorrow you choose the week's courses". Then stop. No "reply ok", no checklist, no list of files moved.
 - Add a "please look at" line only if something could really be wrong: an unreadable photo, a transcription you doubt, a piece you could not place.
 - `inbox/REVIEW.md` (+ PDF, local only, overwritten each run) keeps the full routing list and the links to the feedback, for whenever they want it. Reading it is optional.
 

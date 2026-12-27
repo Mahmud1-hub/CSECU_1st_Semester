@@ -4,7 +4,7 @@ top: First Semester B.Sc. Engineering, Rebuild Programme
 title: MAT 133 (Discrete Mathematics)
 left: Problem Set 1
 right: Marks: 20
-left2: Due: Sunday, 3 January 2027
+left2: Due: Friday, 1 January 2027
 right2: Time: about 75 minutes
 instructions: Answer all seven questions. Open book. When a proof must use the laws of logic, name the law at each step. A truth table is accepted only where the question allows one. Figures in the right-hand margin indicate full marks.
 ---
