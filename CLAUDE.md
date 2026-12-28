@@ -156,10 +156,12 @@ Root-level: `PROGRESS.md` (overall tracker, clerk-owned).
 - Programme scripts (standard library only): `tools/progress.py` (state of every course, the Saturday table; reads `sets:` and the ticks in the week lists and the
   Subjects column of ATTENDANCE.md; `--date YYYY-MM-DD` to try another day; `--hook` is run by the SessionStart hook in `.claude/settings.json`), `tools/day_docx.py`
   (the day's Word file; `--check` says whether anything has been written in it), `tools/docx2md.py` (Word to Markdown).
-- Phone photos for the repo: `python -I tools/clean_photo.py <in> <out.jpg>` (strips EXIF/GPS, fixes rotation, max 2000 px).
+- Phone photos for the repo: `python -I tools/clean_photo.py <in> <out.jpg>` (strips EXIF/GPS, fixes rotation, max 2000 px). The student does maths by hand in a
+  notebook (khata) and hands in photos (2026-12-28). A page may still be upside down or sideways: turn it, and crop to the page (no fingers, feet or bedspread)
+  with Pillow. In PDFs, `.jpg` pictures print at most 118 mm high (`academic.css`).
 - Output tools: Node.js, `ffmpeg`, Python (numpy, Pillow). PDF = HTML printed by the approved Edge in
   headless mode (`--print-to-pdf`). No LaTeX, pandoc or matplotlib.
-- Records, notes and paper sources are Markdown with LaTeX maths (`$...$`); the student's own writing arrives as Word files.
+- Records, notes and paper sources are Markdown with LaTeX maths (`$...$`); the student's own writing arrives as Word files or photos of handwritten pages.
   The student reads them in **MD Reader** (`tools/md-reader/`, native WPF, built with `build.ps1`; `bin/` is git-ignored).
   Its maths engine (WpfMath) covers less than KaTeX: after writing maths, check unusual commands with
   `tools/md-reader/bin/MdReader.exe --tex-check <one-formula-per-line.txt> <out.txt>` (0 failures expected).

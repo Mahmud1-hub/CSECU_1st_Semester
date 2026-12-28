@@ -24,6 +24,8 @@ Student-facing guide: `inbox/README.md`.
   `python -I tools/docx2md.py <in.docx> <scratchpad>/<name>.md` (text word for word, equations as LaTeX, pictures in `img/`). Look at every
   picture. If it reports parts not converted, or `[?]` appears, open those places in the .docx XML and flag them in REVIEW.md.
 - Fix the date. Day numbers are in `ATTENDANCE.md` (Day 1 = Mon 2026-12-28; rest days and the Eid holiday are not counted). Use file modification times when an item says nothing about when it was done.
+- **Part of a day.** If they hand in one subject and the other is still to come, do steps 1 to 5 for what is there and put its time in the Focus log, but leave the
+  attendance row empty and do not prepare the next day or run step 7. The day closes when they say they are done with it.
 - Load the plan. The day's `schedule/src/day-NN.md` (goal, steps, "Tonight") and the current `schedule/src/week-NN.md` (every item; its HTML
   comment gives the routing) say what was due and where it goes.
 
@@ -60,6 +62,8 @@ Send one brief with the full routing table. For one or two tiny items you may fi
 - **Privacy (public repo).** Replace the Windows user name and the PC name with `<you>` and `<host>`. Get them at run time
   with `whoami` and `hostname`, and never write them into any tracked file or brief. Remove e-mails, phone numbers and other people's names.
 - **Photos.** Run `python -I tools/clean_photo.py <in> <out.jpg>`, which strips EXIF/GPS, fixes the rotation and caps the size at 2000 px.
+  Turn pages that are still upside down or sideways, and crop to the page. One notebook run often mixes notes, exercises, problem-set answers and doubts: split it by
+  page and by heading. If the ink of an unphotographed page shows through, say so once, and never count its content as missing.
   If a photo shows a face, an ID or other people's details, do not file it: report it instead.
 - **Submissions**: the clerk writes the header (`assessments/README.md`). Handing in is the honour statement. Hints: what the student wrote, plus hints
   Claude gave in chat; otherwise "none stated". Time: from their message or file; otherwise "not recorded". Do not chase either.

@@ -10,7 +10,8 @@ MIT/Harvard-style pacing and assessment, over 63 counted study days, run as self
 | I want to… | Open |
 |---|---|
 | See today's plan | [`schedule/`](schedule/): `day-NN.pdf`, `week-NN.pdf` and `calendar.pdf` |
-| Hand in work | leave it in [`inbox/`](inbox/) and tell Claude you are done |
+| Hand in work | leave it in [`inbox/`](inbox/) (Word, code, or photos of handwritten pages) and tell Claude you are done |
+| Read the feedback on my work | `<COURSE>/sessions/YYYY-MM-DD-feedback.pdf` |
 | Understand the rules, weights and calendar | [`SYLLABUS.md`](SYLLABUS.md) |
 | Know which book or video to use | [`RESOURCES.md`](RESOURCES.md) |
 | See where I stand | [`PROGRESS.md`](PROGRESS.md) · [`GRADEBOOK.md`](GRADEBOOK.md) · [`ATTENDANCE.md`](ATTENDANCE.md) |
