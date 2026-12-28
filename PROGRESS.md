@@ -24,11 +24,12 @@ Unit-level status is filled in once each source map lists the units.
 | CSE 116 | ⬜ | ⬜ | ⬜ | |
 | EEE 121 / 122 | ⬜ | ⬜ | ⬜ | |
 | MAT 133 | ⬜ | ⬜ | ⬜ | |
-| MAT 135 | ⬜ | ⬜ | ⬜ | |
+| MAT 135 | 🟨 | ⬜ | ⬜ | Ranges after squaring |
 
 ## Weak spots (from quizzes, CTs and tutor sessions)
 | Date | Course | Unit | What went wrong | Fix planned |
 |---|---|---|---|---|
+| 2026-12-28 | MAT 135 | M-1.0 | Range given as all real numbers after squaring a square root; graphs of $1/x$ and $1/x^2$; composition was new | Redo the ranges in Problem Set 1 Q1; read Strang 1.1 (28–35) (see `MAT_135/sessions/2026-12-28-feedback.md`) |
 | 2026-12-08 | CSE 113 | C-1.1 | Preprocessor vs compiler vs linker; declaration vs definition; compile time vs run time; reading `line:column` and notes | c89 experiment + viva V1/V2 drafts; 5-min declaration-vs-definition check before the next C sitting (see `CSE_113/sessions/2026-12-08-P3-feedback.md`) |
 
 ## Next actions

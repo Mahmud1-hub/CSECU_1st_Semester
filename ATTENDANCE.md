@@ -110,3 +110,4 @@ The real sittings go here. They show which tasks are over-sized.
 
 | Day | Task | Planned | Actual focus | Sittings | Note |
 |---|---|---|---|---|---|
+| 1 | MAT 135: inverse functions, six exercises, Problem Set 1 Q1 | 1.75 h | 3h 16m | not recorded | Problem set 18 min of it. Also tried four book examples that were not set |

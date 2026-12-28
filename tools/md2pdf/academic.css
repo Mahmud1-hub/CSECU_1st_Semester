@@ -149,3 +149,4 @@ table.kv tr + tr td { border-top: 0.3pt solid #ddd; }
 .katex-error { color: #b00020; }
 
 img { max-width: 100%; break-inside: avoid; }
+img[src$=".jpg"] { display: block; margin: 0 auto; max-height: 118mm; }   /* photographs of notebook pages */

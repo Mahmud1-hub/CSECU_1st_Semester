@@ -3,7 +3,7 @@
 Theory, 3 credits. Learning budget ~50 × 25 min of study (17 / 17 / 16).
 Source map: [`research/source-map.md`](research/source-map.md). Resources: [`../RESOURCES.md`](../RESOURCES.md).
 
-**Status: Block 1 starts Mon 2026-12-28.**
+**Status (2026-12-28): Block 1, Week 1. Functions and inverses done; limit laws and derivative rules next.**
 
 ## Course learning outcomes (OBE outline)
 1. Foundational real analysis, limits, continuity and differentiability.
@@ -17,7 +17,7 @@ Status: ⬜ not started · 🟨 in progress · ✅ done.
 
 | ID | Unit | Tier | Pom | Block | Status |
 |---|---|---|---|---|---|
-| M-1.0 | Refresher: functions, limit laws, derivative rules | Core | 3 | B1 W1 | ⬜ |
+| M-1.0 | Refresher: functions, limit laws, derivative rules | Core | 3 | B1 W1 | 🟨 |
 | M-1.1 | Real numbers: sup/inf, completeness, neighbourhoods, open/closed sets | Core / Enrichment | 2 | B1 W2 | ⬜ |
 | M-1.2 | ε–δ limits, continuity and differentiability of piecewise functions | Core | 2 | B1 W1 | ⬜ |
 | M-1.3 | Sequences and series, convergence tests | Core | 2.5 | B1 W3 | ⬜ |
@@ -59,4 +59,7 @@ sessions/   tutor session logs; error-log.md
 | File | Description |
 |---|---|
 | `research/source-map.md` | Units, Thomas/OpenStax/EPC/Eisenhart pages, videos, past papers, project options |
+| `notes/01-functions-and-inverses.md` | Notebook notes: one-to-one, inverse graphs, inverse trigonometric functions, composition |
+| `practice/W01-M-1.0.md` | Strang 1.4: Ex 189, 191, 193, 201, 203, 213, and four worked while reading |
+| `sessions/2026-12-28-feedback.md` | Day 1 feedback and answers to the notebook questions |
 | `sessions/error-log.md` | Mistakes made and the rule to remember |

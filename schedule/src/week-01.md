@@ -56,7 +56,7 @@ Watch a lecture before or after its reading, and pause to try things yourself.
 
 | | Unit | Work | Source |
 |---|---|---|---|
-| ⬜ | M-1.0 | Functions, domain, range, inverses; six problems | Strang 1.1 (16), 1.4 (86–103) |
+| ✅ | M-1.0 | Functions, domain, range, inverses; six problems | Strang 1.1 (16), 1.4 (86–103) |
 | ⬜ | M-1.0 | Limit laws; six of Ex 98–130 | Strang 2.3 (168–186) |
 | ⬜ | M-1.0 | Derivative rules; four each from 3.3 and 3.6 | Strang 3.3 (255–273), 3.6 (295–306), 3.8 (317–326) |
 | ⬜ | M-1.2 | Epsilon and delta; one-sided limits | Strang 2.4 (187–201); Thomas 2.3–2.4 (91–106) |
